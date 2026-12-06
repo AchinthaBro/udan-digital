@@ -1,36 +1,127 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BuildRight Construction — Demo by Udan Digital</title>
+<title>BuildRight Construction — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium construction demo — projects, live search, cost estimator, quote request and WhatsApp confirmation.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#334155,#f59e0b);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#334155;font-size:20px}
-.btn{display:inline-block;background:#334155;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#334155;border:2px solid #334155;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #334155;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fef2f2}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#dc2626;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #fecaca;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #fecaca;border-radius:999px;font:inherit}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#fee2e2;color:#991b1b;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#dc2626;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#dc2626;border:2px solid #dc2626;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #fecaca;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#dc2626;font-size:18px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#fee2e2;color:#991b1b;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #fecaca;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#dc2626;color:#fff;border-color:#dc2626}
+input,select,textarea{width:100%;padding:11px;border:1px solid #fecaca;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #dc2626;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#dc2626;display:block}
+.box{background:#fff;border:1px solid #fecaca;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Construction Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — BuildRight Construction</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🏗️ BuildRight Construction</b><input id="q" type="search" placeholder="🔍 Search projects — try ‘house’, ‘villa’, ‘apartment’…" oninput="renderProjects()"><a class="btn" href="#quote">Get a Free Quote →</a></div></div>
+<header class="hero"><span class="badge">● 15 YEARS BUILDING · 4.9 ★ (980 reviews) · 5-YEAR STRUCTURAL WARRANTY</span><h1 style="margin-top:14px">BuildRight Construction</h1><p>We build homes, villas and commercial spaces that last — on time, on budget, with a written guarantee.</p><p style="margin-top:18px"><a class="btn" href="#projects">See Our Projects →</a> <a class="btn2" href="#quote">Get a Free Quote ↓</a></p></header>
 
-<nav><b>🏗️ BuildRight</b><span><a href="#projects">Projects</a><a href="#services">Services</a><a href="#quote">Quote</a></span></nav>
-<header><h1>BuildRight Construction</h1><p>Houses, apartments &amp; commercial buildings — built on time, on budget, with a 10-year structural warranty.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#quote">Get a Free Quote →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=80" alt="Construction"><h2 style="margin-top:24px">Why BuildRight?</h2><div class="grid">
-<div class="card"><h3>🏠 120+ Houses Built</h3><p>Across Colombo, Gampaha &amp; Kandy since 2012.</p></div>
-<div class="card"><h3>📋 Fixed Contract</h3><p>Price, timeline &amp; materials written in the contract.</p></div>
-<div class="card"><h3>🛡️ 10-Year Warranty</h3><p>Structural warranty on every building we build.</p></div></div></div>
-<div class="wrap" id="projects"><h2>Recent Projects</h2><table><tr><th>Project</th><th>Location</th><th>Completed</th></tr><tr><td>2-Storey House, 2,400 sqft</td><td>Nugegoda</td><td>2025</td></tr><tr><td>3-Storey House, 3,100 sqft ⭐</td><td>Malabe</td><td>2025</td></tr><tr><td>Apartment Block, 8 units</td><td>Dehiwala</td><td>2024</td></tr></table></div>
-<div class="wrap" id="services"><h2>Services &amp; Rates</h2><table><tr><th>Service</th><th>From</th></tr><tr><td>House Construction</td><td>Rs. 12,000 / sqft</td></tr><tr><td>House Renovation</td><td>Rs. 6,000 / sqft</td></tr><tr><td>Architectural Plan</td><td>Rs. 150,000</td></tr></table>
-<div class="grid" style="margin-top:16px"><img class="ph" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Plan"><img class="ph" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construction"><img class="ph" src="https://images.unsplash.com/photo-1590725175782-e6c8d0b24c9f?auto=format&fit=crop&w=800&q=80" alt="Building"></div>
-<div class="quote"><p>“House finished 2 weeks early, quality is excellent.”</p><b>— Mr. Fernando ★★★★★</b></div></div>
-<div class="wrap" id="quote"><h2>Get a Free Quote</h2><form onsubmit="quote(event)" style="max-width:560px"><label>Your Name</label><input id="cn" required><label>Project</label><select id="ct"><option>New House</option><option>Renovation</option><option>Apartment Block</option></select><label>Land Location</label><input id="cl" placeholder="e.g. Nugegoda" required><button class="btn" style="margin-top:12px">Get Quote on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Month's Offer</h2><p>Free house plan (worth Rs. 150,000) with every new home build · Free site visit &amp; soil test</p></div></div>
 
-<footer><b style="color:#fff">BuildRight Construction</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function quote(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi BuildRight! Quote for '+document.getElementById('ct').value+' in '+document.getElementById('cl').value+'. Name: '+document.getElementById('cn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>250+</b><p>Projects completed</p></div>
+<div class="card stat"><b>15</b><p>Years experience</p></div>
+<div class="card stat"><b>40+</b><p>Engineers &amp; staff</p></div>
+<div class="card stat"><b>4.9★</b><p>Client rating</p></div></div></div>
+
+<div class="wrap" id="projects"><h2>Our Projects</h2><p class="sub">Filter by project type. Tap a project to select it — the quote form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Projects</button>
+<button data-f="house" onclick="setFilter('house',this)">🏠 Houses</button>
+<button data-f="villa" onclick="setFilter('villa',this)">🌴 Villas</button>
+<button data-f="comm" onclick="setFilter('comm',this)">🏢 Commercial</button>
+<button data-f="reno" onclick="setFilter('reno',this)">🔨 Renovations</button>
+</div>
+<div class="grid" id="projGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="quote"><h2>Get a Free Quote</h2><p class="sub">Pick a project type, enter your area — see the estimate instantly, then send it on WhatsApp.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Project Type</label><select id="typeSel" onchange="updEst()">
+<option value="8500">Modern House — Rs. 8,500/sq.ft</option>
+<option value="12000">Luxury Villa — Rs. 12,000/sq.ft</option>
+<option value="6500">Apartment Building — Rs. 6,500/sq.ft</option>
+<option value="9500">Commercial Building — Rs. 9,500/sq.ft</option>
+<option value="4500">Home Renovation — Rs. 4,500/sq.ft</option>
+</select></div>
+<div><label>Floor Area (sq.ft)</label><input id="area" type="number" value="1500" min="100" max="20000" oninput="updEst()"></div>
+<div><label>Bedrooms</label><select id="beds"><option>2 Bedrooms</option><option selected>3 Bedrooms</option><option>4 Bedrooms</option><option>5+ Bedrooms</option></select></div>
+<div><label>Location</label><input id="loc" placeholder="e.g. Nugegoda"></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Estimated Cost: <b id="estOut" style="color:#dc2626">Rs. 12,750,000</b> <span style="color:#64748b;font-size:13px" id="estBreak">· 1,500 sq.ft × Rs. 8,500/sq.ft</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="sendQuote()">Send Quote Request on WhatsApp →</button>
+<p style="color:#64748b;font-size:13px;margin-top:10px">Free site visit included. Final price after our engineer visits your land — no obligation.</p></div></div>
+
+<div class="wrap"><h2>What Clients Say</h2>
+<div class="quote"><p>“They built our house in 8 months, exactly on the quoted price. No extra charges.”</p><b>— Kasun, Nugegoda ★★★★★</b></div>
+<div class="quote"><p>“Professional team, weekly photo updates, and the finish is superb.”</p><b>— Priya, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Renovated our old house into a modern home. We love it.”</p><b>— Dinesh, Kandy ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">BuildRight Construction</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const PROJECTS=[
+ {name:'Modern House — Nugegoda',price:8500,cat:'house',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80',desc:'House · 3 bed · 1,800 sq.ft · Rs. 8,500/sq.ft'},
+ {name:'Family House — Kandy',price:8500,cat:'house',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80',desc:'House · 4 bed · 2,200 sq.ft · Rs. 8,500/sq.ft'},
+ {name:'Luxury Villa — Mirissa',price:12000,cat:'villa',img:'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80',desc:'Villa · 5 bed · Pool · Rs. 12,000/sq.ft'},
+ {name:'Beach Villa — Galle',price:12000,cat:'villa',img:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80',desc:'Villa · 4 bed · Sea view · Rs. 12,000/sq.ft'},
+ {name:'Office Building — Colombo',price:9500,cat:'comm',img:'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80',desc:'Commercial · 5 floors · Rs. 9,500/sq.ft'},
+ {name:'Apartment Complex — Dehiwala',price:6500,cat:'comm',img:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80',desc:'Commercial · 12 units · Rs. 6,500/sq.ft'},
+ {name:'Home Renovation — Rajagiriya',price:4500,cat:'reno',img:'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80',desc:'Renovation · Full remodel · Rs. 4,500/sq.ft'},
+ {name:'Kitchen Renovation — Battaramulla',price:4500,cat:'reno',img:'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=80',desc:'Renovation · Kitchen & bath · Rs. 4,500/sq.ft'}
+];
+let curFilter='all';
+function renderProjects(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=PROJECTS.filter(p=>(curFilter==='all'||p.cat===curFilter)&&(!q||p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));
+  document.getElementById('projGrid').innerHTML=list.map(p=>`
+  <div class="card"><img src="${p.img}" alt="${p.name}" loading="lazy"><h3 style="margin-top:8px">${p.name}</h3><p>${p.desc}</p><p class="price" style="margin-top:6px">Rs. ${p.price.toLocaleString()}/sq.ft</p><button class="btn" style="width:100%;margin-top:8px" onclick="pickProj('${p.name}',${p.price})">Get a Quote Like This →</button></div>`).join('')||'<p style="color:#64748b">No projects match — try “house” or “villa”. 😊</p>';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderProjects();}
+function pickProj(name,price){
+  const sel=document.getElementById('typeSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updEst();
+  document.getElementById('quote').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString()+'/sq.ft');
+}
+function updEst(){
+  const rate=Number(document.getElementById('typeSel').value);
+  const area=Number(document.getElementById('area').value)||0;
+  const total=rate*area;
+  document.getElementById('estOut').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('estBreak').textContent='· '+area.toLocaleString()+' sq.ft × Rs. '+rate.toLocaleString()+'/sq.ft';
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function sendQuote(){
+  const sel=document.getElementById('typeSel');
+  const type=sel.options[sel.selectedIndex].text;
+  const area=document.getElementById('area').value||'(area to confirm)';
+  const beds=document.getElementById('beds').value;
+  const loc=document.getElementById('loc').value||'(location to confirm)';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  const est=document.getElementById('estOut').textContent;
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi BuildRight! I want a free quote:\n• '+type+'\n• Area: '+area+' sq.ft\n• '+beds+'\n• Location: '+loc+'\n• Estimated Cost: '+est+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+renderProjects();updEst();
+</script>
 </body></html>
