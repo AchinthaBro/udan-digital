@@ -2,28 +2,36 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nethmi Perera — Photographer — Demo by Udan Digital</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap} .demo-bar a{color:#93c5fd;font-weight:700}
-.demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-header{background:linear-gradient(135deg,#0f172a,#334155);color:#fff;padding:56px 20px;text-align:center}
-header h1{font-size:42px;line-height:1.1} header p{opacity:.92;max-width:640px;margin:12px auto 0}
-.wrap{max-width:1000px;margin:0 auto;padding:36px 20px} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px} .card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff}
-.card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#0f172a;font-size:20px}
-.btn{display:inline-block;background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
-.btn2{display:inline-block;background:#fff;color:#0f172a;border:2px solid #0f172a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-footer{background:#f8fafc;border-top:1px solid #e2e8f0;padding:28px 20px;text-align:center;color:#64748b;font-size:14px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+header{background:linear-gradient(135deg,#0f172a,#334155);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#0f172a;font-size:20px}
+.btn{display:inline-block;background:#0f172a;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#0f172a;border:2px solid #0f172a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
+.quote{background:#f8fafc;border-left:4px solid #0f172a;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+.filter button{padding:8px 14px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700;margin:4px 4px 0 0} .filter button.on{background:#0f172a;color:#fff;border-color:#0f172a}
+footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Demo by <b>Udan Digital</b> — Portfolio Website (sample site)</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Portfolio Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
 
-<header><h1>Nethmi Perera</h1><p>Wedding • Portrait • Travel Photographer — Colombo, Sri Lanka</p></header>
-<div class="wrap"><h2>Selected Work</h2><div class="grid" style="margin-top:16px">
-<div class="card" style="background:linear-gradient(135deg,#fda4af,#f97316);color:#fff;min-height:160px"><h3>💍 Wedding</h3><p style="color:#fff">Kandy • 2025</p></div>
-<div class="card" style="background:linear-gradient(135deg,#93c5fd,#7c3aed);color:#fff;min-height:160px"><h3>👤 Portrait</h3><p style="color:#fff">Studio • Colombo</p></div>
-<div class="card" style="background:linear-gradient(135deg,#86efac,#06b6d4);color:#fff;min-height:160px"><h3>🏝️ Travel</h3><p style="color:#fff">Sigiriya • Ella</p></div>
-</div>
-<h2 style="margin-top:32px">About</h2><p style="color:#64748b">I tell stories with light. 5 years, 120+ weddings, and a simple promise — natural photos you will love for years.</p>
-<p style="margin-top:20px"><a class="btn" href="index.html#contact">Book a Shoot →</a></p></div>
+<nav><b>📷 Nethmi Perera</b><span><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></span></nav>
+<header><h1>Nethmi Perera</h1><p>Wedding • Portrait • Travel Photographer — Colombo, Sri Lanka. Natural photos you will love for years.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#contact">Book a Shoot →</a></p></header>
+<div class="wrap" id="work"><h2>Selected Work</h2><div class="filter"><button class="on" onclick="f('all',this)">All</button><button onclick="f('wed',this)">Weddings</button><button onclick="f('por',this)">Portraits</button><button onclick="f('tra',this)">Travel</button></div><div class="grid" id="gal" style="margin-top:16px"></div></div>
+<div class="wrap" id="services"><h2>Services &amp; Prices</h2><table><tr><th>Package</th><th>What is included</th><th>Price</th></tr><tr><td>Wedding — Full Day</td><td>10 hrs, 2 photographers, 400+ edited photos, album</td><td>Rs. 95,000</td></tr><tr><td>Portrait Session</td><td>2 hrs, 30 edited photos, online gallery</td><td>Rs. 18,000</td></tr><tr><td>Event Coverage</td><td>4 hrs, 150+ edited photos</td><td>Rs. 35,000</td></tr></table></div>
+<div class="wrap" id="about"><h2>About Me</h2><p style="color:#64748b">5 years, 120+ weddings, and a simple promise — I stay in the background and capture real moments, not posed smiles. Featured in two local wedding magazines.</p>
+<div class="quote"><p>“Nethmi captured our wedding so beautifully — we cried looking at the photos.”</p><b>— Dilini &amp; Rashmika ★★★★★</b></div></div>
+<div class="wrap" id="contact"><h2>Book a Shoot</h2><form onsubmit="send(event)" style="max-width:560px"><label>Your Name</label><input id="pn" required><label>Type</label><select id="pt"><option>Wedding</option><option>Portrait</option><option>Event</option></select><label>Date</label><input id="pd" type="date"><button class="btn" style="margin-top:12px">Send Inquiry →</button></form></div>
 
-<footer>Sample demo website by Udan Digital • https://achinthabro.github.io/udan-digital/ • Prices are samples only.<br><a href="index.html">← Back to Udan Digital</a></footer>
+<footer><b style="color:#fff">Nethmi Perera — Photographer</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const G=[["💍 Wedding in Kandy","wed","linear-gradient(135deg,#fda4af,#f97316)"],["👰 Bridal Portrait","por","linear-gradient(135deg,#93c5fd,#7c3aed)"],["🏝️ Sigiriya Sunrise","tra","linear-gradient(135deg,#86efac,#06b6d4)"],["💍 Wedding in Galle","wed","linear-gradient(135deg,#fbbf24,#dc2626)"],["👤 Studio Portrait","por","linear-gradient(135deg,#c4b5fd,#2563eb)"],["🏖️ Beach, Mirissa","tra","linear-gradient(135deg,#67e8f9,#0ea5e9)"],["💍 Engagement","wed","linear-gradient(135deg,#f9a8d4,#db2777)"],["👶 Baby Shoot","por","linear-gradient(135deg,#fde68a,#f59e0b)"],["⛰️ Ella Hills","tra","linear-gradient(135deg,#a7f3d0,#059669)"]];
+function f(c,b){document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('gal').innerHTML=G.filter(g=>c==='all'||g[1]===c).map(g=>`<div class="card" style="background:${g[2]};color:#fff;min-height:150px"><h3>${g[0]}</h3></div>`).join('');}
+f('all',document.querySelector('.filter button'));
+function send(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Nethmi! I want a '+document.getElementById('pt').value+' shoot on '+document.getElementById('pd').value+'. Name: '+document.getElementById('pn').value),'_blank');}
+</script>
 </body></html>

@@ -2,29 +2,40 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lanka Fresh Store — Demo by Udan Digital</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap} .demo-bar a{color:#93c5fd;font-weight:700}
-.demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-header{background:linear-gradient(135deg,#16a34a,#059669);color:#fff;padding:56px 20px;text-align:center}
-header h1{font-size:42px;line-height:1.1} header p{opacity:.92;max-width:640px;margin:12px auto 0}
-.wrap{max-width:1000px;margin:0 auto;padding:36px 20px} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px} .card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff}
-.card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#16a34a;font-size:20px}
-.btn{display:inline-block;background:#16a34a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
-.btn2{display:inline-block;background:#fff;color:#16a34a;border:2px solid #16a34a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-footer{background:#f8fafc;border-top:1px solid #e2e8f0;padding:28px 20px;text-align:center;color:#64748b;font-size:14px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+header{background:linear-gradient(135deg,#16a34a,#059669);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#16a34a;font-size:20px}
+.btn{display:inline-block;background:#16a34a;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#16a34a;border:2px solid #16a34a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
+.quote{background:#f8fafc;border-left:4px solid #16a34a;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+.filter button{padding:8px 14px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700;margin:4px 4px 0 0} .filter button.on{background:#16a34a;color:#fff;border-color:#16a34a}
+footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Demo by <b>Udan Digital</b> — Online Store (sample site)</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Online Store — full shop</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
 
-<header><h1>Lanka Fresh Store</h1><p>Fresh groceries &amp; Sri Lankan products, delivered to your door. Cash on delivery available.</p><p style="margin-top:16px">🛒 Cart: <b id="count">0</b> items • Total: <b id="total">Rs. 0</b> &nbsp; <button class="btn2" style="background:#fff" onclick="checkout()">Checkout via WhatsApp →</button></p></header>
-<div class="wrap"><div class="grid" id="products"></div></div>
+<nav><b>🛒 Lanka Fresh Store</b><span><a href="#shop">Shop</a><a href="#cart">Cart</a><a href="#delivery">Delivery</a></span></nav>
+<header><h1>Lanka Fresh Store</h1><p>Fresh groceries &amp; Sri Lankan products, delivered to your door. Cash on delivery, island-wide delivery in 2–3 days.</p></header>
+<div class="wrap" id="shop"><h2>Shop by Category</h2><div class="filter"><button class="on" onclick="filterCat('all',this)">All</button><button onclick="filterCat('food',this)">Food</button><button onclick="filterCat('drink',this)">Tea &amp; Drinks</button><button onclick="filterCat('home',this)">Home</button></div><div class="grid" id="products"></div></div>
+<div class="wrap" id="cart"><h2>Your Cart</h2><div class="card"><div id="cartList">Your cart is empty — add something above.</div><p style="margin-top:12px"><b>Total: <span id="total">Rs. 0</span></b> • <span id="count">0</span> items</p><label>Delivery Address</label><input id="addr" placeholder="House no, street, town"><button class="btn" style="margin-top:12px" onclick="checkout()">Checkout via WhatsApp →</button></div></div>
+<div class="wrap" id="delivery"><h2>Delivery &amp; Payment</h2><div class="grid2"><div class="card"><h3>🚚 Delivery</h3><p>Colombo Rs. 200 • Outstation Rs. 350 • Free delivery over Rs. 5,000. Order before 2 PM for next-day delivery in Colombo.</p></div><div class="card"><h3>💳 Payment</h3><p>Cash on delivery, bank transfer, or card on delivery. No advance needed for orders under Rs. 3,000.</p></div></div>
+<div class="quote"><p>“Rice and tea arrived fresh in 2 days. Prices are better than the supermarket.”</p><b>— Kamal, Colombo ★★★★★</b></div></div>
+
+<footer><b style="color:#fff">Lanka Fresh Store</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
 <script>
-const P=[["🍚 Basmati Rice 5kg",1850],["🍵 Ceylon Tea 500g",950],["🥥 Coconut Oil 1L",1250],["🌶️ Chilli Powder 500g",650],["🍯 Bee Honey 500ml",1450],["🧴 Handmade Soap Pack",750]];
-let cart=[], total=0;
-document.getElementById('products').innerHTML=P.map((p,i)=>`<div class="card"><h3>${p[0]}</h3><p>Fresh quality, island-wide delivery.</p><p class="price">Rs. ${p[1].toLocaleString()}</p><button class="btn" onclick="add(${i})">Add to Cart +</button></div>`).join('');
-function add(i){cart.push(P[i][0]); total+=P[i][1]; document.getElementById('count').textContent=cart.length; document.getElementById('total').textContent='Rs. '+total.toLocaleString();}
-function checkout(){ if(!cart.length){alert('Add something to your cart first!');return;} window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Lanka Fresh Store! I want: '+cart.join(', ')+' — Total Rs. '+total),'_blank'); }
+const P=[["🍚 Basmati Rice 5kg",1850,"food"],["🍵 Ceylon Tea 500g",950,"drink"],["🥥 Coconut Oil 1L",1250,"food"],["🌶️ Chilli Powder 500g",650,"food"],["🍯 Bee Honey 500ml",1450,"food"],["🧴 Handmade Soap Pack",750,"home"],["☕ Coffee Powder 250g",1100,"drink"],["🍪 Coconut Biscuits 400g",480,"food"],["🧼 Washing Powder 1kg",890,"home"],["🥛 Fresh Milk Powder 400g",1250,"food"],["🍋 Lime Cordial 750ml",720,"drink"],["🧺 Laundry Basket",1950,"home"]];
+let cart={};
+function render(cat){document.getElementById('products').innerHTML=P.map((p,i)=>{if(cat&&cat!=='all'&&p[2]!==cat)return '';return `<div class="card"><h3>${p[0]}</h3><p>Fresh quality • In stock</p><p class="price">Rs. ${p[1].toLocaleString()}</p><button class="btn" onclick="add(${i})">Add to Cart +</button></div>`}).join('');}
+function filterCat(c,b){document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');render(c);}
+function add(i){cart[i]=(cart[i]||0)+1;update();}
+function chg(i,d){cart[i]=(cart[i]||0)+d;if(cart[i]<=0)delete cart[i];update();}
+function update(){let n=0,t=0,html='';for(const k in cart){n+=cart[k];t+=cart[k]*P[k][1];html+=`<p>${P[k][0]} × ${cart[k]} — Rs. ${(cart[k]*P[k][1]).toLocaleString()} <button onclick="chg(${k},1)">+</button> <button onclick="chg(${k},-1)">−</button></p>`;}document.getElementById('cartList').innerHTML=html||'Your cart is empty — add something above.';document.getElementById('count').textContent=n;document.getElementById('total').textContent='Rs. '+t.toLocaleString();window._total=t;window._cart=cart;}
+function checkout(){if(!Object.keys(cart).length){alert('Add something to your cart first!');return;}let items=[];for(const k in cart)items.push(P[k][0]+' x'+cart[k]);window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Lanka Fresh Store! Order: '+items.join(', ')+' — Total Rs. '+window._total+'. Address: '+document.getElementById('addr').value),'_blank');}
+render('all');
 </script>
-
-<footer>Sample demo website by Udan Digital • https://achinthabro.github.io/udan-digital/ • Prices are samples only.<br><a href="index.html">← Back to Udan Digital</a></footer>
 </body></html>

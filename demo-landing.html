@@ -2,28 +2,40 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FitLife App — Launch — Demo by Udan Digital</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap} .demo-bar a{color:#93c5fd;font-weight:700}
-.demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-header{background:linear-gradient(135deg,#ea580c,#f59e0b);color:#fff;padding:56px 20px;text-align:center}
-header h1{font-size:42px;line-height:1.1} header p{opacity:.92;max-width:640px;margin:12px auto 0}
-.wrap{max-width:1000px;margin:0 auto;padding:36px 20px} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px} .card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff}
-.card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#ea580c;font-size:20px}
-.btn{display:inline-block;background:#ea580c;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
-.btn2{display:inline-block;background:#fff;color:#ea580c;border:2px solid #ea580c;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-footer{background:#f8fafc;border-top:1px solid #e2e8f0;padding:28px 20px;text-align:center;color:#64748b;font-size:14px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+header{background:linear-gradient(135deg,#ea580c,#f59e0b);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#ea580c;font-size:20px}
+.btn{display:inline-block;background:#ea580c;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#ea580c;border:2px solid #ea580c;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
+.quote{background:#f8fafc;border-left:4px solid #ea580c;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+.filter button{padding:8px 14px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700;margin:4px 4px 0 0} .filter button.on{background:#ea580c;color:#fff;border-color:#ea580c}
+footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Demo by <b>Udan Digital</b> — Landing Page (sample site)</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Landing Page — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
 
-<header><h1>FitLife is here. 💪</h1><p>The simple fitness app for busy Sri Lankans — home workouts, meal plans, and daily reminders in Sinhala &amp; English.</p>
-<p style="margin-top:18px"><a class="btn2" style="background:#fff" href="index.html#contact">Get Early Access — Free</a></p></header>
-<div class="wrap"><div class="grid">
-<div class="card"><h3>🏠 Home Workouts</h3><p>10-minute workouts, no equipment needed.</p></div>
-<div class="card"><h3>🍛 Meal Plans</h3><p>Local food, healthy portions, easy recipes.</p></div>
-<div class="card"><h3>📈 Track Progress</h3><p>Weight, steps and streaks in one place.</p></div>
-</div>
-<div class="card" style="margin-top:20px;text-align:center"><h3>Launch offer — first 100 users free for 3 months</h3><p>Join the waitlist today. No card needed.</p><p style="margin-top:12px"><a class="btn" href="index.html#contact">Join Waitlist →</a></p></div></div>
+<nav><b>💪 FitLife</b><span><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></span></nav>
+<header><h1>FitLife is here. 💪</h1><p>The simple fitness app for busy Sri Lankans — home workouts, meal plans, and daily reminders in Sinhala &amp; English.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#join">Get Early Access — Free</a></p><p style="margin-top:10px;font-size:14px">★ 4.9 rating • 2,000+ waitlist members • No card needed</p></header>
+<div class="wrap" id="features"><h2>Everything in one app</h2><div class="grid">
+<div class="card"><h3>🏠 Home Workouts</h3><p>10-minute workouts, no equipment. Video guides in Sinhala.</p></div>
+<div class="card"><h3>🍛 Meal Plans</h3><p>Local food, healthy portions, easy recipes with rice &amp; curry.</p></div>
+<div class="card"><h3>📈 Track Progress</h3><p>Weight, steps, water and streaks in one dashboard.</p></div>
+<div class="card"><h3>⏰ Reminders</h3><p>Gentle daily reminders — never guilt, just a nudge.</p></div>
+<div class="card"><h3>👥 Challenges</h3><p>Join friends in 7-day challenges and win badges.</p></div>
+<div class="card"><h3>🧘 Mind &amp; Sleep</h3><p>Short meditations and sleep tips for busy days.</p></div></div></div>
+<div class="wrap" id="pricing"><h2>Pricing</h2><div class="grid">
+<div class="card"><h3>Free</h3><p class="price">Rs. 0</p><p>Basic workouts • 1 meal plan • Ads</p></div>
+<div class="card" style="border:2px solid #ea580c"><h3>Pro ⭐</h3><p class="price">Rs. 990 / month</p><p>All workouts • All meal plans • No ads • Challenges</p></div>
+<div class="card"><h3>Family</h3><p class="price">Rs. 1,990 / month</p><p>Pro for 4 people • Family challenges</p></div></div>
+<div class="quote"><p>“I lost 4kg in 2 months with just the 10-minute workouts. So easy to stick to.”</p><b>— Tharindu, Colombo ★★★★★</b></div></div>
+<div class="wrap" id="faq"><h2>FAQ</h2><p><b>Do I need equipment?</b><br><span style="color:#64748b">No — most workouts use bodyweight only.</span></p><p style="margin-top:12px"><b>Is it in Sinhala?</b><br><span style="color:#64748b">Yes — Sinhala and English, switch anytime.</span></p></div>
+<div class="wrap" id="join"><div class="card" style="text-align:center"><h2>Join the waitlist</h2><p style="color:#64748b">First 100 users get Pro free for 3 months.</p><form onsubmit="join(event)" style="max-width:420px;margin:16px auto 0"><input id="em" type="email" placeholder="Your email" required><button class="btn" style="margin-top:12px">Join Waitlist →</button></form><p id="ok" style="color:#16a34a;font-weight:700;margin-top:10px"></p></div></div>
 
-<footer>Sample demo website by Udan Digital • https://achinthabro.github.io/udan-digital/ • Prices are samples only.<br><a href="index.html">← Back to Udan Digital</a></footer>
+<footer><b style="color:#fff">FitLife App — Launch</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>function join(e){e.preventDefault();document.getElementById('ok').textContent='You are on the waitlist! We will email '+document.getElementById('em').value+' at launch.';}</script>
 </body></html>
