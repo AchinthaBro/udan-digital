@@ -1,38 +1,112 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CarePlus Medical Centre — Demo by Udan Digital</title>
+<title>CarePlus Clinic — Medical Centre — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium clinic demo — services, doctors, live appointment booking and WhatsApp confirmation.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#0369a1,#0891b2);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#0369a1;font-size:20px}
-.btn{display:inline-block;background:#0369a1;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#0369a1;border:2px solid #0369a1;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #0369a1;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#f0fdf4}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#16a34a;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #bbf7d0;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#15803d;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#dcfce7;color:#14532d;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#16a34a;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#16a34a;border:2px solid #16a34a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #bbf7d0;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#16a34a;font-size:20px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#dcfce7;color:#166534;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #bbf7d0;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#16a34a;color:#fff;border-color:#16a34a}
+input,select,textarea{width:100%;padding:11px;border:1px solid #bbf7d0;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #16a34a;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#16a34a,#0d9488);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#16a34a;display:block}
+.box{background:#fff;border:1px solid #bbf7d0;border-radius:16px;padding:24px}
+.plan{border:2px solid #bbf7d0;border-radius:16px;padding:20px;background:#fff;cursor:pointer} .plan.on{border-color:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#475569} .plan li::before{content:'✓ ';color:#16a34a;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Clinic Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — CarePlus Clinic</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🏥 CarePlus Clinic</b><span><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#book">Book →</a></span></div></div>
+<header class="hero"><span class="badge">● OPEN TODAY 8 AM – 8 PM · 4.9 ★ (1,200 reviews) · COLOMBO</span><h1 style="margin-top:14px">CarePlus Clinic</h1><p>Quality healthcare close to home — GP, dental, eye care, lab tests and health checkups, all under one roof.</p><p style="margin-top:18px"><a class="btn" href="#book">Book an Appointment →</a> <a class="btn2" href="#services">See Services ↓</a></p></header>
 
-<nav><b>🏥 CarePlus</b><span><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#book">Book</a></span></nav>
-<header><h1>CarePlus Medical Centre</h1><p>GP, dental, lab tests &amp; channeling — all in one place. Open 7 AM – 9 PM, 7 days a week. Nugegoda.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Book an Appointment →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1100&q=80" alt="Medical centre"><h2 style="margin-top:24px">Our Services</h2><div class="grid">
-<div class="card"><h3>🩺 GP Consultation</h3><p>Rs. 1,500 — walk-in or book ahead, no long wait.</p></div>
-<div class="card"><h3>🦷 Dental Care</h3><p>From Rs. 2,000 — cleaning, filling &amp; whitening.</p></div>
-<div class="card"><h3>🧪 Lab Tests</h3><p>From Rs. 800 — blood, urine &amp; full medical reports.</p></div></div></div>
-<div class="wrap" id="services"><h2>Services &amp; Fees</h2><table><tr><th>Service</th><th>Fee</th></tr><tr><td>GP Consultation</td><td>Rs. 1,500</td></tr><tr><td>Dental Cleaning</td><td>Rs. 3,500</td></tr><tr><td>Full Blood Test</td><td>Rs. 2,800</td></tr><tr><td>ECG</td><td>Rs. 1,200</td></tr><tr><td>Child Vaccination</td><td>Rs. 2,500</td></tr></table></div>
-<div class="wrap" id="doctors"><h2>Our Doctors</h2><div class="grid">
-<div class="card"><h3>👨‍⚕️ Dr. Silva — GP</h3><p>MBBS • 12 years experience</p></div>
-<div class="card"><h3>👩‍⚕️ Dr. Perera — Dental</h3><p>BDS • 8 years experience</p></div>
-<div class="card"><h3>👨‍⚕️ Dr. Fernando — Paediatric</h3><p>MD • 15 years experience</p></div></div>
-<div class="quote"><p>“Clean, fast and caring. My whole family comes here now.”</p><b>— Nadeesha ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Book an Appointment</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="mn" required><label>Service</label><select id="ms"><option>GP Consultation</option><option>Dental Care</option><option>Lab Test</option></select><label>Date</label><input id="md" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 Health Checkup Offer</h2><p>Full Body Checkup Rs. 6,500 (was Rs. 9,000) · Free blood pressure &amp; sugar check every Saturday · Walk-ins welcome</p></div></div>
 
-<footer><b style="color:#fff">CarePlus Medical Centre</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi CarePlus! Appointment for '+document.getElementById('ms').value+' on '+document.getElementById('md').value+'. Name: '+document.getElementById('mn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>25,000+</b><p>Patients cared for</p></div>
+<div class="card stat"><b>12</b><p>Specialist doctors</p></div>
+<div class="card stat"><b>15</b><p>Years of service</p></div>
+<div class="card stat"><b>4.9★</b><p>Patient rating</p></div></div></div>
+
+<div class="wrap" id="services"><h2>Services &amp; Prices</h2><p class="sub">Tap a service to select it — the booking form fills itself.</p>
+<div class="grid" style="margin-top:20px">
+<div class="plan" id="svc-gp" onclick="pickSvc('GP Consultation',2500,this)"><span class="chip">WALK-IN</span><h3 style="margin-top:8px">GP Consultation</h3><p class="price">Rs. 2,500</p><ul><li>General checkup</li><li>Prescription included</li><li>15–20 min session</li></ul></div>
+<div class="plan" id="svc-dental" onclick="pickSvc('Dental Checkup',3500,this)"><span class="chip">MOST BOOKED</span><h3 style="margin-top:8px">Dental Checkup</h3><p class="price">Rs. 3,500</p><ul><li>Cleaning + checkup</li><li>X-ray if needed</li><li>30 min session</li></ul></div>
+<div class="plan" id="svc-eye" onclick="pickSvc('Eye Test',2000,this)"><span class="chip">SAME DAY</span><h3 style="margin-top:8px">Eye Test</h3><p class="price">Rs. 2,000</p><ul><li>Vision + pressure test</li><li>Glasses prescription</li><li>20 min session</li></ul></div>
+<div class="plan on" id="svc-full" onclick="pickSvc('Full Body Checkup',6500,this)"><span class="chip">BEST VALUE · WAS Rs. 9,000</span><h3 style="margin-top:8px">Full Body Checkup</h3><p class="price">Rs. 6,500</p><ul><li>40+ lab tests</li><li>Doctor review included</li><li>Report in 24 hours</li></ul></div>
+<div class="plan" id="svc-lab" onclick="pickSvc('Lab Tests',1500,this)"><span class="chip">FROM</span><h3 style="margin-top:8px">Lab Tests</h3><p class="price">Rs. 1,500</p><ul><li>Blood, sugar, cholesterol</li><li>Home sample collection</li><li>Report by WhatsApp</li></ul></div>
+<div class="plan" id="svc-vacc" onclick="pickSvc('Vaccination',3000,this)"><span class="chip">ALL AGES</span><h3 style="margin-top:8px">Vaccination</h3><p class="price">Rs. 3,000</p><ul><li>Child + adult vaccines</li><li>Certificate provided</li><li>15 min session</li></ul></div>
+</div></div>
+
+<div class="wrap" id="doctors"><h2>Our Doctors</h2><p class="sub">Experienced, friendly and ready to help.</p>
+<div class="grid" style="margin-top:20px">
+<div class="card"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Nadeesha Perera" loading="lazy"><h3 style="margin-top:8px">Dr. Nadeesha Perera</h3><p>General Physician · MBBS, 12 yrs exp · Mon–Sat</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Kasun Fernando" loading="lazy"><h3 style="margin-top:8px">Dr. Kasun Fernando</h3><p>Dental Surgeon · BDS, 10 yrs exp · Mon, Wed, Fri</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80" alt="Dr. Sanduni Silva" loading="lazy"><h3 style="margin-top:8px">Dr. Sanduni Silva</h3><p>Eye Specialist · MD, 8 yrs exp · Tue, Thu, Sat</p></div>
+</div></div>
+
+<div class="wrap" id="book"><h2>Book an Appointment</h2><p class="sub">Pick a service and time — we confirm your slot on WhatsApp within an hour.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Service</label><select id="svcSel" onchange="updFee()"><option value="2500">GP Consultation — Rs. 2,500</option><option value="3500">Dental Checkup — Rs. 3,500</option><option value="2000">Eye Test — Rs. 2,000</option><option value="6500" selected>Full Body Checkup — Rs. 6,500</option><option value="1500">Lab Tests — Rs. 1,500</option><option value="3000">Vaccination — Rs. 3,000</option></select></div>
+<div><label>Doctor</label><select id="doc"><option>Dr. Nadeesha Perera (GP)</option><option>Dr. Kasun Fernando (Dental)</option><option>Dr. Sanduni Silva (Eye)</option><option>Any available doctor</option></select></div>
+<div><label>Date</label><input id="dt" type="date"></div>
+<div><label>Time</label><select id="tm"><option>8:00 AM</option><option>10:00 AM</option><option>12:00 PM</option><option>3:00 PM</option><option>5:00 PM</option><option>7:00 PM</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Consultation fee: <b id="feeOut" style="color:#16a34a">Rs. 6,500</b> <span style="color:#64748b;font-size:13px">· Pay at the clinic</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Book on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>Opening Hours</h2><div class="box" style="margin-top:16px"><p>🕗 <b>Mon – Fri:</b> 8:00 AM – 8:00 PM &nbsp;·&nbsp; 🕗 <b>Saturday:</b> 8:00 AM – 5:00 PM &nbsp;·&nbsp; 🕗 <b>Sunday:</b> 9:00 AM – 1:00 PM (emergencies only)<br>📍 45 Galle Road, Colombo 03 &nbsp;·&nbsp; 📞 011 2 345 678</p></div>
+<h2 style="margin-top:32px">What Patients Say</h2>
+<div class="quote"><p>“Very clean clinic, doctors listen properly and the reports came on WhatsApp the same day.”</p><b>— Nadeesha, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Booked at 9 AM, seen by 10 AM. Best clinic experience I've had.”</p><b>— Dulan, Nugegoda ★★★★★</b></div>
+<div class="quote"><p>“My whole family goes to CarePlus. The full body checkup is great value.”</p><b>— Hashini, Dehiwala ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">CarePlus Clinic</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+function pickSvc(name,price,el){
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));el.classList.add('on');
+  const sel=document.getElementById('svcSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updFee();
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function updFee(){
+  const sel=document.getElementById('svcSel');
+  document.getElementById('feeOut').textContent='Rs. '+Number(sel.value).toLocaleString();
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));
+  const map={2500:'svc-gp',3500:'svc-dental',2000:'svc-eye',6500:'svc-full',1500:'svc-lab',3000:'svc-vacc'};
+  document.getElementById(map[Number(sel.value)]).classList.add('on');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('svcSel');
+  const svc=sel.options[sel.selectedIndex].text;
+  const doc=document.getElementById('doc').value;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const tm=document.getElementById('tm').value;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi CarePlus Clinic! I want to book:\n• '+svc+'\n• Doctor: '+doc+'\n• Date: '+dt+' at '+tm+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+1);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+</script>
 </body></html>
