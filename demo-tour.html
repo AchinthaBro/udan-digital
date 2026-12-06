@@ -1,35 +1,120 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lanka Explorer Tours — Demo by Udan Digital</title>
+<title>Lanka Explorer — Tour Agency — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium tour agency demo — tour filters, live price calculator and WhatsApp bookings.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#065f46,#059669);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#065f46;font-size:20px}
-.btn{display:inline-block;background:#065f46;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#065f46;border:2px solid #065f46;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #065f46;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#ecfeff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#0891b2;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #a5f3fc;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#0e7490;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('sigiriya.jpg') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#cffafe;color:#155e75;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#0891b2;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#0891b2;border:2px solid #0891b2;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #a5f3fc;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#0891b2;font-size:20px}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#cffafe;color:#155e75;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #a5f3fc;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#0891b2;color:#fff;border-color:#0891b2}
+input,select,textarea{width:100%;padding:11px;border:1px solid #a5f3fc;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #0891b2;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#0891b2,#0d9488);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#0891b2;display:block}
+.box{background:#fff;border:1px solid #a5f3fc;border-radius:16px;padding:24px}
+.plan{border:2px solid #a5f3fc;border-radius:16px;padding:20px;background:#fff;cursor:pointer} .plan.on{border-color:#0891b2;box-shadow:0 0 0 3px #cffafe}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#475569} .plan li::before{content:'✓ ';color:#0891b2;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Tour Agency Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Lanka Explorer</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🌴 Lanka Explorer</b><span><a href="#tours">Tours</a><a href="#book">Book →</a></span></div></div>
+<header class="hero"><span class="badge">● TRIPS RUNNING DAILY · 4.9 ★ (890 reviews) · LICENSED GUIDES</span><h1 style="margin-top:14px">Lanka Explorer</h1><p>See the best of Sri Lanka — beaches, culture, wildlife &amp; hills, with licensed guides and private transport.</p><p style="margin-top:18px"><a class="btn" href="#book">Book Your Tour →</a> <a class="btn2" href="#tours">Explore Tours ↓</a></p></header>
 
-<nav><b>🌴 Lanka Explorer</b><span><a href="#tours">Tours</a><a href="#gallery">Gallery</a><a href="#book">Book</a></span></nav>
-<header><h1>Lanka Explorer Tours</h1><p>See the real Sri Lanka — Sigiriya, Ella, Mirissa &amp; Yala with a local driver-guide. Private tours, fair prices.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Plan My Trip →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=80" alt="Sri Lanka beach"><h2 style="margin-top:24px">Why travel with us?</h2><div class="grid">
-<div class="card"><h3>🚗 Private Driver-Guide</h3><p>English-speaking local driver, safe car, flexible stops.</p></div>
-<div class="card"><h3>💰 Fair Price</h3><p>No hidden fees — price agreed before the trip.</p></div>
-<div class="card"><h3>⭐ 500+ Happy Travellers</h3><p>Reviews from the UK, Germany, Australia &amp; more.</p></div></div></div>
-<div class="wrap" id="tours"><h2>Popular Tours</h2><table><tr><th>Tour</th><th>Days</th><th>Price</th></tr><tr><td>Cultural Triangle — Sigiriya &amp; Kandy</td><td>3 days</td><td>$280</td></tr><tr><td>South Coast — Galle &amp; Mirissa ⭐</td><td>4 days</td><td>$350</td></tr><tr><td>Hill Country — Ella &amp; Nuwara Eliya</td><td>3 days</td><td>$300</td></tr><tr><td>Yala Safari Day Trip</td><td>1 day</td><td>$120</td></tr></table></div>
-<div class="wrap" id="gallery"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Road trip"><img class="ph" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" alt="Sea"><img class="ph" src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80" alt="Sri Lanka"></div>
-<div class="quote"><p>“Best driver in Sri Lanka! He showed us places no guidebook has.”</p><b>— Tom, Germany ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Book Your Tour</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="tn" required><label>Tour</label><select id="tt"><option>South Coast — 4 days — $350</option><option>Cultural Triangle — 3 days — $280</option><option>Hill Country — 3 days — $300</option><option>Yala Safari — 1 day — $120</option></select><label>Travel Date</label><input id="td" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Month's Offer</h2><p>10% off all tours booked this month · Free airport pickup on 5+ day tours · Kids under 5 travel free</p></div></div>
 
-<footer><b style="color:#fff">Lanka Explorer Tours</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Lanka Explorer! I want '+document.getElementById('tt').value+' on '+document.getElementById('td').value+'. Name: '+document.getElementById('tn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>3,500+</b><p>Happy travellers</p></div>
+<div class="card stat"><b>40+</b><p>Tour routes</p></div>
+<div class="card stat"><b>8</b><p>Years guiding</p></div>
+<div class="card stat"><b>4.9★</b><p>Average rating</p></div></div></div>
+
+<div class="wrap" id="tours"><h2>Our Tours</h2><p class="sub">Filter by tour type. Tap a tour to select it — the booking form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Tours</button>
+<button data-f="beach" onclick="setFilter('beach',this)">🏖️ Beach</button>
+<button data-f="culture" onclick="setFilter('culture',this)">🛕 Culture</button>
+<button data-f="wildlife" onclick="setFilter('wildlife',this)">🐘 Wildlife</button>
+<button data-f="hill" onclick="setFilter('hill',this)">⛰️ Hill Country</button>
+</div>
+<div class="grid" id="tourGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="book"><h2>Book Your Tour</h2><p class="sub">Pick a tour, choose your dates and travellers — the total price updates live, then book on WhatsApp.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Tour</label><select id="tourSel" onchange="updPrice()"><option value="450">Sigiriya &amp; Dambulla Day Tour — $45 / person</option><option value="120">South Coast Beach Escape (3 Days) — $120 / person</option><option value="180">Yala Safari Adventure (2 Days) — $180 / person</option><option value="220">Hill Country Train &amp; Tea (3 Days) — $220 / person</option><option value="350">Cultural Triangle (4 Days) — $350 / person</option><option value="90">Whale Watching Mirissa — $90 / person</option></select></div>
+<div><label>Start Date</label><input id="dt" type="date"></div>
+<div><label>Travellers</label><select id="trav" onchange="updPrice()"><option value="1">1 traveller</option><option value="2" selected>2 travellers</option><option value="3">3 travellers</option><option value="4">4 travellers</option><option value="5">5 travellers</option><option value="6">6+ travellers</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+<div><label>Pickup Location</label><input id="pick" placeholder="e.g. Colombo / Airport"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Total: <b id="priceOut" style="color:#0891b2">$90</b> <span style="color:#64748b;font-size:13px">· 10% off applied · 20% deposit to confirm</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Book on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Travellers Say</h2>
+<div class="quote"><p>“Best tour of our Sri Lanka trip — our guide knew everything and the driver was amazing.”</p><b>— Emma &amp; Tom, UK ★★★★★</b></div>
+<div class="quote"><p>“Yala safari was unforgettable. We saw leopards! Highly recommend Lanka Explorer.”</p><b>— Sophie, Australia ★★★★★</b></div>
+<div class="quote"><p>“Smooth booking, great hotels, perfect itinerary. Worth every dollar.”</p><b>— Daniel, Germany ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Lanka Explorer</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const TOURS=[
+ {name:'Sigiriya & Dambulla Day Tour',price:45,days:'1 Day',cat:'culture',img:'sigiriya.jpg',desc:'Climb the rock fortress, cave temples & village lunch'},
+ {name:'South Coast Beach Escape',price:120,days:'3 Days',cat:'beach',img:'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80',desc:'Mirissa, Galle Fort & beach sunsets'},
+ {name:'Yala Safari Adventure',price:180,days:'2 Days',cat:'wildlife',img:'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=600&q=80',desc:'Leopards, elephants & safari jeep included'},
+ {name:'Hill Country Train & Tea',price:220,days:'3 Days',cat:'hill',img:'https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=600&q=80',desc:'Nine Arch Bridge, tea estates & Ella'},
+ {name:'Cultural Triangle',price:350,days:'4 Days',cat:'culture',img:'https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=600&q=80',desc:'Anuradhapura, Polonnaruwa & Kandy'},
+ {name:'Whale Watching Mirissa',price:90,days:'1 Day',cat:'beach',img:'https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&w=600&q=80',desc:'Blue whales, boat trip & breakfast'}
+];
+let curFilter='all';
+function renderTours(){
+  const list=TOURS.filter(t=>curFilter==='all'||t.cat===curFilter);
+  document.getElementById('tourGrid').innerHTML=list.map((t,i)=>`
+  <div class="card"><img src="${t.img}" alt="${t.name}" loading="lazy"><span class="chip" style="margin-top:8px;display:inline-block">${t.days}</span><h3 style="margin-top:6px">${t.name}</h3><p>${t.desc}</p><p class="price" style="margin-top:6px">$${t.price} <span style="font-size:13px;color:#64748b;font-weight:400">/ person</span></p><button class="btn" style="width:100%;margin-top:8px" onclick="pickTour(${TOURS.indexOf(t)})">Select This Tour →</button></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderTours();}
+function pickTour(idx){
+  const t=TOURS[idx];
+  const sel=document.getElementById('tourSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===t.price){sel.selectedIndex=i;break;}}
+  updPrice();
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  showToast(t.name+' selected ✓');
+}
+function updPrice(){
+  const price=Number(document.getElementById('tourSel').value);
+  const n=Number(document.getElementById('trav').value);
+  const total=Math.round(price*n*0.9);
+  document.getElementById('priceOut').textContent='$'+total;
+}
+function showToast(msg){const el=document.getElementById('toast');el.textContent=msg;el.style.display='block';setTimeout(()=>el.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('tourSel');
+  const tour=sel.options[sel.selectedIndex].text;
+  const n=document.getElementById('trav').value;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  const pick=document.getElementById('pick').value||'';
+  const total=document.getElementById('priceOut').textContent;
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Lanka Explorer! I want to book:\n• '+tour+'\n• Travellers: '+n+'\n• Start date: '+dt+'\n• Total (10% off): '+total+'\n• Name: '+nm+(pick?'\n• Pickup: '+pick:'')+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+14);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderTours();updPrice();
+</script>
 </body></html>
