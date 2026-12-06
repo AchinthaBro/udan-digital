@@ -48,6 +48,8 @@ footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} foo
 <button data-f="sea" onclick="setFilter('sea',this)">🌊 Sea View</button>
 <button data-f="family" onclick="setFilter('family',this)">👨‍👩‍👧 Family</button>
 <button data-f="budget" onclick="setFilter('budget',this)">💰 Budget</button>
+<button data-f="pool" onclick="setFilter('pool',this)">🏊 Pool View</button>
+<button data-f="pool" onclick="setFilter('pool',this)">🏊 Pool View</button>
 </div>
 <div class="grid" id="roomGrid" style="margin-top:20px"></div></div>
 
@@ -73,7 +75,7 @@ footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} foo
 const ROOMS=[
  {name:'Standard Room',price:45,cat:'budget',img:'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',desc:'Queen bed • AC • Wi-Fi • Breakfast',tag:'BUDGET'},
  {name:'Deluxe Sea View',price:75,cat:'sea',img:'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80',desc:'Sea view • Balcony • Breakfast • Pool access',tag:'⭐ MOST POPULAR'},
- {name:'Pool View Room',price:95,cat:'sea',img:'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80',desc:'Pool view • King bed • Breakfast • Spa discount',tag:'POOL VIEW'},
+ {name:'Pool View Room',price:95,cat:'pool',img:'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80',desc:'Pool view • King bed • Breakfast • Spa discount',tag:'POOL VIEW'},
  {name:'Family Suite',price:120,cat:'family',img:'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=800&q=80',desc:'2 rooms • Sleeps 4 • Breakfast • Kids stay free',tag:'FAMILY'}
 ];
 let curFilter='all';
