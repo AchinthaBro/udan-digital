@@ -1,39 +1,128 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Perera & Associates — Attorneys-at-Law — Demo by Udan Digital</title>
+<title>Perera &amp; Associates — Attorneys-at-Law — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium law firm demo — practice areas, live search, consultation booking and WhatsApp confirmation.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#1e293b,#475569);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#1e293b;font-size:20px}
-.btn{display:inline-block;background:#1e293b;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#1e293b;border:2px solid #1e293b;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #1e293b;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#f8fafc}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#1e3a5f;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #e2e8f0;border-radius:999px;font:inherit}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#dbeafe;color:#1e3a8a;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#1e3a5f;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#1e3a5f;border:2px solid #1e3a5f;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#1e3a5f;font-size:18px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#dbeafe;color:#1e40af;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#1e3a5f;color:#fff;border-color:#1e3a5f}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #1e3a5f;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#1e3a5f,#0f172a);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#1e3a5f;display:block}
+.box{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Law Firm Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Perera &amp; Associates</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>⚖️ Perera &amp; Associates</b><input id="q" type="search" placeholder="🔍 Search practice areas — try ‘property’, ‘divorce’, ‘company’…" oninput="renderAreas()"><a class="btn" href="#consult">Book a Consultation →</a></div></div>
+<header class="hero"><span class="badge">● 25 YEARS OF PRACTICE · 4.9 ★ (640 reviews) · FIRST CONSULTATION FREE</span><h1 style="margin-top:14px">Perera &amp; Associates</h1><p>Attorneys-at-Law — trusted legal advice for families, property, business and disputes, in Sinhala, Tamil and English.</p><p style="margin-top:18px"><a class="btn" href="#areas">Practice Areas →</a> <a class="btn2" href="#consult">Book a Consultation ↓</a></p></header>
 
-<nav><b>⚖️ Perera &amp; Associates</b><span><a href="#services">Services</a><a href="#team">Team</a><a href="#consult">Consult</a></span></nav>
-<header><h1>Perera &amp; Associates</h1><p>Attorneys-at-Law — property, family, company &amp; criminal law. Clear advice, fixed fees, confidential consultation.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#consult">Book a Consultation →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1100&q=80" alt="Law firm"><h2 style="margin-top:24px">Practice areas</h2><div class="grid">
-<div class="card"><h3>🏡 Property Law</h3><p>Land, deeds, transfers &amp; disputes — checked properly.</p></div>
-<div class="card"><h3>👨‍👩‍👧 Family Law</h3><p>Divorce, custody &amp; maintenance — handled with care.</p></div>
-<div class="card"><h3>🏢 Company Law</h3><p>Registration, contracts &amp; compliance.</p></div></div></div>
-<div class="wrap" id="services"><h2>Services &amp; Fees</h2><table><tr><th>Service</th><th>Fee</th></tr><tr><td>Consultation (30 min)</td><td>Rs. 5,000</td></tr><tr><td>Land Deed Check ⭐</td><td>Rs. 15,000</td></tr><tr><td>Company Registration</td><td>Rs. 35,000</td></tr><tr><td>Agreement Drafting</td><td>From Rs. 10,000</td></tr></table></div>
-<div class="wrap" id="team"><h2>Our Lawyers</h2><div class="grid">
-<div class="card"><h3>⚖️ Mr. Perera — Senior Partner</h3><p>LLB, Attorney-at-Law • 20 years</p></div>
-<div class="card"><h3>⚖️ Ms. Fernando — Partner</h3><p>LLM • Property &amp; family law</p></div>
-<div class="card"><h3>⚖️ Mr. Silva — Associate</h3><p>LLB • Company law</p></div></div>
-<div class="grid" style="margin-top:16px"><img class="ph" src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80" alt="Law"><img class="ph" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Agreement"><img class="ph" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="Signing"></div>
-<div class="quote"><p>“They found a deed problem that would have cost me millions.”</p><b>— A client, Colombo ★★★★★</b></div></div>
-<div class="wrap" id="consult"><h2>Book a Consultation</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="ln" required><label>Service</label><select id="ls"><option>Land Deed Check</option><option>Consultation</option><option>Company Registration</option></select><label>Date</label><input id="ld" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 Free First Consultation</h2><p>Your first 30-minute consultation is free · Fixed fees agreed in writing before we start · No win, no fee for accident claims</p></div></div>
 
-<footer><b style="color:#fff">Perera & Associates — Attorneys-at-Law</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Perera & Associates! I need '+document.getElementById('ls').value+' on '+document.getElementById('ld').value+'. Name: '+document.getElementById('ln').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>25</b><p>Years of practice</p></div>
+<div class="card stat"><b>3,500+</b><p>Cases handled</p></div>
+<div class="card stat"><b>12</b><p>Attorneys-at-law</p></div>
+<div class="card stat"><b>4.9★</b><p>Client rating</p></div></div></div>
+
+<div class="wrap" id="areas"><h2>Practice Areas</h2><p class="sub">Search or filter by area. Tap a practice area to select it — the consultation form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Areas</button>
+<button data-f="family" onclick="setFilter('family',this)">👨‍👩‍👧 Family</button>
+<button data-f="property" onclick="setFilter('property',this)">🏠 Property</button>
+<button data-f="corp" onclick="setFilter('corp',this)">💼 Corporate</button>
+<button data-f="dispute" onclick="setFilter('dispute',this)">⚖️ Disputes</button>
+</div>
+<div class="grid" id="areaGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="consult"><h2>Book a Consultation</h2><p class="sub">Pick your matter, choose a time — we confirm on WhatsApp and send a reminder before your appointment.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Practice Area</label><select id="areaSel" onchange="updFee()">
+<option value="0">Divorce &amp; Family Law — First consultation FREE</option>
+<option value="0">Child Custody &amp; Maintenance — First consultation FREE</option>
+<option value="0">Accident Claims — First consultation FREE</option>
+<option value="5000">Property &amp; Land Matters — Rs. 5,000</option>
+<option value="10000">Company &amp; Business Law — Rs. 10,000</option>
+<option value="7500">Criminal Defence — Rs. 7,500</option>
+<option value="5000">Wills &amp; Probate — Rs. 5,000</option>
+<option value="8000">Labour &amp; Employment — Rs. 8,000</option>
+</select></div>
+<div><label>Language</label><select id="lang"><option>Sinhala</option><option>English</option><option>Tamil</option></select></div>
+<div><label>Date</label><input id="dt" type="date"></div>
+<div><label>Time</label><select id="tm"><option>9:00 AM</option><option>11:00 AM</option><option>2:00 PM</option><option>4:00 PM</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Consultation Fee: <b id="feeOut" style="color:#1e3a5f">FREE</b> <span style="color:#64748b;font-size:13px">· First consultation free for family matters</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Book on WhatsApp →</button>
+<p style="color:#64748b;font-size:13px;margin-top:10px">🔒 Everything you share is confidential and protected by attorney–client privilege.</p></div></div>
+
+<div class="wrap"><h2>What Clients Say</h2>
+<div class="quote"><p>“They handled my land case with such care. I always knew where I stood.”</p><b>— Sunil, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Clear advice, honest fees, and they settled my divorce kindly and quickly.”</p><b>— Ayesha, Kandy ★★★★★</b></div>
+<div class="quote"><p>“Our company uses them for everything. Sharp, fast and reliable.”</p><b>— Imran, Galle ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Perera &amp; Associates</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const AREAS=[
+ {name:'Divorce & Family Law',price:0,cat:'family',img:'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80',desc:'Family · Divorce, custody & maintenance · First consultation FREE'},
+ {name:'Child Custody & Maintenance',price:0,cat:'family',img:'https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=600&q=80',desc:'Family · Custody & support · First consultation FREE'},
+ {name:'Property & Land Matters',price:5000,cat:'property',img:'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80',desc:'Property · Deeds, transfers & disputes · Rs. 5,000'},
+ {name:'Wills & Probate',price:5000,cat:'property',img:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=80',desc:'Property · Wills & estate matters · Rs. 5,000'},
+ {name:'Company & Business Law',price:10000,cat:'corp',img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80',desc:'Corporate · Registration & contracts · Rs. 10,000'},
+ {name:'Labour & Employment',price:8000,cat:'corp',img:'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=80',desc:'Corporate · Dismissal & disputes · Rs. 8,000'},
+ {name:'Criminal Defence',price:7500,cat:'dispute',img:'https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=600&q=80',desc:'Disputes · Bail & defence · Rs. 7,500'},
+ {name:'Accident Claims',price:0,cat:'dispute',img:'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=600&q=80',desc:'Disputes · No win, no fee · First consultation FREE'}
+];
+let curFilter='all';
+function renderAreas(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=AREAS.filter(a=>(curFilter==='all'||a.cat===curFilter)&&(!q||a.name.toLowerCase().includes(q)||a.desc.toLowerCase().includes(q)));
+  document.getElementById('areaGrid').innerHTML=list.map(a=>`
+  <div class="card"><img src="${a.img}" alt="${a.name}" loading="lazy"><h3 style="margin-top:8px">${a.name}</h3><p>${a.desc}</p><p class="price" style="margin-top:6px">${a.price===0?'First consultation FREE':'Rs. '+a.price.toLocaleString()}</p><button class="btn" style="width:100%;margin-top:8px" onclick="pickArea('${a.name}',${a.price})">Book a Consultation →</button></div>`).join('')||'<p style="color:#64748b">No practice areas match — try “property” or “divorce”. 😊</p>';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderAreas();}
+function pickArea(name,price){
+  const sel=document.getElementById('areaSel');
+  for(let i=0;i<sel.options.length;i++){if(sel.options[i].text.indexOf(name)===0){sel.selectedIndex=i;break;}}
+  updFee();
+  document.getElementById('consult').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓');
+}
+function updFee(){
+  const v=Number(document.getElementById('areaSel').value);
+  document.getElementById('feeOut').textContent=v===0?'FREE':'Rs. '+v.toLocaleString();
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('areaSel');
+  const area=sel.options[sel.selectedIndex].text;
+  const lang=document.getElementById('lang').value;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const tm=document.getElementById('tm').value;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  const fee=document.getElementById('feeOut').textContent;
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Perera & Associates! I want to book a consultation:\n• '+area+'\n• Language: '+lang+'\n• Date: '+dt+' at '+tm+'\n• Consultation Fee: '+fee+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+2);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderAreas();
+</script>
 </body></html>
