@@ -1,35 +1,118 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cinnamon Bay Hotel — Demo by Udan Digital</title>
+<title>Cinnamon Bay Hotel — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium hotel website demo — rooms, live price calculator, booking, gallery and reviews.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
 .demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#0c4a6e,#0284c7);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.topnav b{font-size:20px} .topnav a{margin-left:14px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+.hero{position:relative;color:#fff;text-align:center;padding:90px 20px 70px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:52px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#38bdf8;color:#082f49;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.stars{color:#fbbf24;font-size:20px;letter-spacing:2px}
+.btn{display:inline-block;background:#0284c7;color:#fff;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#0284c7;border:2px solid #0284c7;padding:11px 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:48px 20px} h2{font-size:30px} .sub{color:#64748b;max-width:720px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#0c4a6e;font-size:20px}
-.btn{display:inline-block;background:#0c4a6e;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#0c4a6e;border:2px solid #0c4a6e;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#0284c7;font-size:20px}
+.chip{display:inline-block;background:#e0f2fe;color:#075985;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#0284c7;color:#fff;border-color:#0284c7}
+.room img{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+.room.selected{border:2px solid #0284c7;box-shadow:0 8px 24px rgba(2,132,199,.2)}
 input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #0c4a6e;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+.quote{background:#f0f9ff;border-left:4px solid #0284c7;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
 img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+.calc{background:#f0f9ff;border:1px solid #bae6fd;border-radius:16px;padding:24px}
+.calc .total{font-size:26px;font-weight:800;color:#0284c7}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}.hero h1{font-size:34px}.topnav a{display:none}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Hotel Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Cinnamon Bay Hotel</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🏨 Cinnamon Bay</b><span><a href="#rooms">Rooms</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#book">Book</a></span><a class="btn" style="padding:10px 18px" href="#book">Book Now →</a></div></div>
+<header class="hero"><span class="badge">● BEACHFRONT · MIRISSA · FROM $45 / NIGHT</span><h1 style="margin-top:14px">Cinnamon Bay<br>Hotel</h1><p>Step out of your room onto the sand — sea-view rooms, pool, restaurant and spa.</p><p class="stars" style="margin-top:10px">★★★★★ 4.8 · 860 reviews</p><p style="margin-top:20px"><a class="btn" href="#rooms">See Rooms &amp; Prices →</a> &nbsp; <a class="btn2" style="background:#fff" href="#book">Check Availability</a></p></header>
 
-<nav><b>🏨 Cinnamon Bay</b><span><a href="#rooms">Rooms</a><a href="#dining">Dining</a><a href="#book">Book</a></span></nav>
-<header><h1>Cinnamon Bay Hotel</h1><p>Beachfront hotel in Mirissa — sea-view rooms, pool, restaurant and spa. Direct booking, best rate guaranteed.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Book Your Stay →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=80" alt="Hotel"><h2 style="margin-top:24px">Why stay with us?</h2><div class="grid">
-<div class="card"><h3>🏖️ Beachfront</h3><p>Step out of your room onto the sand. Sunset views from every balcony.</p></div>
+<div class="wrap" id="amenities"><h2>Why stay with us?</h2><div class="grid">
+<div class="card"><h3>🏖️ Beachfront</h3><p>Sunset views from every balcony. Private beach area with sunbeds.</p></div>
 <div class="card"><h3>🏊 Pool &amp; Spa</h3><p>Outdoor pool, Ayurveda spa and a beach bar.</p></div>
-<div class="card"><h3>🍽️ Restaurant</h3><p>Sri Lankan &amp; Western food, fresh seafood daily.</p></div></div></div>
-<div class="wrap" id="rooms"><h2>Rooms &amp; Rates</h2><table><tr><th>Room</th><th>Per night</th><th>Includes</th></tr><tr><td>Standard Room</td><td>$45</td><td>Breakfast • Wi-Fi • AC</td></tr><tr><td>Deluxe Sea View ⭐</td><td>$75</td><td>Breakfast • Sea view • Balcony</td></tr><tr><td>Family Suite</td><td>$120</td><td>Breakfast • 2 rooms • Pool view</td></tr></table></div>
-<div class="wrap" id="dining"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Room"><img class="ph" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Room"><img class="ph" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80" alt="Pool"></div>
-<div class="quote"><p>“Perfect beach hotel — clean rooms, great food, staff so friendly. We will be back!”</p><b>— Sarah, UK ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Book Your Stay</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="hn" required><label>Check-in</label><input id="hd" type="date" required><label>Room</label><select id="hr"><option>Deluxe Sea View — $75</option><option>Standard Room — $45</option><option>Family Suite — $120</option></select><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="card"><h3>🍽️ Restaurant</h3><p>Sri Lankan &amp; Western food, fresh seafood daily.</p></div>
+<div class="card"><h3>📶 Free Wi-Fi</h3><p>Fast Wi-Fi in every room and the pool area.</p></div>
+<div class="card"><h3>✈️ Airport Pickup</h3><p>We pick you up from Bandaranaike Airport.</p></div>
+<div class="card"><h3>👨‍👩‍👧 Family Friendly</h3><p>Family suites, kids pool and babysitting on request.</p></div></div></div>
 
-<footer><b style="color:#fff">Cinnamon Bay Hotel</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Cinnamon Bay! I want to book '+document.getElementById('hr').value+' from '+document.getElementById('hd').value+'. Name: '+document.getElementById('hn').value),'_blank');}</script>
+<div class="wrap" id="rooms"><h2>Rooms &amp; Rates</h2><p class="sub">Pick a room — the booking calculator below updates live with your dates.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Rooms</button>
+<button data-f="sea" onclick="setFilter('sea',this)">🌊 Sea View</button>
+<button data-f="family" onclick="setFilter('family',this)">👨‍👩‍👧 Family</button>
+<button data-f="budget" onclick="setFilter('budget',this)">💰 Budget</button>
+</div>
+<div class="grid" id="roomGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="book"><div class="calc"><h2>Check Availability &amp; Price</h2><p class="sub">Choose your dates — the total updates live. No payment now, pay at the hotel.</p>
+<div class="grid2" style="margin-top:16px">
+<div><label>Room</label><select id="room" onchange="calc()"><option value="45">Standard Room — $45 / night</option><option value="75" selected>Deluxe Sea View — $75 / night</option><option value="120">Family Suite — $120 / night</option><option value="95">Pool View Room — $95 / night</option></select></div>
+<div><label>Guests</label><select id="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option></select></div>
+<div><label>Check-in</label><input id="ci" type="date" onchange="calc()"></div>
+<div><label>Check-out</label><input id="co" type="date" onchange="calc()"></div>
+</div>
+<p style="margin-top:18px"><span id="nights">3 nights</span> · <span class="total" id="total">$225</span> <span style="color:#64748b">· breakfast included · free cancellation 48h before</span></p>
+<form onsubmit="book(event)" style="max-width:560px;margin-top:14px"><label>Your Name</label><input id="hn" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div></div>
+
+<div class="wrap" id="gallery"><h2>Gallery &amp; Reviews</h2><div class="grid">
+<img class="ph" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Room"><img class="ph" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Room"><img class="ph" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80" alt="Pool"></div>
+<div class="quote"><p>“Perfect beach hotel — clean rooms, great food, staff so friendly. We will be back!”</p><b>— Sarah, UK ★★★★★</b></div>
+<div class="quote"><p>“Woke up to the sea every morning. Best value in Mirissa.”</p><b>— Lukas, Germany ★★★★★</b></div></div>
+
+<div class="wrap"><h2>Find Us</h2><p>📍 Beach Road, Mirissa, Sri Lanka • ☎️ +94 41 225 1234 • ✉️ stay@cinnamonbay.lk</p><p style="margin-top:12px"><a class="btn" href="https://wa.me/9477XXXXXXX?text=Hi%20Cinnamon%20Bay!">Message on WhatsApp →</a></p></div>
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Cinnamon Bay Hotel</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const ROOMS=[
+ {name:'Standard Room',price:45,cat:'budget',img:'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',desc:'Queen bed • AC • Wi-Fi • Breakfast',tag:'BUDGET'},
+ {name:'Deluxe Sea View',price:75,cat:'sea',img:'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80',desc:'Sea view • Balcony • Breakfast • Pool access',tag:'⭐ MOST POPULAR'},
+ {name:'Pool View Room',price:95,cat:'sea',img:'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80',desc:'Pool view • King bed • Breakfast • Spa discount',tag:'POOL VIEW'},
+ {name:'Family Suite',price:120,cat:'family',img:'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=800&q=80',desc:'2 rooms • Sleeps 4 • Breakfast • Kids stay free',tag:'FAMILY'}
+];
+let curFilter='all';
+function renderRooms(){
+  const g=document.getElementById('roomGrid');
+  g.innerHTML=ROOMS.filter(r=>curFilter==='all'||r.cat===curFilter).map(r=>`
+  <div class="card room" id="room-${r.price}"><img src="${r.img}" alt="${r.name}" loading="lazy"><span class="chip" style="margin-top:10px;display:inline-block">${r.tag}</span><h3 style="margin-top:8px">${r.name}</h3><p>${r.desc}</p><p class="price">$${r.price} <span style="font-size:14px;color:#64748b">/ night</span></p><button class="btn" style="margin-top:10px" onclick="selectRoom(${r.price},'${r.name}')">Select This Room →</button></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderRooms();}
+function selectRoom(price,name){
+  document.getElementById('room').value=String(price);
+  document.querySelectorAll('.room').forEach(x=>x.classList.remove('selected'));
+  const el=document.getElementById('room-'+price); if(el) el.classList.add('selected');
+  calc(); showToast(name+' selected ✓');
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',1800);}
+function nights(){
+  const ci=new Date(document.getElementById('ci').value), co=new Date(document.getElementById('co').value);
+  const n=Math.round((co-ci)/86400000); return (isNaN(n)||n<1)?3:n;
+}
+function calc(){
+  const price=parseInt(document.getElementById('room').value,10)||75;
+  const n=nights();
+  document.getElementById('nights').textContent=n+(n===1?' night':' nights');
+  document.getElementById('total').textContent='$'+(price*n).toLocaleString();
+}
+function book(e){
+  e.preventDefault();
+  const room=document.getElementById('room');
+  const roomName=room.options[room.selectedIndex].text;
+  const n=nights(); const total='$'+(parseInt(room.value,10)*n).toLocaleString();
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Cinnamon Bay! I want to book '+roomName+' for '+n+' nights ('+document.getElementById('ci').value+' to '+document.getElementById('co').value+'), '+document.getElementById('guests').value+'. Total: '+total+'. Name: '+document.getElementById('hn').value),'_blank');
+}
+(function init(){
+  const t=new Date(), c=new Date(); c.setDate(c.getDate()+3);
+  const f=d=>d.toISOString().slice(0,10);
+  document.getElementById('ci').value=f(t); document.getElementById('co').value=f(c);
+  renderRooms(); calc();
+})();
+</script>
 </body></html>
