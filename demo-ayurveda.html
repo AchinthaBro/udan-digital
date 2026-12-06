@@ -1,36 +1,142 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AyurLife Wellness Centre — Demo by Udan Digital</title>
+<title>AyurLife — Ayurveda &amp; Wellness — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium ayurveda centre demo — treatments, packages, live booking and WhatsApp confirmation.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#14532d,#16a34a);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#14532d;font-size:20px}
-.btn{display:inline-block;background:#14532d;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#14532d;border:2px solid #14532d;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #14532d;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#f7fee7}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#65a30d;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #d9f99d;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#4d7c0f;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#ecfccb;color:#365314;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#65a30d;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#65a30d;border:2px solid #65a30d;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #d9f99d;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#65a30d;font-size:20px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#ecfccb;color:#3f6212;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #d9f99d;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#65a30d;color:#fff;border-color:#65a30d}
+input,select,textarea{width:100%;padding:11px;border:1px solid #d9f99d;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #65a30d;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#65a30d,#0d9488);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#65a30d;display:block}
+.box{background:#fff;border:1px solid #d9f99d;border-radius:16px;padding:24px}
+.plan{border:2px solid #d9f99d;border-radius:16px;padding:20px;background:#fff;cursor:pointer} .plan.on{border-color:#65a30d;box-shadow:0 0 0 3px #ecfccb}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#475569} .plan li::before{content:'✓ ';color:#65a30d;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Ayurveda Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — AyurLife</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🌿 AyurLife</b><span><a href="#treatments">Treatments</a><a href="#packages">Packages</a><a href="#book">Book →</a></span></div></div>
+<header class="hero"><span class="badge">● OPEN TODAY 8 AM – 7 PM · 4.9 ★ (850 reviews) · REGISTERED PHYSICIANS</span><h1 style="margin-top:14px">AyurLife</h1><p>Authentic Ayurveda for body and mind — massages, detox, Panchakarma and herbal care by registered physicians.</p><p style="margin-top:18px"><a class="btn" href="#book">Book a Treatment →</a> <a class="btn2" href="#treatments">See Treatments ↓</a></p></header>
 
-<nav><b>🌿 AyurLife</b><span><a href="#treatments">Treatments</a><a href="#packages">Packages</a><a href="#book">Book</a></span></nav>
-<header><h1>AyurLife Wellness Centre</h1><p>Authentic Ayurveda treatments, herbal medicine &amp; wellness retreats — by qualified Ayurveda doctors. Galle &amp; Colombo.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Book a Treatment →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1100&q=80" alt="Spa treatment"><h2 style="margin-top:24px">Heal naturally</h2><div class="grid">
-<div class="card"><h3>🌿 Ayurveda Doctors</h3><p>Qualified BAMS doctors — consultation before every treatment.</p></div>
-<div class="card"><h3>👐 Traditional Treatments</h3><p>Abhyanga, Shirodhara, herbal steam &amp; more.</p></div>
-<div class="card"><h3>🧘 Yoga &amp; Meditation</h3><p>Daily classes with every package.</p></div></div></div>
-<div class="wrap" id="treatments"><h2>Treatments &amp; Prices</h2><table><tr><th>Treatment</th><th>Duration</th><th>Price</th></tr><tr><td>Full Body Massage</td><td>60 min</td><td>Rs. 5,000</td></tr><tr><td>Shirodhara ⭐</td><td>45 min</td><td>Rs. 6,500</td></tr><tr><td>Herbal Steam Bath</td><td>30 min</td><td>Rs. 3,000</td></tr><tr><td>Doctor Consultation</td><td>30 min</td><td>Rs. 2,000</td></tr></table></div>
-<div class="wrap" id="packages"><h2>Wellness Packages</h2><table><tr><th>Package</th><th>Days</th><th>Price</th></tr><tr><td>Relax — 3 days</td><td>3</td><td>Rs. 45,000</td></tr><tr><td>Detox — 7 days ⭐</td><td>7</td><td>Rs. 95,000</td></tr><tr><td>Rejuvenate — 14 days</td><td>14</td><td>Rs. 175,000</td></tr></table>
-<div class="grid" style="margin-top:16px"><img class="ph" src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=800&q=80" alt="Massage"><img class="ph" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Spa"><img class="ph" src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=800&q=80" alt="Wellness"></div>
-<div class="quote"><p>“After 7 days I felt like a new person. The doctors really listen.”</p><b>— Emma, Australia ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Book a Treatment</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="an" required><label>Treatment</label><select id="at"><option>Full Body Massage — Rs. 5,000</option><option>Shirodhara — Rs. 6,500</option><option>Detox 7-day Package — Rs. 95,000</option></select><label>Date</label><input id="ad" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 Wellness Offer</h2><p>Detox 7-day package Rs. 95,000 (was Rs. 120,000) · Free consultation with any treatment · 10% off for couples</p></div></div>
 
-<footer><b style="color:#fff">AyurLife Wellness Centre</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi AyurLife! I want '+document.getElementById('at').value+' on '+document.getElementById('ad').value+'. Name: '+document.getElementById('an').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>15,000+</b><p>Guests treated</p></div>
+<div class="card stat"><b>8</b><p>Registered physicians</p></div>
+<div class="card stat"><b>12</b><p>Years of healing</p></div>
+<div class="card stat"><b>4.9★</b><p>Guest rating</p></div></div></div>
+
+<div class="wrap" id="treatments"><h2>Treatments</h2><p class="sub">Filter by treatment type. Tap a treatment to select it — the booking form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Treatments</button>
+<button data-f="massage" onclick="setFilter('massage',this)">💆 Massage</button>
+<button data-f="detox" onclick="setFilter('detox',this)">🍃 Detox</button>
+<button data-f="therapy" onclick="setFilter('therapy',this)">🧘 Therapy</button>
+<button data-f="beauty" onclick="setFilter('beauty',this)">✨ Beauty</button>
+</div>
+<div class="grid" id="workGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="packages"><h2>Wellness Packages</h2><p class="sub">Tap a package to select it — the booking form fills itself.</p>
+<div class="grid" style="margin-top:20px">
+<div class="plan" id="pkg-day" onclick="pickPkg('Day Spa Package',15000,this)"><span class="chip">1 DAY</span><h3 style="margin-top:8px">Day Spa</h3><p class="price">Rs. 15,000</p><ul><li>Full body massage (90 min)</li><li>Herbal steam bath</li><li>Healthy lunch included</li></ul></div>
+<div class="plan on" id="pkg-detox" onclick="pickPkg('Detox 7 Days',95000,this)"><span class="chip">MOST POPULAR · WAS Rs. 120,000</span><h3 style="margin-top:8px">Detox 7 Days</h3><p class="price">Rs. 95,000</p><ul><li>7-day Panchakarma program</li><li>Doctor consultation daily</li><li>Herbal meals + stay</li></ul></div>
+<div class="plan" id="pkg-couple" onclick="pickPkg('Couple Retreat (2 Days)',45000,this)"><span class="chip">10% OFF FOR COUPLES</span><h3 style="margin-top:8px">Couple Retreat</h3><p class="price">Rs. 45,000</p><ul><li>2-day retreat for two</li><li>Couple massage + yoga</li><li>Herbal meals included</li></ul></div>
+</div></div>
+
+<div class="wrap" id="book"><h2>Book Your Treatment</h2><p class="sub">Pick a treatment or package, choose your date — we confirm on WhatsApp within an hour.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Treatment / Package</label><select id="pkgSel" onchange="updPkg()"><option value="8000">Abhyanga Full Body Massage — Rs. 8,000</option><option value="12000">Shirodhara Therapy — Rs. 12,000</option><option value="15000">Day Spa Package — Rs. 15,000</option><option value="95000" selected>Detox 7 Days — Rs. 95,000</option><option value="45000">Couple Retreat (2 Days) — Rs. 45,000</option><option value="6000">Herbal Facial — Rs. 6,000</option></select></div>
+<div><label>Date</label><input id="dt" type="date"></div>
+<div><label>Time</label><select id="tm"><option>8:00 AM</option><option>10:00 AM</option><option>1:00 PM</option><option>3:00 PM</option><option>5:00 PM</option></select></div>
+<div><label>Physician</label><select id="doc"><option>Dr. Anuradha Silva (Ayurveda Physician)</option><option>Dr. Chamari Perera (Panchakarma Specialist)</option><option>Any available physician</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Price: <b id="priceOut" style="color:#65a30d">Rs. 95,000</b> <span style="color:#64748b;font-size:13px">· Free consultation included</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Book on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Guests Say</h2>
+<div class="quote"><p>“The 7-day detox changed my life. I feel lighter, calmer and full of energy.”</p><b>— Nadeesha, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Best massage in Sri Lanka. The doctors really understand your body.”</p><b>— Emma, UK ★★★★★</b></div>
+<div class="quote"><p>“Peaceful place, kind people, authentic Ayurveda. I come every year.”</p><b>— Daniel, Germany ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">AyurLife</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const WORKS=[
+ {name:'Abhyanga Full Body Massage',price:8000,cat:'massage',img:'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80',desc:'Massage · 90 min · Rs. 8,000'},
+ {name:'Head & Shoulder Massage',price:5000,cat:'massage',img:'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80',desc:'Massage · 60 min · Rs. 5,000'},
+ {name:'Foot Reflexology',price:4500,cat:'massage',img:'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80',desc:'Massage · 45 min · Rs. 4,500'},
+ {name:'Detox 7 Days Program',price:95000,cat:'detox',img:'https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=600&q=80',desc:'Detox · 7 days · Rs. 95,000'},
+ {name:'Herbal Steam Bath',price:3500,cat:'detox',img:'https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=600&q=80',desc:'Detox · 30 min · Rs. 3,500'},
+ {name:'Panchakarma Cleansing',price:25000,cat:'detox',img:'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80',desc:'Detox · 3 days · Rs. 25,000'},
+ {name:'Shirodhara Therapy',price:12000,cat:'therapy',img:'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=600&q=80',desc:'Therapy · 60 min · Rs. 12,000'},
+ {name:'Yoga & Meditation',price:3000,cat:'therapy',img:'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80',desc:'Therapy · 60 min · Rs. 3,000'},
+ {name:'Stress Relief Therapy',price:9000,cat:'therapy',img:'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80',desc:'Therapy · 75 min · Rs. 9,000'},
+ {name:'Herbal Facial',price:6000,cat:'beauty',img:'https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=600&q=80',desc:'Beauty · 60 min · Rs. 6,000'},
+ {name:'Hair & Scalp Treatment',price:7000,cat:'beauty',img:'https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80',desc:'Beauty · 75 min · Rs. 7,000'},
+ {name:'Body Scrub & Wrap',price:8000,cat:'beauty',img:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80',desc:'Beauty · 60 min · Rs. 8,000'}
+];
+let curFilter='all';
+function renderWorks(){
+  const list=WORKS.filter(w=>curFilter==='all'||w.cat===curFilter);
+  document.getElementById('workGrid').innerHTML=list.map(w=>`
+  <div class="card"><img src="${w.img}" alt="${w.name}" loading="lazy"><h3 style="margin-top:8px">${w.name}</h3><p>${w.desc}</p><p class="price" style="margin-top:6px">Rs. ${w.price.toLocaleString()}</p><button class="btn" style="width:100%;margin-top:8px" onclick="pickWork('${w.name}',${w.price})">Book This →</button></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderWorks();}
+function pickWork(name,price){
+  const sel=document.getElementById('pkgSel');
+  let found=false;
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;found=true;break;}}
+  if(!found){sel.selectedIndex=0;}
+  updPkg();
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function pickPkg(name,price,el){
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));el.classList.add('on');
+  const sel=document.getElementById('pkgSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updPkg();
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function updPkg(){
+  const sel=document.getElementById('pkgSel');
+  document.getElementById('priceOut').textContent='Rs. '+Number(sel.value).toLocaleString();
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));
+  const map={15000:'pkg-day',95000:'pkg-detox',45000:'pkg-couple'};
+  if(map[Number(sel.value)]) document.getElementById(map[Number(sel.value)]).classList.add('on');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('pkgSel');
+  const pkg=sel.options[sel.selectedIndex].text;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const tm=document.getElementById('tm').value;
+  const doc=document.getElementById('doc').value;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi AyurLife! I want to book:\n• '+pkg+'\n• Date: '+dt+' at '+tm+'\n• Physician: '+doc+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+2);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderWorks();
+</script>
 </body></html>
