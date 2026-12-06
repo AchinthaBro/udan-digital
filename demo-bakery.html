@@ -1,35 +1,154 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sweet Home Bakery — Demo by Udan Digital</title>
+<title>Sweet Home Bakery — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium bakery demo — cakes, breads and pastries with a working cart, custom cake orders and WhatsApp checkout.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#92400e,#f59e0b);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#92400e;font-size:20px}
-.btn{display:inline-block;background:#92400e;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#92400e;border:2px solid #92400e;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #92400e;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff7ed}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#ea580c;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #fed7aa;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #fed7aa;border-radius:999px;font:inherit}
+.cartbtn{background:#ea580c;color:#fff;border:0;padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer;font-size:14px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#ffedd5;color:#7c2d12;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#ea580c;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#ea580c;border:2px solid #ea580c;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px} .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #fed7aa;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#ea580c;font-size:18px} .old{text-decoration:line-through;color:#94a3b8;font-size:14px;font-weight:400}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #fed7aa;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#ea580c;color:#fff;border-color:#ea580c}
+input,select,textarea{width:100%;padding:11px;border:1px solid #fed7aa;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #ea580c;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#ea580c,#dc2626);color:#fff;border-radius:16px;padding:20px}
+.add{width:100%;background:#ea580c;color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;cursor:pointer;margin-top:10px}
+.box{background:#fff;border:1px solid #fed7aa;border-radius:16px;padding:24px}
+.drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100%;background:#fff;box-shadow:-8px 0 30px rgba(0,0,0,.2);z-index:200;transition:right .3s;padding:20px;overflow:auto}
+.drawer.open{right:0}
+.cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #fed7aa;font-size:14px;align-items:center}
+.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #fed7aa;background:#fff;cursor:pointer;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid3{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Bakery Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Sweet Home Bakery</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🍰 Sweet Home Bakery</b><input id="q" type="search" placeholder="🔍 Search — try ‘cake’, ‘bread’, ‘bun’…" oninput="renderProducts()"><button class="cartbtn" onclick="openCart()">🧁 Basket (<span id="cartCount">0</span>) · <span id="cartMini">Rs. 0</span></button></div></div>
+<header class="hero"><span class="badge">● FRESH DAILY · 4.9 ★ (980 reviews) · COLOMBO</span><h1 style="margin-top:14px">Sweet Home Bakery</h1><p>Freshly baked every morning — birthday cakes, breads, pastries and sweets, made with love.</p><p style="margin-top:18px"><a class="btn" href="#shop">Shop Fresh Bakes →</a> <a class="btn2" href="#custom">Custom Cake ↓</a></p></header>
 
-<nav><b>🍰 Sweet Home</b><span><a href="#cakes">Cakes</a><a href="#menu">Menu</a><a href="#order">Order</a></span></nav>
-<header><h1>Sweet Home Bakery</h1><p>Fresh bread, cakes &amp; pastries baked every morning — birthday cakes made to order. Colombo &amp; delivery islandwide.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#order">Order a Cake →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1100&q=80" alt="Bakery"><h2 style="margin-top:24px">Baked fresh daily</h2><div class="grid">
-<div class="card"><h3>🎂 Birthday Cakes</h3><p>From Rs. 3,500 — your design, your flavour.</p></div>
-<div class="card"><h3>🍞 Fresh Bread</h3><p>From Rs. 250 — baked at 6 AM every day.</p></div>
-<div class="card"><h3>🧁 Cupcakes &amp; Pastries</h3><p>From Rs. 150 — perfect for parties.</p></div></div></div>
-<div class="wrap" id="cakes"><h2>Cake Price List</h2><table><tr><th>Cake</th><th>Price</th></tr><tr><td>Chocolate Cake — 1 kg ⭐</td><td>Rs. 3,500</td></tr><tr><td>Butter Cake — 1 kg</td><td>Rs. 2,800</td></tr><tr><td>Wedding Cake — 3 tier</td><td>Rs. 25,000</td></tr><tr><td>Cupcakes — box of 6</td><td>Rs. 900</td></tr></table></div>
-<div class="wrap" id="menu"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Cake"><img class="ph" src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80" alt="Cake"><img class="ph" src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=800&q=80" alt="Bakery"></div>
-<div class="quote"><p>“The chocolate cake was the best at the party — everyone asked where it was from!”</p><b>— Amaya ★★★★★</b></div></div>
-<div class="wrap" id="order"><h2>Order a Cake</h2><form onsubmit="order(event)" style="max-width:560px"><label>Your Name</label><input id="bn" required><label>Cake</label><select id="bc"><option>Chocolate Cake 1kg — Rs. 3,500</option><option>Butter Cake 1kg — Rs. 2,800</option><option>Wedding Cake — Rs. 25,000</option></select><label>Needed Date</label><input id="bd" type="date" required><button class="btn" style="margin-top:12px">Order on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 Weekend Offer</h2><p>Buy 2 get 1 free on all buns &amp; pastries · 10% off birthday cakes ordered 3 days ahead · Free delivery over Rs. 3,000</p></div></div>
 
-<footer><b style="color:#fff">Sweet Home Bakery</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function order(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Sweet Home! I want '+document.getElementById('bc').value+' for '+document.getElementById('bd').value+'. Name: '+document.getElementById('bn').value),'_blank');}</script>
+<div class="wrap" id="shop"><h2>Fresh From the Oven</h2><p class="sub">Search, filter and add to your basket — your total updates live, then checkout on WhatsApp.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Bakes</button>
+<button data-f="cake" onclick="setFilter('cake',this)">🎂 Cakes</button>
+<button data-f="bread" onclick="setFilter('bread',this)">🍞 Breads</button>
+<button data-f="pastry" onclick="setFilter('pastry',this)">🥐 Pastries</button>
+<button data-f="sweet" onclick="setFilter('sweet',this)">🍬 Sweets</button>
+</div>
+<div class="grid" id="productGrid" style="margin-top:20px"></div>
+<p id="empty" style="display:none;text-align:center;color:#64748b;padding:30px">No bakes match — try “cake” or “bread”. 😊</p></div>
+
+<div class="wrap" id="custom"><h2>Order a Custom Cake</h2><p class="sub">Pick a size and flavour — the price updates live, then order on WhatsApp.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Cake Size</label><select id="cakeSize" onchange="updCake()"><option value="2500">1 kg — Rs. 2,500</option><option value="4500" selected>2 kg — Rs. 4,500</option><option value="6500">3 kg — Rs. 6,500</option></select></div>
+<div><label>Flavour</label><select id="cakeFlav"><option>Chocolate</option><option>Butter Cake</option><option>Vanilla</option><option>Red Velvet</option><option>Fruit Cake</option></select></div>
+<div><label>Needed Date</label><input id="cakeDt" type="date"></div>
+<div><label>Message on Cake</label><input id="cakeMsg" placeholder="e.g. Happy Birthday Nethu!"></div>
+<div><label>Your Name</label><input id="cakeNm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="cakePh" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Custom cake price: <b id="cakePrice" style="color:#ea580c">Rs. 4,500</b></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="orderCake()">Order Custom Cake on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>Why Sweet Home?</h2><div class="grid3">
+<div class="card"><h3>🌅 Baked Fresh Daily</h3><p>Everything is baked at 5 AM — never yesterday's stock.</p></div>
+<div class="card"><h3>🚚 Fast Delivery</h3><p>Same-day delivery in Colombo. Free over Rs. 3,000.</p></div>
+<div class="card"><h3>🎂 Custom Cakes</h3><p>Any design, any flavour — order 3 days ahead.</p></div></div>
+<div class="quote"><p>“The chocolate birthday cake was the best we've ever had — and it looked beautiful!”</p><b>— Nadeesha, Colombo ★★★★★</b></div></div>
+
+<div class="drawer" id="drawer"><h3>🧁 Your Basket</h3><p style="color:#64748b;font-size:14px">Sweet Home Bakery — fresh daily</p><div id="cartItems" style="margin-top:12px"></div>
+<p style="margin-top:14px;font-size:14px">Subtotal: <b id="subTotal">Rs. 0</b><br>Delivery: <b id="delFee">Rs. 250</b> <span style="color:#ea580c" id="freeNote"></span><br><span style="font-size:18px">Total: <b id="cartTotal">Rs. 0</b></span></p>
+<label style="margin-top:12px;display:block">Delivery Address</label><input id="addr" placeholder="e.g. 12 Galle Road, Colombo 03">
+<button class="btn" style="width:100%;margin-top:14px" onclick="checkout()">Checkout on WhatsApp →</button><button class="btn2" style="width:100%;margin-top:10px" onclick="closeCart()">Continue Shopping</button></div>
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Sweet Home Bakery</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const PRODUCTS=[
+ {name:'Chocolate Birthday Cake 1kg',price:2500,old:0,cat:'cake',img:'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80',tag:'BEST SELLER'},
+ {name:'Butter Cake 1kg',price:1800,old:0,cat:'cake',img:'https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Red Velvet Cake 1kg',price:3200,old:0,cat:'cake',img:'https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Fruit Cake 1kg',price:2800,old:3500,cat:'cake',img:'https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=600&q=80',tag:'20% OFF'},
+ {name:'Fresh Milk Bread',price:350,old:0,cat:'bread',img:'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Whole Wheat Bread',price:450,old:0,cat:'bread',img:'https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Garlic Bread Loaf',price:650,old:0,cat:'bread',img:'https://images.unsplash.com/photo-1573140401552-3fab0b24306f?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Croissant',price:450,old:0,cat:'pastry',img:'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Chicken Pastry',price:350,old:0,cat:'pastry',img:'https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Fish Bun',price:150,old:0,cat:'pastry',img:'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=600&q=80',tag:'BUY 2 GET 1'},
+ {name:'Egg Bun',price:120,old:0,cat:'pastry',img:'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80',tag:'BUY 2 GET 1'},
+ {name:'Chocolate Eclair',price:380,old:0,cat:'pastry',img:'https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Kavum (10 pcs)',price:800,old:0,cat:'sweet',img:'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Kokis (10 pcs)',price:600,old:0,cat:'sweet',img:'https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Milk Toffee Box',price:950,old:0,cat:'sweet',img:'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Cupcake Box (6 pcs)',price:1200,old:1500,cat:'cake',img:'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80',tag:'20% OFF'}
+];
+let cart={};
+let curFilter='all';
+function renderProducts(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=PRODUCTS.filter(p=>(curFilter==='all'||p.cat===curFilter)&&(!q||p.name.toLowerCase().includes(q)));
+  document.getElementById('productGrid').innerHTML=list.map(p=>`
+  <div class="card"><img src="${p.img}" alt="${p.name}" loading="lazy">${p.tag?`<span class="chip" style="margin-top:8px;display:inline-block">${p.tag}</span>`:''}<h3 style="margin-top:6px">${p.name}</h3><p class="price">Rs. ${p.price.toLocaleString()} ${p.old?`<span class="old">Rs. ${p.old.toLocaleString()}</span>`:''}</p><button class="add" onclick="addItem('${p.name}',${p.price})">+ Add to Basket</button></div>`).join('');
+  document.getElementById('empty').style.display=list.length?'none':'block';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderProducts();}
+function addItem(name,price){cart[name]=cart[name]||{price,qty:0};cart[name].qty++;updateCart();showToast(name+' added ✓');}
+function changeQty(key,d){cart[key].qty+=d;if(cart[key].qty<=0)delete cart[key];updateCart();}
+function totals(){
+  const items=Object.entries(cart);
+  const sub=items.reduce((s,[,v])=>s+v.price*v.qty,0);
+  const del=sub===0?0:(sub>=3000?0:250);
+  return {items,sub,del,total:sub+del};
+}
+function updateCart(){
+  const {items,sub,del,total}=totals();
+  const count=items.reduce((s,[,v])=>s+v.qty,0);
+  document.getElementById('cartCount').textContent=count;
+  document.getElementById('cartMini').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('subTotal').textContent='Rs. '+sub.toLocaleString();
+  document.getElementById('delFee').textContent=del===0?'FREE':'Rs. '+del;
+  document.getElementById('freeNote').textContent=sub>=3000?'🎉 Free delivery!':(sub>0?'· Add Rs. '+(3000-sub).toLocaleString()+' more for free delivery':'');
+  document.getElementById('cartTotal').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('cartItems').innerHTML=items.length?items.map(([n,v])=>`
+  <div class="cartline"><span>${n}<br><small style="color:#64748b">Rs. ${v.price.toLocaleString()} each</small></span><span class="qty"><button onclick="changeQty('${n}',-1)">−</button> ${v.qty} <button onclick="changeQty('${n}',1)">+</button></span><b>Rs. ${(v.price*v.qty).toLocaleString()}</b></div>`).join(''):'<p style="color:#64748b">Your basket is empty — add something fresh!</p>';
+}
+function openCart(){document.getElementById('drawer').classList.add('open');}
+function closeCart(){document.getElementById('drawer').classList.remove('open');}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',1800);}
+function checkout(){
+  const {items,sub,del,total}=totals();
+  if(!items.length){showToast('Your basket is empty!');return;}
+  const addr=document.getElementById('addr').value||'(address to confirm)';
+  const lines=items.map(([n,v])=>`• ${n} x${v.qty} — Rs. ${(v.price*v.qty).toLocaleString()}`).join('\n');
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Sweet Home Bakery! My order:\n'+lines+'\nSubtotal: Rs. '+sub.toLocaleString()+'\nDelivery: '+(del===0?'FREE':'Rs. '+del)+'\nTotal: Rs. '+total.toLocaleString()+'\nAddress: '+addr),'_blank');
+}
+function updCake(){
+  const sel=document.getElementById('cakeSize');
+  document.getElementById('cakePrice').textContent='Rs. '+Number(sel.value).toLocaleString();
+}
+function orderCake(){
+  const sel=document.getElementById('cakeSize');
+  const size=sel.options[sel.selectedIndex].text;
+  const flav=document.getElementById('cakeFlav').value;
+  const dt=document.getElementById('cakeDt').value||'(date to confirm)';
+  const msg=document.getElementById('cakeMsg').value||'';
+  const nm=document.getElementById('cakeNm').value||'(name to confirm)';
+  const ph=document.getElementById('cakePh').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Sweet Home Bakery! Custom cake order:\n• Size: '+size+'\n• Flavour: '+flav+'\n• Needed: '+dt+(msg?'\n• Message: '+msg:'')+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('cakeDt');const t=new Date();t.setDate(t.getDate()+3);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderProducts();updateCart();
+</script>
 </body></html>
