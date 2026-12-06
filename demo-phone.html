@@ -1,36 +1,153 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TechZone Mobile — Demo by Udan Digital</title>
+<title>TechZone — Phone Shop — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium phone shop demo — phones, accessories, repairs, working cart and WhatsApp checkout.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#f8fafc}
 .demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#1e293b,#0ea5e9);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#1e293b;font-size:20px}
-.btn{display:inline-block;background:#1e293b;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#1e293b;border:2px solid #1e293b;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #1e293b;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #dbeafe;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #dbeafe;border-radius:999px;font:inherit}
+.cartbtn{background:#2563eb;color:#fff;border:0;padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer;font-size:14px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#dbeafe;color:#1e3a8a;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#2563eb;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#2563eb;border:2px solid #2563eb;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px} .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #dbeafe;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#2563eb;font-size:18px} .old{text-decoration:line-through;color:#94a3b8;font-size:14px;font-weight:400}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#dbeafe;color:#1e40af;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #dbeafe;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#2563eb;color:#fff;border-color:#2563eb}
+input,select,textarea{width:100%;padding:11px;border:1px solid #dbeafe;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #2563eb;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;border-radius:16px;padding:20px}
+.add{width:100%;background:#2563eb;color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;cursor:pointer;margin-top:10px}
+.box{background:#fff;border:1px solid #dbeafe;border-radius:16px;padding:24px}
+.drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100%;background:#fff;box-shadow:-8px 0 30px rgba(0,0,0,.2);z-index:200;transition:right .3s;padding:20px;overflow:auto}
+.drawer.open{right:0}
+.cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #dbeafe;font-size:14px;align-items:center}
+.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #dbeafe;background:#fff;cursor:pointer;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid3{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Phone Shop Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — TechZone</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>📱 TechZone</b><input id="q" type="search" placeholder="🔍 Search — try ‘iPhone’, ‘Samsung’, ‘AirPods’…" oninput="renderProducts()"><button class="cartbtn" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>) · <span id="cartMini">Rs. 0</span></button></div></div>
+<header class="hero"><span class="badge">● GENUINE PHONES · 4.8 ★ (1,300 reviews) · 1-YEAR WARRANTY</span><h1 style="margin-top:14px">TechZone</h1><p>Latest phones, accessories &amp; expert repairs — genuine products, best prices, 1-year warranty.</p><p style="margin-top:18px"><a class="btn" href="#shop">Shop Phones →</a> <a class="btn2" href="#repair">Book a Repair ↓</a></p></header>
 
-<nav><b>📱 TechZone</b><span><a href="#phones">Phones</a><a href="#repair">Repairs</a><a href="#order">Order</a></span></nav>
-<header><h1>TechZone Mobile</h1><p>Latest phones, accessories &amp; fast repairs — genuine products, 1-year warranty, islandwide delivery.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#phones">Browse Phones →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1100&q=80" alt="Phones"><h2 style="margin-top:24px">Why TechZone?</h2><div class="grid">
-<div class="card"><h3>✅ Genuine Products</h3><p>100% genuine, sealed box, warranty card.</p></div>
-<div class="card"><h3>🔧 Repair in 1 Hour</h3><p>Screen, battery &amp; charging — most repairs in 1 hour.</p></div>
-<div class="card"><h3>🚚 Fast Delivery</h3><p>Colombo same-day, islandwide in 2 days.</p></div></div></div>
-<div class="wrap" id="phones"><h2>Phones &amp; Prices</h2><table><tr><th>Phone</th><th>Price</th></tr><tr><td>Samsung Galaxy A55</td><td>Rs. 115,000</td></tr><tr><td>iPhone 13 — 128GB ⭐</td><td>Rs. 185,000</td></tr><tr><td>Xiaomi Redmi Note 13</td><td>Rs. 68,000</td></tr><tr><td>OPPO Reno 11</td><td>Rs. 98,000</td></tr></table></div>
-<div class="wrap" id="repair"><h2>Repairs</h2><table><tr><th>Repair</th><th>Price</th><th>Time</th></tr><tr><td>Screen replacement</td><td>From Rs. 8,500</td><td>1 hour</td></tr><tr><td>Battery replacement</td><td>From Rs. 4,500</td><td>30 min</td></tr><tr><td>Charging port</td><td>From Rs. 3,500</td><td>1 hour</td></tr></table>
-<div class="grid" style="margin-top:16px"><img class="ph" src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80" alt="Phone"><img class="ph" src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80" alt="Phone repair"><img class="ph" src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=800&q=80" alt="Phone"></div>
-<div class="quote"><p>“Screen fixed in 45 minutes, price was fair. Best phone shop in town.”</p><b>— Ravindu ★★★★★</b></div></div>
-<div class="wrap" id="order"><h2>Order / Repair Booking</h2><form onsubmit="order(event)" style="max-width:560px"><label>Your Name</label><input id="pn" required><label>I want</label><select id="pi"><option>iPhone 13 — Rs. 185,000</option><option>Samsung A55 — Rs. 115,000</option><option>Screen repair</option></select><button class="btn" style="margin-top:12px">Order on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Week's Deals</h2><p>iPhone 13 — Rs. 15,000 off · Free tempered glass + cover with every phone · 0% instalments with selected cards</p></div></div>
 
-<footer><b style="color:#fff">TechZone Mobile</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function order(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi TechZone! I want '+document.getElementById('pi').value+'. Name: '+document.getElementById('pn').value),'_blank');}</script>
+<div class="wrap" id="shop"><h2>Shop Phones &amp; Accessories</h2><p class="sub">Search, filter and add to cart — your total updates live, then checkout on WhatsApp.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Products</button>
+<button data-f="iphone" onclick="setFilter('iphone',this)">🍎 iPhone</button>
+<button data-f="samsung" onclick="setFilter('samsung',this)">📱 Samsung</button>
+<button data-f="acc" onclick="setFilter('acc',this)">🎧 Accessories</button>
+</div>
+<div class="grid" id="productGrid" style="margin-top:20px"></div>
+<p id="empty" style="display:none;text-align:center;color:#64748b;padding:30px">No products match — try “iPhone” or “Samsung”. 😊</p></div>
+
+<div class="wrap" id="repair"><h2>Book a Repair</h2><p class="sub">Cracked screen? Battery dying? Book a repair — most fixes done in 1 hour.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Repair Type</label><select id="repType" onchange="updRepair()"><option value="15000">Screen Replacement — Rs. 15,000</option><option value="8500">Battery Replacement — Rs. 8,500</option><option value="5000">Charging Port Fix — Rs. 5,000</option><option value="12000">Water Damage Repair — Rs. 12,000</option><option value="3500">Software / Unlock — Rs. 3,500</option></select></div>
+<div><label>Phone Model</label><input id="repModel" placeholder="e.g. iPhone 13"></div>
+<div><label>Date</label><input id="repDt" type="date"></div>
+<div><label>Time</label><select id="repTm"><option>10:00 AM</option><option>12:00 PM</option><option>3:00 PM</option><option>5:00 PM</option></select></div>
+<div><label>Your Name</label><input id="repNm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="repPh" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Repair cost: <b id="repPrice" style="color:#2563eb">Rs. 15,000</b> <span style="color:#64748b;font-size:13px">· 90-day repair warranty</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="bookRepair()">Book Repair on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>Why TechZone?</h2><div class="grid3">
+<div class="card"><h3>✅ 100% Genuine</h3><p>All phones are brand new and genuine, with warranty.</p></div>
+<div class="card"><h3>🔧 Expert Repairs</h3><p>Certified technicians, original parts, 90-day warranty.</p></div>
+<div class="card"><h3>💳 Easy Payments</h3><p>Cash, card or 0% instalments. Island-wide delivery.</p></div></div>
+<div class="quote"><p>“Bought my iPhone 13 here — best price in Colombo and they set everything up for me.”</p><b>— Dulan, Colombo ★★★★★</b></div></div>
+
+<div class="drawer" id="drawer"><h3>🛒 Your Cart</h3><p style="color:#64748b;font-size:14px">TechZone — genuine phones, 1-year warranty</p><div id="cartItems" style="margin-top:12px"></div>
+<p style="margin-top:14px;font-size:14px">Subtotal: <b id="subTotal">Rs. 0</b><br>Delivery: <b id="delFee">Rs. 500</b> <span style="color:#2563eb" id="freeNote"></span><br><span style="font-size:18px">Total: <b id="cartTotal">Rs. 0</b></span></p>
+<label style="margin-top:12px;display:block">Delivery Address</label><input id="addr" placeholder="e.g. 12 Galle Road, Colombo 03">
+<button class="btn" style="width:100%;margin-top:14px" onclick="checkout()">Checkout on WhatsApp →</button><button class="btn2" style="width:100%;margin-top:10px" onclick="closeCart()">Continue Shopping</button></div>
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">TechZone</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const PRODUCTS=[
+ {name:'iPhone 13 (128GB)',price:185000,old:200000,cat:'iphone',img:'https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=600&q=80',tag:'Rs. 15,000 OFF'},
+ {name:'iPhone 14 (128GB)',price:245000,old:0,cat:'iphone',img:'https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'iPhone 12 (64GB)',price:145000,old:0,cat:'iphone',img:'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'iPhone 15 (256GB)',price:325000,old:0,cat:'iphone',img:'https://images.unsplash.com/photo-1603921326210-6edd2d60ca68?auto=format&fit=crop&w=600&q=80',tag:'NEW'},
+ {name:'Samsung Galaxy S23',price:215000,old:0,cat:'samsung',img:'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Samsung Galaxy A54',price:125000,old:0,cat:'samsung',img:'https://images.unsplash.com/photo-1567581935884-3349723552ca?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Samsung Galaxy S22',price:165000,old:0,cat:'samsung',img:'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Samsung Galaxy M34',price:85000,old:0,cat:'samsung',img:'https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'AirPods Pro (2nd Gen)',price:45000,old:0,cat:'acc',img:'https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=600&q=80',tag:'BEST SELLER'},
+ {name:'Samsung Galaxy Buds 2',price:25000,old:0,cat:'acc',img:'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Apple Watch SE',price:75000,old:0,cat:'acc',img:'https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Fast Charger 25W',price:4500,old:0,cat:'acc',img:'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Phone Cover + Tempered Glass',price:2500,old:0,cat:'acc',img:'https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Power Bank 20000mAh',price:8500,old:0,cat:'acc',img:'https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'iPhone 11 (128GB)',price:115000,old:0,cat:'iphone',img:'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=600&q=80',tag:''},
+ {name:'Samsung Galaxy A14',price:65000,old:0,cat:'samsung',img:'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=600&q=80',tag:''}
+];
+let cart={};
+let curFilter='all';
+function renderProducts(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=PRODUCTS.filter(p=>(curFilter==='all'||p.cat===curFilter)&&(!q||p.name.toLowerCase().includes(q)));
+  document.getElementById('productGrid').innerHTML=list.map(p=>`
+  <div class="card"><img src="${p.img}" alt="${p.name}" loading="lazy">${p.tag?`<span class="chip" style="margin-top:8px;display:inline-block">${p.tag}</span>`:''}<h3 style="margin-top:6px">${p.name}</h3><p class="price">Rs. ${p.price.toLocaleString()} ${p.old?`<span class="old">Rs. ${p.old.toLocaleString()}</span>`:''}</p><button class="add" onclick="addItem('${p.name}',${p.price})">+ Add to Cart</button></div>`).join('');
+  document.getElementById('empty').style.display=list.length?'none':'block';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderProducts();}
+function addItem(name,price){cart[name]=cart[name]||{price,qty:0};cart[name].qty++;updateCart();showToast(name+' added ✓');}
+function changeQty(key,d){cart[key].qty+=d;if(cart[key].qty<=0)delete cart[key];updateCart();}
+function totals(){
+  const items=Object.entries(cart);
+  const sub=items.reduce((s,[,v])=>s+v.price*v.qty,0);
+  const del=sub===0?0:(sub>=100000?0:500);
+  return {items,sub,del,total:sub+del};
+}
+function updateCart(){
+  const {items,sub,del,total}=totals();
+  const count=items.reduce((s,[,v])=>s+v.qty,0);
+  document.getElementById('cartCount').textContent=count;
+  document.getElementById('cartMini').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('subTotal').textContent='Rs. '+sub.toLocaleString();
+  document.getElementById('delFee').textContent=del===0?'FREE':'Rs. '+del;
+  document.getElementById('freeNote').textContent=sub>=100000?'🎉 Free delivery!':(sub>0?'· Add Rs. '+(100000-sub).toLocaleString()+' more for free delivery':'');
+  document.getElementById('cartTotal').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('cartItems').innerHTML=items.length?items.map(([n,v])=>`
+  <div class="cartline"><span>${n}<br><small style="color:#64748b">Rs. ${v.price.toLocaleString()} each</small></span><span class="qty"><button onclick="changeQty('${n}',-1)">−</button> ${v.qty} <button onclick="changeQty('${n}',1)">+</button></span><b>Rs. ${(v.price*v.qty).toLocaleString()}</b></div>`).join(''):'<p style="color:#64748b">Your cart is empty — add a phone or accessory!</p>';
+}
+function openCart(){document.getElementById('drawer').classList.add('open');}
+function closeCart(){document.getElementById('drawer').classList.remove('open');}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',1800);}
+function checkout(){
+  const {items,sub,del,total}=totals();
+  if(!items.length){showToast('Your cart is empty!');return;}
+  const addr=document.getElementById('addr').value||'(address to confirm)';
+  const lines=items.map(([n,v])=>`• ${n} x${v.qty} — Rs. ${(v.price*v.qty).toLocaleString()}`).join('\n');
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi TechZone! My order:\n'+lines+'\nSubtotal: Rs. '+sub.toLocaleString()+'\nDelivery: '+(del===0?'FREE':'Rs. '+del)+'\nTotal: Rs. '+total.toLocaleString()+'\nAddress: '+addr),'_blank');
+}
+function updRepair(){
+  const sel=document.getElementById('repType');
+  document.getElementById('repPrice').textContent='Rs. '+Number(sel.value).toLocaleString();
+}
+function bookRepair(){
+  const sel=document.getElementById('repType');
+  const rep=sel.options[sel.selectedIndex].text;
+  const model=document.getElementById('repModel').value||'(model to confirm)';
+  const dt=document.getElementById('repDt').value||'(date to confirm)';
+  const tm=document.getElementById('repTm').value;
+  const nm=document.getElementById('repNm').value||'(name to confirm)';
+  const ph=document.getElementById('repPh').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi TechZone! Repair booking:\n• '+rep+'\n• Phone: '+model+'\n• Date: '+dt+' at '+tm+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('repDt');const t=new Date();t.setDate(t.getDate()+1);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderProducts();updateCart();
+</script>
 </body></html>
