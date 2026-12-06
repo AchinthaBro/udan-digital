@@ -1,35 +1,143 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BrandBoost Digital Agency — Demo by Udan Digital</title>
+<title>BrandBoost — Digital Agency — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium digital agency demo — services, live search, project quote calculator and WhatsApp quotes.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#6d28d9,#db2777);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#6d28d9;font-size:20px}
-.btn{display:inline-block;background:#6d28d9;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#6d28d9;border:2px solid #6d28d9;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #6d28d9;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#faf5ff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#7c3aed;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e9d5ff;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #e9d5ff;border-radius:999px;font:inherit}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#ede9fe;color:#5b21b6;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#7c3aed;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#7c3aed;border:2px solid #7c3aed;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #e9d5ff;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#7c3aed;font-size:18px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#ede9fe;color:#6b21a8;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #e9d5ff;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#7c3aed;color:#fff;border-color:#7c3aed}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e9d5ff;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #7c3aed;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#7c3aed,#4c1d95);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#7c3aed;display:block}
+.box{background:#fff;border:1px solid #e9d5ff;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Digital Agency Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — BrandBoost</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🚀 BrandBoost</b><input id="q" type="search" placeholder="🔍 Search services — try ‘website’, ‘logo’, ‘ads’…" oninput="renderServices()"><a class="btn" href="#quote">Get a Free Quote →</a></div></div>
+<header class="hero"><span class="badge">● 150+ BRANDS GROWN · 4.9 ★ (980 reviews) · FREE STRATEGY CALL</span><h1 style="margin-top:14px">BrandBoost</h1><p>Digital agency — websites, branding, ads and content that turn clicks into customers.</p><p style="margin-top:18px"><a class="btn" href="#services">Our Services →</a> <a class="btn2" href="#calc">Project Calculator ↓</a></p></header>
 
-<nav><b>🚀 BrandBoost</b><span><a href="#services">Services</a><a href="#work">Work</a><a href="#quote">Quote</a></span></nav>
-<header><h1>BrandBoost Digital Agency</h1><p>We grow Sri Lankan brands online — social media, ads, websites &amp; video. Results you can measure.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#quote">Free Marketing Audit →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=80" alt="Digital marketing"><h2 style="margin-top:24px">What we do</h2><div class="grid">
-<div class="card"><h3>📱 Social Media</h3><p>Posts, reels &amp; pages that bring customers.</p></div>
-<div class="card"><h3>🎯 Facebook &amp; Google Ads</h3><p>Ads targeted to your exact customers.</p></div>
-<div class="card"><h3>🌐 Websites &amp; SEO</h3><p>Fast websites that rank on Google.</p></div></div></div>
-<div class="wrap" id="services"><h2>Monthly Packages</h2><table><tr><th>Package</th><th>Price / month</th></tr><tr><td>Starter — 12 posts</td><td>Rs. 25,000</td></tr><tr><td>Growth — posts + ads ⭐</td><td>Rs. 50,000</td></tr><tr><td>Premium — full marketing</td><td>Rs. 100,000</td></tr></table></div>
-<div class="wrap" id="work"><h2>Our Work</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=800&q=80" alt="Marketing"><img class="ph" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Team"><img class="ph" src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=80" alt="Meeting"></div>
-<div class="quote"><p>“Our page went from 2,000 to 25,000 followers in 6 months — and sales doubled.”</p><b>— A boutique owner ★★★★★</b></div></div>
-<div class="wrap" id="quote"><h2>Get a Free Audit</h2><form onsubmit="quote(event)" style="max-width:560px"><label>Your Name / Business</label><input id="gn" required><label>Package</label><select id="gp"><option>Growth — Rs. 50,000/month</option><option>Starter — Rs. 25,000/month</option><option>Premium — Rs. 100,000/month</option></select><button class="btn" style="margin-top:12px">Get Audit on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 Launch Offer</h2><p>20% off your first website · Free logo with every branding package · Free 30-minute strategy call</p></div></div>
 
-<footer><b style="color:#fff">BrandBoost Digital Agency</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function quote(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi BrandBoost! I want the '+document.getElementById('gp').value+' package. Business: '+document.getElementById('gn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>150+</b><p>Brands grown</p></div>
+<div class="card stat"><b>320+</b><p>Projects delivered</p></div>
+<div class="card stat"><b>12</b><p>Team members</p></div>
+<div class="card stat"><b>4.9★</b><p>Client rating</p></div></div></div>
+
+<div class="wrap" id="services"><h2>Our Services</h2><p class="sub">Search or filter by service type. Tap a service to select it — the quote form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Services</button>
+<button data-f="web" onclick="setFilter('web',this)">💻 Web</button>
+<button data-f="design" onclick="setFilter('design',this)">🎨 Design</button>
+<button data-f="marketing" onclick="setFilter('marketing',this)">📣 Marketing</button>
+<button data-f="video" onclick="setFilter('video',this)">🎬 Video</button>
+</div>
+<div class="grid" id="svcGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="calc"><h2>Project Quote Calculator</h2><p class="sub">Pick a service and add extras — see your estimated project price instantly.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Service</label><select id="calcSvc" onchange="calcPrice()">
+<option value="15000">Business Website — Rs. 15,000</option>
+<option value="25000">E-Commerce Website — Rs. 25,000</option>
+<option value="12000">Logo Design — Rs. 12,000</option>
+<option value="35000">Complete Branding — Rs. 35,000</option>
+<option value="20000">Social Media Management — Rs. 20,000/month</option>
+<option value="18000">Video Production — Rs. 18,000</option>
+</select></div>
+<div><label>Extras</label><select id="calcExtra" onchange="calcPrice()">
+<option value="0">No extras</option>
+<option value="5000">+ Sinhala &amp; English (Rs. 5,000)</option>
+<option value="8000">+ SEO Setup (Rs. 8,000)</option>
+<option value="13000">+ Sinhala &amp; English + SEO (Rs. 13,000)</option>
+</select></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Estimated project price: <b id="calcOut" style="color:#7c3aed">Rs. 15,000</b> <span style="color:#64748b">· 20% launch discount applied at quote</span></p></div></div>
+
+<div class="wrap" id="quote"><h2>Get a Free Quote</h2><p class="sub">Tell us about your project — we reply on WhatsApp within 24 hours with a fixed quote.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Service</label><select id="svcSel" onchange="updFee()">
+<option value="15000">Business Website — Rs. 15,000</option>
+<option value="25000">E-Commerce Website — Rs. 25,000</option>
+<option value="12000">Logo Design — Rs. 12,000</option>
+<option value="35000">Complete Branding — Rs. 35,000</option>
+<option value="20000">Social Media Management — Rs. 20,000/month</option>
+<option value="18000">Video Production — Rs. 18,000</option>
+</select></div>
+<div><label>Budget Range</label><select id="budget"><option>Under Rs. 20,000</option><option>Rs. 20,000 – Rs. 50,000</option><option>Rs. 50,000 – Rs. 100,000</option><option>Over Rs. 100,000</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+<div style="grid-column:1/-1"><label>About Your Project</label><textarea id="about" rows="3" placeholder="e.g. I need a website for my bakery with online ordering…"></textarea></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Starting Price: <b id="feeOut" style="color:#7c3aed">Rs. 15,000</b> <span style="color:#64748b;font-size:13px">· 20% launch discount on first project</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Send on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Clients Say</h2>
+<div class="quote"><p>“BrandBoost rebuilt our website and our online orders doubled in two months.”</p><b>— Nethmi, Colombo ★★★★★</b></div>
+<div class="quote"><p>“The new logo and branding made us look like a big brand overnight.”</p><b>— Kasun, Kandy ★★★★★</b></div>
+<div class="quote"><p>“Their ads brought us real customers, not just clicks.”</p><b>— Tharushi, Galle ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">BrandBoost</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const SERVICES=[
+ {name:'Business Website',price:15000,cat:'web',img:'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',desc:'Web · 5-page business site · From Rs. 15,000'},
+ {name:'E-Commerce Website',price:25000,cat:'web',img:'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80',desc:'Web · Online store with cart · From Rs. 25,000'},
+ {name:'Logo Design',price:12000,cat:'design',img:'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=600&q=80',desc:'Design · 3 concepts, unlimited revisions · From Rs. 12,000'},
+ {name:'Complete Branding',price:35000,cat:'design',img:'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80',desc:'Design · Logo, colours & brand guide · From Rs. 35,000'},
+ {name:'Social Media Management',price:20000,cat:'marketing',img:'https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=600&q=80',desc:'Marketing · 12 posts/month + ads · Rs. 20,000/month'},
+ {name:'Video Production',price:18000,cat:'video',img:'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=600&q=80',desc:'Video · Promo & reel videos · From Rs. 18,000'}
+];
+let curFilter='all';
+function renderServices(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=SERVICES.filter(s=>(curFilter==='all'||s.cat===curFilter)&&(!q||s.name.toLowerCase().includes(q)||s.desc.toLowerCase().includes(q)));
+  document.getElementById('svcGrid').innerHTML=list.map(s=>`
+  <div class="card"><img src="${s.img}" alt="${s.name}" loading="lazy"><h3 style="margin-top:8px">${s.name}</h3><p>${s.desc}</p><p class="price" style="margin-top:6px">Rs. ${s.price.toLocaleString()}${s.name.indexOf('Social')===0?'/month':' — from'}</p><button class="btn" style="width:100%;margin-top:8px" onclick="pickSvc('${s.name}',${s.price})">Get This →</button></div>`).join('')||'<p style="color:#64748b">No services match — try “website” or “logo”. 😊</p>';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderServices();}
+function pickSvc(name,price){
+  const sel=document.getElementById('svcSel');
+  for(let i=0;i<sel.options.length;i++){if(sel.options[i].text.indexOf(name)===0){sel.selectedIndex=i;break;}}
+  updFee();
+  document.getElementById('quote').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — from Rs. '+price.toLocaleString());
+}
+function updFee(){
+  const v=Number(document.getElementById('svcSel').value);
+  document.getElementById('feeOut').textContent='Rs. '+v.toLocaleString();
+}
+function calcPrice(){
+  const total=Number(document.getElementById('calcSvc').value)+Number(document.getElementById('calcExtra').value);
+  document.getElementById('calcOut').textContent='Rs. '+total.toLocaleString();
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('svcSel');
+  const svc=sel.options[sel.selectedIndex].text;
+  const budget=document.getElementById('budget').value;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  const about=document.getElementById('about').value||'(details to discuss)';
+  const fee=document.getElementById('feeOut').textContent;
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi BrandBoost! I want a free quote:\n• '+svc+'\n• Budget: '+budget+'\n• Starting Price: '+fee+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')+'\n• About: '+about),'_blank');
+}
+renderServices();calcPrice();
+</script>
 </body></html>
