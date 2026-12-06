@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Island Rent-a-Car — Demo by Udan Digital</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+header{background:linear-gradient(135deg,#1e3a8a,#0ea5e9);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#1e3a8a;font-size:20px}
+.btn{display:inline-block;background:#1e3a8a;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#1e3a8a;border:2px solid #1e3a8a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
+.quote{background:#f8fafc;border-left:4px solid #1e3a8a;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+</style></head><body>
+<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Vehicle Rental Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+
+<nav><b>🚗 Island Rent</b><span><a href="#fleet">Fleet</a><a href="#rates">Rates</a><a href="#book">Book</a></span></nav>
+<header><h1>Island Rent-a-Car</h1><p>Clean cars, fair prices, free delivery in Colombo — self-drive or with driver, airport pickup available.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Book a Car →</a></p></header>
+<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1100&q=80" alt="Car rental"><h2 style="margin-top:24px">Why rent with us?</h2><div class="grid">
+<div class="card"><h3>✅ Well-Maintained Cars</h3><p>Serviced, clean, full insurance included.</p></div>
+<div class="card"><h3>✈️ Airport Pickup</h3><p>We meet you at Bandaranaike Airport, any time.</p></div>
+<div class="card"><h3>💰 No Hidden Fees</h3><p>Price agreed upfront — fuel is the only extra.</p></div></div></div>
+<div class="wrap" id="fleet"><h2>Fleet &amp; Rates</h2><table><tr><th>Vehicle</th><th>Per day</th><th>With driver</th></tr><tr><td>Toyota Aqua (Hybrid) ⭐</td><td>Rs. 8,500</td><td>Rs. 12,000</td></tr><tr><td>Suzuki Wagon R</td><td>Rs. 6,500</td><td>Rs. 10,000</td></tr><tr><td>Toyota Prius</td><td>Rs. 10,000</td><td>Rs. 14,000</td></tr><tr><td>Toyota Hiace Van</td><td>Rs. 15,000</td><td>Rs. 19,000</td></tr></table></div>
+<div class="wrap"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="Car"><img class="ph" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80" alt="Car"><img class="ph" src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80" alt="Car"></div>
+<div class="quote"><p>“Clean Aqua, airport pickup on time, deposit returned in full.”</p><b>— James, UK ★★★★★</b></div></div>
+<div class="wrap" id="book"><h2>Book a Car</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="rn" required><label>Vehicle</label><select id="rv"><option>Toyota Aqua — Rs. 8,500/day</option><option>Suzuki Wagon R — Rs. 6,500/day</option><option>Toyota Prius — Rs. 10,000/day</option><option>Hiace Van — Rs. 15,000/day</option></select><label>From Date</label><input id="rd" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+
+<footer><b style="color:#fff">Island Rent-a-Car</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Island Rent! I want '+document.getElementById('rv').value+' from '+document.getElementById('rd').value+'. Name: '+document.getElementById('rn').value),'_blank');}</script>
+</body></html>
