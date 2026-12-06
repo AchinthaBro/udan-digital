@@ -1,40 +1,138 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Video Editing Showreel — Demo by Udan Digital</title>
+<title>Edit Studio — Video Editing — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium video editing studio demo — showreel, packages, work filters and WhatsApp orders.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#dc2626,#7c3aed);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#dc2626;font-size:20px}
-.btn{display:inline-block;background:#dc2626;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#dc2626;border:2px solid #dc2626;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #dc2626;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-.filter button{padding:8px 14px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700;margin:4px 4px 0 0} .filter button.on{background:#dc2626;color:#fff;border-color:#dc2626}
-footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#111827;color:#f9fafb}
+.demo-bar{background:#000;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#dc2626;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(17,24,39,.96);backdrop-filter:blur(8px);border-bottom:1px solid #374151;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px;color:#fff} .topnav a{color:#fca5a5;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#fecaca;color:#7f1d1d;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#dc2626;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:transparent;color:#fca5a5;border:2px solid #dc2626;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;color:#fff} .sub{color:#9ca3af;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #374151;border-radius:16px;padding:16px;background:#1f2937} .card h3{margin-bottom:4px;font-size:16px;color:#fff} .card p{color:#9ca3af;font-size:13px} .price{font-weight:800;color:#f87171;font-size:20px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#7f1d1d;color:#fecaca;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #4b5563;background:#1f2937;color:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#dc2626;border-color:#dc2626}
+input,select,textarea{width:100%;padding:11px;border:1px solid #4b5563;border-radius:10px;font:inherit;margin-top:6px;background:#1f2937;color:#fff} label{font-weight:700;font-size:14px;color:#e5e7eb}
+.quote{background:#1f2937;border-left:4px solid #dc2626;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#d1d5db}
+.offer{background:linear-gradient(135deg,#dc2626,#7c3aed);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#f87171;display:block}
+.box{background:#1f2937;border:1px solid #374151;border-radius:16px;padding:24px}
+.plan{border:2px solid #374151;border-radius:16px;padding:20px;background:#1f2937;cursor:pointer} .plan.on{border-color:#dc2626;box-shadow:0 0 0 3px #7f1d1d}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#d1d5db} .plan li::before{content:'✓ ';color:#f87171;font-weight:800}
+video{width:100%;border-radius:16px;display:block;background:#000}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#0f172a;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
+footer{background:#000;color:#9ca3af;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Video Editing — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Edit Studio</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🎬 Edit Studio</b><span><a href="#showreel">Showreel</a><a href="#packages">Packages</a><a href="#order">Order →</a></span></div></div>
+<header class="hero"><span class="badge">● BOOKING OPEN · 4.9 ★ (640 reviews) · COLOMBO</span><h1 style="margin-top:14px">Edit Studio</h1><p>Video editing that makes your content unforgettable — YouTube, weddings, ads &amp; reels, delivered fast.</p><p style="margin-top:18px"><a class="btn" href="#order">Order Your Edit →</a> <a class="btn2" href="#showreel">Watch Showreel ↓</a></p></header>
 
-<nav><b>🎬 Edit Studio</b><span><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#process">Process</a></span></nav>
-<header><h1>Video Editing Showreel</h1><p>Reels, YouTube edits, promo videos and cinematic colour grading — watch a sample below, then see packages.</p></header>
-<div class="wrap"><video controls style="width:100%;border-radius:16px" src="https://www.w3schools.com/html/mov_bbb.mp4"></video><p style="color:#64748b;font-size:14px;margin-top:8px">Sample video used for demo only.</p></div>
-<div class="wrap" id="work"><h2>Recent Work</h2><div class="filter"><button class="on" onclick="vf('all',this)">All</button><button onclick="vf('reel',this)">Reels</button><button onclick="vf('yt',this)">YouTube</button><button onclick="vf('promo',this)">Promo</button></div><div class="grid" id="vgal" style="margin-top:16px"></div></div>
-<div class="wrap" id="pricing"><h2>Editing Packages</h2><div class="grid">
-<div class="card"><h3>Reel — 30 sec</h3><p class="price">Rs. 1,500</p><p>Captions • Music • 2 revisions • 2-day delivery</p></div>
-<div class="card"><h3>YouTube — 10 min</h3><p class="price">Rs. 5,000</p><p>Intro • B-roll • Colour grade • Thumbnail • 3 revisions</p></div>
-<div class="card"><h3>Promo Video</h3><p class="price">Rs. 8,000+</p><p>Script help • Motion graphics • Voiceover • 5 revisions</p></div></div></div>
-<div class="wrap" id="process"><h2>How it works</h2><p style="color:#64748b">1. Send your raw footage (Drive / WhatsApp) → 2. I edit and send a preview in 2–3 days → 3. You request changes → 4. Final video + thumbnail delivered.</p>
-<div class="quote"><p>“My YouTube retention went up after his edits. Worth every rupee.”</p><b>— Chanaka, YouTuber ★★★★★</b></div>
-<p style="margin-top:16px"><a class="btn" href="index.html#contact">Get My Video Edited →</a></p></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Month's Offer</h2><p>First reel FREE for new clients · 20% off wedding films · 48-hour delivery on reels</p></div></div>
 
-<footer><b style="color:#fff">Video Editing Showreel</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>800+</b><p>Videos edited</p></div>
+<div class="card stat"><b>120+</b><p>Happy clients</p></div>
+<div class="card stat"><b>6</b><p>Years of editing</p></div>
+<div class="card stat"><b>48h</b><p>Fastest delivery</p></div></div></div>
+
+<div class="wrap" id="showreel"><h2>Watch Our Showreel</h2><p class="sub">A 10-second taste of our work — press play.</p>
+<video controls preload="metadata" poster="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=600&q=80" style="margin-top:16px;max-width:720px"><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+<p style="color:#9ca3af;font-size:13px;margin-top:8px">▶ Showreel sample — full client reels available on request.</p></div>
+
+<div class="wrap"><h2>Our Work</h2><p class="sub">Filter by video type.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Work</button>
+<button data-f="youtube" onclick="setFilter('youtube',this)">▶️ YouTube</button>
+<button data-f="wedding" onclick="setFilter('wedding',this)">💍 Wedding</button>
+<button data-f="reel" onclick="setFilter('reel',this)">📱 Reels</button>
+<button data-f="ad" onclick="setFilter('ad',this)">📣 Ads</button>
+</div>
+<div class="grid" id="workGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="packages"><h2>Packages &amp; Prices</h2><p class="sub">Tap a package to select it — the order form fills itself. Prices are per video.</p>
+<div class="grid" style="margin-top:20px">
+<div class="plan" id="pkg-reel" onclick="pickPkg('Reel / Short',5000,this)"><span class="chip">48H DELIVERY</span><h3 style="margin-top:8px;color:#fff">Reel / Short</h3><p class="price">Rs. 5,000</p><ul><li>Up to 60 seconds</li><li>Captions + music</li><li>1 revision</li><li>Delivery in 48 hours</li></ul></div>
+<div class="plan on" id="pkg-youtube" onclick="pickPkg('YouTube Video',15000,this)"><span class="chip">MOST POPULAR</span><h3 style="margin-top:8px;color:#fff">YouTube Video</h3><p class="price">Rs. 15,000</p><ul><li>Up to 15 minutes</li><li>Thumbnail included</li><li>Captions + sound design</li><li>3 revisions</li></ul></div>
+<div class="plan" id="pkg-wedding" onclick="pickPkg('Wedding Film',80000,this)"><span class="chip">PREMIUM</span><h3 style="margin-top:8px;color:#fff">Wedding Film</h3><p class="price">Rs. 80,000</p><ul><li>Full-day highlights film</li><li>Cinematic colour grade</li><li>Teaser + full film</li><li>Unlimited revisions</li></ul></div>
+</div></div>
+
+<div class="wrap" id="order"><h2>Order Your Edit</h2><p class="sub">Pick a package, tell us about your video — we confirm on WhatsApp within a day.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Package</label><select id="pkgSel" onchange="updPkg()"><option value="5000">Reel / Short — Rs. 5,000</option><option value="15000" selected>YouTube Video — Rs. 15,000</option><option value="80000">Wedding Film — Rs. 80,000</option></select></div>
+<div><label>Video Length</label><select id="len"><option>Under 1 minute</option><option>1–5 minutes</option><option>5–15 minutes</option><option>Over 15 minutes</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+<div><label>Video / Drive Link (optional)</label><input id="lnk" placeholder="Paste your raw footage link"></div>
+<div><label>Needed By</label><input id="dt" type="date"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Package price: <b id="priceOut" style="color:#f87171">Rs. 15,000</b> <span style="color:#9ca3af;font-size:13px">· 50% advance to start</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="order()">Order on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Clients Say</h2>
+<div class="quote"><p>“My YouTube retention doubled after Edit Studio took over my edits.”</p><b style="color:#fff">— Sandun, YouTuber ★★★★★</b></div>
+<div class="quote"><p>“Our wedding film made everyone cry. Worth every rupee.”</p><b style="color:#fff">— Sanduni &amp; Kasun ★★★★★</b></div>
+<div class="quote"><p>“Fast, professional and the reels always go viral.”</p><b style="color:#fff">— Hashini, Creator ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Edit Studio</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
 <script>
-const V=[["📱 Gym Reel — 45 sec","reel"],["▶️ Vlog Edit — 12 min","yt"],["🛍️ Shop Promo — 60 sec","promo"],["📱 Food Reel — 30 sec","reel"],["▶️ Tutorial Edit — 18 min","yt"],["🎬 Event Promo — 90 sec","promo"]];
-function vf(c,b){document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('vgal').innerHTML=V.filter(v=>c==='all'||v[1]===c).map(v=>`<div class="card"><h3>${v[0]}</h3><p>Edited • Captions • Colour graded</p></div>`).join('');}
-vf('all',document.querySelector('.filter button'));
+const WORKS=[
+ {name:'Travel Vlog — Ella',cat:'youtube',img:'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=600&q=80',desc:'YouTube · 12 min · 2025'},
+ {name:'Tech Review — Phone',cat:'youtube',img:'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80',desc:'YouTube · 8 min · 2025'},
+ {name:'Cooking Channel Edit',cat:'youtube',img:'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=80',desc:'YouTube · 10 min · 2025'},
+ {name:'Kandy Wedding Film',cat:'wedding',img:'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80',desc:'Wedding · Highlights · 2025'},
+ {name:'Beach Wedding Teaser',cat:'wedding',img:'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80',desc:'Wedding · Teaser · 2025'},
+ {name:'Wedding Trailer',cat:'wedding',img:'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80',desc:'Wedding · Trailer · 2025'},
+ {name:'Fitness Reel',cat:'reel',img:'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80',desc:'Reel · 45 sec · Viral'},
+ {name:'Food Reel',cat:'reel',img:'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80',desc:'Reel · 30 sec · Viral'},
+ {name:'Dance Reel',cat:'reel',img:'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80',desc:'Reel · 60 sec · Viral'},
+ {name:'Product Ad — Shoes',cat:'ad',img:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80',desc:'Ad · 30 sec · Brand'},
+ {name:'Cafe Promo Ad',cat:'ad',img:'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80',desc:'Ad · 45 sec · Brand'},
+ {name:'App Launch Ad',cat:'ad',img:'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80',desc:'Ad · 60 sec · Brand'}
+];
+let curFilter='all';
+function renderWorks(){
+  const list=WORKS.filter(w=>curFilter==='all'||w.cat===curFilter);
+  document.getElementById('workGrid').innerHTML=list.map(w=>`
+  <div class="card"><img src="${w.img}" alt="${w.name}" loading="lazy"><h3 style="margin-top:8px">${w.name}</h3><p>${w.desc}</p></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderWorks();}
+function pickPkg(name,price,el){
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));el.classList.add('on');
+  const sel=document.getElementById('pkgSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updPkg();
+  document.getElementById('order').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function updPkg(){
+  const sel=document.getElementById('pkgSel');
+  document.getElementById('priceOut').textContent='Rs. '+Number(sel.value).toLocaleString();
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));
+  const map={5000:'pkg-reel',15000:'pkg-youtube',80000:'pkg-wedding'};
+  document.getElementById(map[Number(sel.value)]).classList.add('on');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function order(){
+  const sel=document.getElementById('pkgSel');
+  const pkg=sel.options[sel.selectedIndex].text;
+  const len=document.getElementById('len').value;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  const lnk=document.getElementById('lnk').value||'';
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Edit Studio! I want an edit:\n• '+pkg+'\n• Length: '+len+'\n• Needed by: '+dt+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')+(lnk?'\n• Footage: '+lnk:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+7);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderWorks();
 </script>
 </body></html>
