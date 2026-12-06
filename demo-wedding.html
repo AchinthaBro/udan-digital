@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Day Weddings — Demo by Udan Digital</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+header{background:linear-gradient(135deg,#9d174d,#db2777);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#9d174d;font-size:20px}
+.btn{display:inline-block;background:#9d174d;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#9d174d;border:2px solid #9d174d;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
+input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
+.quote{background:#f8fafc;border-left:4px solid #9d174d;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+</style></head><body>
+<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Wedding Planner Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+
+<nav><b>💍 Dream Day</b><span><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#book">Book</a></span></nav>
+<header><h1>Dream Day Weddings</h1><p>Your perfect wedding, planned end-to-end — venue, decoration, photography, food &amp; music. 200+ weddings planned.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Plan My Wedding →</a></p></header>
+<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=80" alt="Wedding"><h2 style="margin-top:24px">Everything in one place</h2><div class="grid">
+<div class="card"><h3>💐 Decoration</h3><p>Floral, stage &amp; table — themed to your colours.</p></div>
+<div class="card"><h3>📷 Photography</h3><p>Full-day photo + video, album included.</p></div>
+<div class="card"><h3>🍽️ Catering</h3><p>Menu tasting, 100–500 guests, all cuisines.</p></div></div></div>
+<div class="wrap" id="packages"><h2>Wedding Packages</h2><table><tr><th>Package</th><th>Guests</th><th>Price</th></tr><tr><td>Silver</td><td>Up to 150</td><td>Rs. 850,000</td></tr><tr><td>Gold ⭐</td><td>Up to 300</td><td>Rs. 1,450,000</td></tr><tr><td>Platinum</td><td>Up to 500</td><td>Rs. 2,500,000</td></tr></table></div>
+<div class="wrap" id="gallery"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Wedding table"><img class="ph" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80" alt="Wedding"><img class="ph" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80" alt="Wedding"></div>
+<div class="quote"><p>“They planned everything — we just enjoyed our day. Perfect!”</p><b>— Nethmi &amp; Tharindu ★★★★★</b></div></div>
+<div class="wrap" id="book"><h2>Book a Free Consultation</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="wn" required><label>Package</label><select id="wp"><option>Gold — Rs. 1,450,000</option><option>Silver — Rs. 850,000</option><option>Platinum — Rs. 2,500,000</option></select><label>Wedding Date</label><input id="wd" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+
+<footer><b style="color:#fff">Dream Day Weddings</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Dream Day! I want the '+document.getElementById('wp').value+' package for '+document.getElementById('wd').value+'. Name: '+document.getElementById('wn').value),'_blank');}</script>
+</body></html>
