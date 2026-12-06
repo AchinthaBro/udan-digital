@@ -1,38 +1,131 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bright Minds Tuition — Demo by Udan Digital</title>
+<title>Bright Minds Tuition — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium tuition website demo — classes with fees, timetable, teachers, results and WhatsApp enrolment.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#eff6ff}
 .demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#1d4ed8,#06b6d4);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#1d4ed8;font-size:20px}
-.btn{display:inline-block;background:#1d4ed8;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#1d4ed8;border:2px solid #1d4ed8;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #1d4ed8;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #bfdbfe;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#1d4ed8;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#bfdbfe;color:#1e3a8a;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#2563eb;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#2563eb;border:2px solid #2563eb;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #bfdbfe;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#2563eb;font-size:18px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#dbeafe;color:#1e40af;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #bfdbfe;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#2563eb;color:#fff;border-color:#2563eb}
+table{width:100%;border-collapse:collapse;margin-top:16px;background:#fff;border-radius:12px;overflow:hidden} th,td{padding:12px;border-bottom:1px solid #dbeafe;text-align:left;font-size:14px} th{background:#1e3a8a;color:#fff}
+input,select{width:100%;padding:11px;border:1px solid #bfdbfe;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #2563eb;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#2563eb;display:block}
+.box{background:#fff;border:1px solid #bfdbfe;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Tuition Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Bright Minds Tuition</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>📚 Bright Minds</b><span><a href="#classes">Classes</a><a href="#teachers">Teachers</a><a href="#enrol">Enrol Now →</a></span></div></div>
+<header class="hero"><span class="badge">● ADMISSIONS OPEN 2026 · 4.9 ★ (720 reviews) · NUGEGODA</span><h1 style="margin-top:14px">Bright Minds Tuition</h1><p>Grade 6 to A/L — Maths, Science, English &amp; IT taught by experienced teachers. Small classes, big results.</p><p style="margin-top:18px"><a class="btn" href="#enrol">Book a Free Trial Class →</a></p></header>
 
-<nav><b>📚 Bright Minds</b><span><a href="#classes">Classes</a><a href="#teachers">Teachers</a><a href="#timetable">Timetable</a><a href="#join">Join</a></span></nav>
-<header><h1>Bright Minds Tuition</h1><p>Grade 6–11 Maths, Science &amp; English — small classes, past-paper practice, and results parents can see. Nugegoda &amp; Online.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#join">Free Trial Class →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Classroom"><h2 style="margin-top:24px">Why parents choose us</h2><div class="grid">
-<div class="card"><h3>👩‍🏫 Small Classes</h3><p>Max 15 students — every child gets attention.</p></div>
-<div class="card"><h3>📝 Past Papers Weekly</h3><p>Every week a past-paper test, marked with feedback.</p></div>
-<div class="card"><h3>📈 Progress Reports</h3><p>Monthly report to parents — marks, attendance, homework.</p></div></div></div>
-<div class="wrap" id="classes"><h2>Classes &amp; Fees</h2><table><tr><th>Class</th><th>Day</th><th>Fee / month</th></tr><tr><td>Grade 6 Maths</td><td>Sat 8–10 AM</td><td>Rs. 2,000</td></tr><tr><td>Grade 10 Maths</td><td>Sun 8–11 AM</td><td>Rs. 3,000</td></tr><tr><td>Grade 11 Science</td><td>Sat 2–5 PM</td><td>Rs. 3,000</td></tr><tr><td>Grade 9 English</td><td>Sun 2–4 PM</td><td>Rs. 2,500</td></tr></table></div>
-<div class="wrap" id="teachers"><h2>Our Teachers</h2><div class="grid">
-<div class="card"><h3>👨‍🏫 Mr. Perera — Maths</h3><p>15 years • 200+ A passes in O/L Maths</p></div>
-<div class="card"><h3>👩‍🏫 Ms. Fernando — Science</h3><p>12 years • BSc, PGDE</p></div>
-<div class="card"><h3>👨‍🏫 Mr. Silva — English</h3><p>10 years • Spoken + grammar specialist</p></div></div>
-<div class="quote"><p>“My son went from C to A in Maths in one term. Thank you, Bright Minds!”</p><b>— A parent, Nugegoda ★★★★★</b></div></div>
-<div class="wrap" id="join"><h2>Book a Free Trial Class</h2><form onsubmit="join(event)" style="max-width:560px"><label>Student Name</label><input id="tn" required><label>Grade &amp; Subject</label><select id="ts"><option>Grade 10 Maths</option><option>Grade 11 Science</option><option>Grade 9 English</option><option>Grade 6 Maths</option></select><button class="btn" style="margin-top:12px">Book Trial on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 January Intake Offer</h2><p>First class FREE · No registration fee · Sibling discount 10% · Free past-paper pack for A/L students</p></div></div>
 
-<footer><b style="color:#fff">Bright Minds Tuition</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function join(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Bright Minds! Free trial for '+document.getElementById('ts').value+'. Student: '+document.getElementById('tn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>1,200+</b><p>Students taught</p></div>
+<div class="card stat"><b>92%</b><p>A/L pass rate</p></div>
+<div class="card stat"><b>18</b><p>Expert teachers</p></div>
+<div class="card stat"><b>15</b><p>Years of teaching</p></div></div></div>
+
+<div class="wrap" id="classes"><h2>Classes &amp; Fees</h2><p class="sub">Tap “Enrol” on any class — the enrolment form fills itself. Fees are per month.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Classes</button>
+<button data-f="maths" onclick="setFilter('maths',this)">➗ Maths</button>
+<button data-f="science" onclick="setFilter('science',this)">🔬 Science</button>
+<button data-f="english" onclick="setFilter('english',this)">📖 English</button>
+<button data-f="it" onclick="setFilter('it',this)">💻 IT</button>
+</div>
+<div class="grid" id="classGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap"><h2>Weekly Timetable</h2><p class="sub">All classes are at our Nugegoda centre. Online classes available on request.</p>
+<table><thead><tr><th>Class</th><th>Day</th><th>Time</th><th>Teacher</th><th>Fee / month</th></tr></thead><tbody id="ttBody"></tbody></table></div>
+
+<div class="wrap" id="teachers"><h2>Meet Your Teachers</h2><p class="sub">Qualified, experienced and friendly.</p><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Mr. Perera" loading="lazy"><h3 style="margin-top:8px">Mr. Chamara Perera</h3><p>Maths · BSc, PGDE · 12 yrs · ★ 4.9</p><p>O/L &amp; A/L Combined Maths specialist.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Ms. Silva" loading="lazy"><h3 style="margin-top:8px">Ms. Nadeesha Silva</h3><p>Science · BSc · 9 yrs · ★ 4.8</p><p>O/L Science &amp; Biology specialist.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Mr. Fernando" loading="lazy"><h3 style="margin-top:8px">Mr. Dilan Fernando</h3><p>English &amp; IT · BA, MSc · 8 yrs · ★ 5.0</p><p>English Literature &amp; Python programming.</p></div></div></div>
+
+<div class="wrap" id="enrol"><h2>Enrol / Free Trial Class</h2><p class="sub">Pick a class, choose a day — we confirm on WhatsApp within 30 minutes.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Class</label><select id="cls" onchange="updFee()"></select></div>
+<div><label>Trial Date</label><input id="dt" type="date"></div>
+<div><label>Student Name</label><input id="nm" placeholder="e.g. Nethu"></div>
+<div><label>Grade</label><select id="gr"><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option selected>Grade 11</option><option>A/L — Science</option><option>A/L — Commerce</option><option>A/L — Arts</option></select></div>
+<div><label>Parent Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+<div><label>Mode</label><select id="mode"><option>At the centre (Nugegoda)</option><option>Online (Zoom)</option></select></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Monthly fee: <b id="feeOut" style="color:#2563eb">Rs. 3,500</b> <span style="color:#64748b;font-size:13px">· First trial class FREE</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="enrol()">Book Free Trial on WhatsApp →</button>
+<p style="color:#64748b;font-size:13px;margin-top:10px">⏰ Classes Mon–Sat · 3 PM – 8 PM · 45 High Level Road, Nugegoda</p></div></div>
+
+<div class="wrap"><h2>What Parents Say</h2>
+<div class="quote"><p>“My son's Maths went from C to A in one term. The teachers really care.”</p><b>— Mrs. Jayasinghe, Nugegoda ★★★★★</b></div>
+<div class="quote"><p>“Small classes, clear notes, and weekly tests. Worth every rupee.”</p><b>— Mr. Gunawardena, Maharagama ★★★★★</b></div>
+<div class="quote"><p>“My daughter got 3 As at A/L. Thank you Bright Minds!”</p><b>— Mrs. Fernando, Dehiwala ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Bright Minds Tuition</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const CLASSES=[
+ {name:'O/L Maths — Grade 11',fee:3500,cat:'maths',img:'https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=80',desc:'O/L Maths · Sat & Sun',day:'Sat / Sun',time:'08:00 – 10:00 AM',teacher:'Mr. Chamara Perera',tag:'MOST POPULAR'},
+ {name:'A/L Combined Maths',fee:5000,cat:'maths',img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80',desc:'A/L Maths · Mon & Wed',day:'Mon / Wed',time:'04:00 – 06:00 PM',teacher:'Mr. Chamara Perera',tag:''},
+ {name:'O/L Science — Grade 10',fee:3000,cat:'science',img:'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80',desc:'O/L Science · Tue & Thu',day:'Tue / Thu',time:'04:00 – 05:30 PM',teacher:'Ms. Nadeesha Silva',tag:''},
+ {name:'A/L Biology',fee:4500,cat:'science',img:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=600&q=80',desc:'A/L Biology · Sat',day:'Saturday',time:'01:00 – 04:00 PM',teacher:'Ms. Nadeesha Silva',tag:''},
+ {name:'English — Grade 6–9',fee:2500,cat:'english',img:'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80',desc:'English · Fri & Sat',day:'Fri / Sat',time:'03:30 – 05:00 PM',teacher:'Mr. Dilan Fernando',tag:''},
+ {name:'Spoken English',fee:3000,cat:'english',img:'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80',desc:'Spoken English · Sunday',day:'Sunday',time:'09:00 – 11:00 AM',teacher:'Mr. Dilan Fernando',tag:''},
+ {name:'Python Programming',fee:4000,cat:'it',img:'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=80',desc:'Python for beginners · Sat',day:'Saturday',time:'10:00 AM – 12:00 PM',teacher:'Mr. Dilan Fernando',tag:'NEW'},
+ {name:'ICT — O/L',fee:3000,cat:'it',img:'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80',desc:'O/L ICT · Wed & Fri',day:'Wed / Fri',time:'05:30 – 07:00 PM',teacher:'Mr. Dilan Fernando',tag:''}
+];
+let curFilter='all';
+function renderClasses(){
+  const list=CLASSES.filter(c=>curFilter==='all'||c.cat===curFilter);
+  document.getElementById('classGrid').innerHTML=list.map(c=>`
+  <div class="card"><img src="${c.img}" alt="${c.name}" loading="lazy">${c.tag?`<span class="chip" style="margin-top:8px;display:inline-block">${c.tag}</span>`:''}<h3 style="margin-top:6px">${c.name}</h3><p>${c.desc}</p><p class="price">Rs. ${c.fee.toLocaleString()} <span style="font-size:12px;color:#64748b">/ month</span></p><button class="btn" style="width:100%;margin-top:10px" onclick="pickClass('${c.name}',${c.fee})">Enrol / Free Trial →</button></div>`).join('');
+  document.getElementById('ttBody').innerHTML=list.map(c=>`<tr><td><b>${c.name}</b></td><td>${c.day}</td><td>${c.time}</td><td>${c.teacher}</td><td>Rs. ${c.fee.toLocaleString()}</td></tr>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderClasses();}
+function fillSelect(){
+  document.getElementById('cls').innerHTML=CLASSES.map(c=>`<option value="${c.fee}">${c.name} — Rs. ${c.fee.toLocaleString()} / month</option>`).join('');
+  const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+1);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);
+  updFee();
+}
+function updFee(){
+  const sel=document.getElementById('cls');
+  document.getElementById('feeOut').textContent='Rs. '+Number(sel.value).toLocaleString();
+}
+function pickClass(name,fee){
+  const sel=document.getElementById('cls');
+  for(let i=0;i<sel.options.length;i++){if(sel.options[i].text.startsWith(name)){sel.selectedIndex=i;break;}}
+  updFee();
+  document.getElementById('enrol').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — book your free trial');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function enrol(){
+  const sel=document.getElementById('cls');
+  const cls=sel.options[sel.selectedIndex].text;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const gr=document.getElementById('gr').value;
+  const mode=document.getElementById('mode').value;
+  const ph=document.getElementById('ph').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Bright Minds! I want a free trial class:\n• '+cls+'\n• Student: '+nm+' ('+gr+')\n• Trial date: '+dt+'\n• Mode: '+mode+(ph?'\n• Parent phone: '+ph:'')),'_blank');
+}
+renderClasses();fillSelect();
+</script>
 </body></html>
