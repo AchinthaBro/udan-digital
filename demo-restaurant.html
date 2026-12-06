@@ -1,36 +1,119 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Spice Garden Restaurant — Demo by Udan Digital</title>
+<title>Spice Garden Restaurant — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium restaurant website demo — full menu, working cart, table booking, gallery and reviews.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
 .demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#b45309,#dc2626);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.topnav b{font-size:20px} .topnav a{margin-left:14px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
+.cartbtn{background:#b45309;color:#fff;border:0;padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer;font-size:14px}
+.hero{position:relative;color:#fff;text-align:center;padding:90px 20px 70px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:52px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#f59e0b;color:#451a03;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.stars{color:#fbbf24;font-size:20px;letter-spacing:2px}
+.btn{display:inline-block;background:#b45309;color:#fff;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#b45309;border:2px solid #b45309;padding:11px 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:48px 20px} h2{font-size:30px} .sub{color:#64748b;max-width:720px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
 .card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#b45309;font-size:20px}
-.btn{display:inline-block;background:#b45309;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#b45309;border:2px solid #b45309;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.chip{display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#b45309;color:#fff;border-color:#b45309}
+.menu-item{display:flex;gap:14px;align-items:center} .menu-item img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:none}
+.menu-item .info{flex:1} .add{background:#b45309;color:#fff;border:0;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
 table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
 input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #b45309;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
+.quote{background:#fffbeb;border-left:4px solid #f59e0b;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
 img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+.hours{background:#0f172a;color:#fff;border-radius:16px;padding:24px}
+.hours table td,.hours table th{border-color:#334155;color:#e2e8f0;background:transparent}
+.drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100%;background:#fff;box-shadow:-8px 0 30px rgba(0,0,0,.2);z-index:200;transition:right .3s;padding:20px;overflow:auto}
+.drawer.open{right:0}
+.drawer h3{font-size:22px} .cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #e2e8f0;font-size:14px}
+.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}.hero h1{font-size:34px}.topnav a{display:none}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Restaurant Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Spice Garden Restaurant</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🍛 Spice Garden</b><span><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#gallery">Gallery</a><a href="#book">Reserve</a></span><button class="cartbtn" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></div></div>
+<header class="hero"><span class="badge">● OPEN NOW — 11 AM to 10 PM</span><h1 style="margin-top:14px">Spice Garden<br>Restaurant</h1><p>Authentic Sri Lankan rice &amp; curry, kottu and seafood — in the heart of Colombo.</p><p class="stars" style="margin-top:10px">★★★★★ 4.9 · 1,240 reviews</p><p style="margin-top:20px"><a class="btn" href="#menu">Order Food →</a> &nbsp; <a class="btn2" style="background:#fff" href="#book">Reserve a Table</a></p></header>
 
-<nav><b>🍛 Spice Garden</b><span><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#book">Reserve</a></span></nav>
-<header><h1>Spice Garden Restaurant</h1><p>Authentic Sri Lankan rice &amp; curry, kottu and seafood — in the heart of Colombo. Open 11 AM – 10 PM.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Reserve a Table →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Restaurant food"><h2 style="margin-top:24px">Today's Specials</h2><div class="grid">
-<div class="card"><h3>🍛 Rice &amp; Curry</h3><p>7 curries, papadum &amp; salad. The house favourite.</p><p class="price">Rs. 850</p></div>
-<div class="card"><h3>🍜 Chicken Kottu</h3><p>Hot kottu with cheese, egg and spicy gravy.</p><p class="price">Rs. 950</p></div>
-<div class="card"><h3>🦐 Seafood Platter</h3><p>Prawns, crab &amp; fish — fresh from Negombo.</p><p class="price">Rs. 2,450</p></div></div></div>
-<div class="wrap" id="menu"><h2>Full Menu</h2><table><tr><th>Dish</th><th>Price</th></tr><tr><td>Chicken Rice &amp; Curry</td><td>Rs. 750</td></tr><tr><td>Fish Rice &amp; Curry</td><td>Rs. 850</td></tr><tr><td>Vegetable Rice &amp; Curry</td><td>Rs. 650</td></tr><tr><td>Egg Kottu</td><td>Rs. 750</td></tr><tr><td>Devilled Chicken + Rice</td><td>Rs. 1,100</td></tr><tr><td>Fruit Juice / Faluda</td><td>Rs. 450</td></tr></table></div>
+<div class="wrap" id="specials"><h2>Today's Specials</h2><p class="sub">Chef's picks — fresh today, gone when sold out.</p><div class="grid">
+<div class="card"><span class="chip">⭐ BEST SELLER</span><h3 style="margin-top:8px">🍛 Rice &amp; Curry</h3><p>7 curries, papadum &amp; salad. The house favourite.</p><p class="price">Rs. 850</p><button class="btn" style="margin-top:10px" onclick="addItem('Rice & Curry',850)">+ Add to Cart</button></div>
+<div class="card"><span class="chip">🔥 SPICY</span><h3 style="margin-top:8px">🍜 Chicken Kottu</h3><p>Hot kottu with cheese, egg and spicy gravy.</p><p class="price">Rs. 950</p><button class="btn" style="margin-top:10px" onclick="addItem('Chicken Kottu',950)">+ Add to Cart</button></div>
+<div class="card"><span class="chip">🦐 FRESH</span><h3 style="margin-top:8px">Seafood Platter</h3><p>Prawns, crab &amp; fish — fresh from Negombo.</p><p class="price">Rs. 2,450</p><button class="btn" style="margin-top:10px" onclick="addItem('Seafood Platter',2450)">+ Add to Cart</button></div></div></div>
+
+<div class="wrap" id="menu"><h2>Full Menu</h2><p class="sub">Tap a category, add what you like — your cart total updates live, then order on WhatsApp.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All</button>
+<button data-f="rice" onclick="setFilter('rice',this)">🍛 Rice &amp; Curry</button>
+<button data-f="kottu" onclick="setFilter('kottu',this)">🍜 Kottu</button>
+<button data-f="seafood" onclick="setFilter('seafood',this)">🦐 Seafood</button>
+<button data-f="drinks" onclick="setFilter('drinks',this)">🥤 Drinks &amp; Desserts</button>
+</div>
+<div class="grid2" id="menuGrid" style="margin-top:20px"></div></div>
+
 <div class="wrap" id="gallery"><h2>Gallery &amp; Reviews</h2><div class="grid">
 <img class="ph" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Food"><img class="ph" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Food"><img class="ph" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant"></div>
-<div class="quote"><p>“Best rice &amp; curry in Colombo. The kottu is a must-try!”</p><b>— Amaya ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Reserve a Table</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="rn" required><label>Date &amp; Time</label><input id="rd" type="datetime-local" required><label>Guests</label><select id="rg"><option>2 people</option><option>4 people</option><option>6+ people</option></select><button class="btn" style="margin-top:12px">Reserve on WhatsApp →</button></form><p style="margin-top:14px;color:#64748b">📍 45 Galle Road, Colombo 03 • ☎️ 011 234 5678</p></div>
+<div class="quote"><p>“Best rice &amp; curry in Colombo. The kottu is a must-try!”</p><b>— Amaya ★★★★★</b></div>
+<div class="quote"><p>“Ordered on WhatsApp, food arrived hot in 40 minutes.”</p><b>— Kasun ★★★★★</b></div></div>
 
-<footer><b style="color:#fff">Spice Garden Restaurant</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Spice Garden! Table for '+document.getElementById('rg').value+' on '+document.getElementById('rd').value+'. Name: '+document.getElementById('rn').value),'_blank');}</script>
+<div class="wrap"><div class="grid2">
+<div class="hours"><h2 style="color:#fff">Opening Hours</h2><table><tr><td>Mon – Fri</td><td>11 AM – 10 PM</td></tr><tr><td>Saturday</td><td>11 AM – 11 PM</td></tr><tr><td>Sunday</td><td>12 PM – 10 PM</td></tr></table><p style="margin-top:14px">📍 45 Galle Road, Colombo 03<br>☎️ 011 234 5678<br>🚚 Delivery: Colombo 01–15, 45 min</p></div>
+<div id="book"><h2>Reserve a Table</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="rn" required><label>Date &amp; Time</label><input id="rd" type="datetime-local" required><label>Guests</label><select id="rg"><option>2 people</option><option>4 people</option><option>6+ people</option></select><button class="btn" style="margin-top:12px">Reserve on WhatsApp →</button></form></div>
+</div></div>
+
+<div class="drawer" id="drawer"><h3>🛒 Your Order</h3><p style="color:#64748b;font-size:14px">Spice Garden — delivery in 45 min</p><div id="cartItems" style="margin-top:12px"></div><p style="margin-top:16px;font-size:18px">Total: <b id="cartTotal">Rs. 0</b></p><p style="color:#64748b;font-size:13px">Delivery fee Rs. 200 (free over Rs. 2,500) • Cash / bank transfer</p><button class="btn" style="width:100%;margin-top:14px" onclick="checkout()">Order on WhatsApp →</button><button class="btn2" style="width:100%;margin-top:10px" onclick="closeCart()">Continue Browsing</button></div>
+<div class="toast" id="toast"></div>
+
+<footer><b style="color:#fff">Spice Garden Restaurant</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const MENU=[
+ {name:'Chicken Rice & Curry',price:750,cat:'rice',img:'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80'},
+ {name:'Fish Rice & Curry',price:850,cat:'rice',img:'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80'},
+ {name:'Vegetable Rice & Curry',price:650,cat:'rice',img:'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80'},
+ {name:'Egg Kottu',price:750,cat:'kottu',img:'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80'},
+ {name:'Chicken Kottu',price:950,cat:'kottu',img:'https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80'},
+ {name:'Cheese Kottu',price:1100,cat:'kottu',img:'https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=800&q=80'},
+ {name:'Devilled Chicken + Rice',price:1100,cat:'rice',img:'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80'},
+ {name:'Prawn Curry',price:1450,cat:'seafood',img:'https://images.unsplash.com/photo-1559742811-822873691df8?auto=format&fit=crop&w=800&q=80'},
+ {name:'Crab Curry',price:1950,cat:'seafood',img:'https://images.unsplash.com/photo-1611599537845-1c7aca0091c0?auto=format&fit=crop&w=800&q=80'},
+ {name:'Fruit Juice',price:450,cat:'drinks',img:'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80'},
+ {name:'Faluda',price:550,cat:'drinks',img:'https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80'},
+ {name:'Watalappan',price:350,cat:'drinks',img:'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80'}
+];
+let cart={};
+let curFilter='all';
+function renderMenu(){
+  const g=document.getElementById('menuGrid');
+  g.innerHTML=MENU.filter(m=>curFilter==='all'||m.cat===curFilter).map(m=>`
+  <div class="card menu-item"><img src="${m.img}" alt="${m.name}" loading="lazy"><div class="info"><h3>${m.name}</h3><p class="price">Rs. ${m.price.toLocaleString()}</p></div><button class="add" onclick="addItem('${m.name}',${m.price})">+</button></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderMenu();}
+function addItem(name,price){cart[name]=cart[name]||{price,qty:0};cart[name].qty++;updateCart();showToast(name+' added to cart ✓');}
+function changeQty(name,d){cart[name].qty+=d;if(cart[name].qty<=0)delete cart[name];updateCart();}
+function updateCart(){
+  const items=Object.entries(cart);
+  const count=items.reduce((s,[,v])=>s+v.qty,0);
+  const total=items.reduce((s,[,v])=>s+v.price*v.qty,0);
+  document.getElementById('cartCount').textContent=count;
+  document.getElementById('cartTotal').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('cartItems').innerHTML=items.length?items.map(([n,v])=>`
+  <div class="cartline"><span>${n}<br><small style="color:#64748b">Rs. ${v.price.toLocaleString()} each</small></span><span class="qty"><button onclick="changeQty('${n}',-1)">−</button> ${v.qty} <button onclick="changeQty('${n}',1)">+</button></span><b>Rs. ${(v.price*v.qty).toLocaleString()}</b></div>`).join(''):'<p style="color:#64748b">Your cart is empty — add something tasty!</p>';
+}
+function openCart(){document.getElementById('drawer').classList.add('open');}
+function closeCart(){document.getElementById('drawer').classList.remove('open');}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',1800);}
+function checkout(){
+  const items=Object.entries(cart);
+  if(!items.length){showToast('Your cart is empty!');return;}
+  const total=items.reduce((s,[,v])=>s+v.price*v.qty,0);
+  const lines=items.map(([n,v])=>`• ${n} x${v.qty} — Rs. ${(v.price*v.qty).toLocaleString()}`).join('\n');
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Spice Garden! My order:\n'+lines+'\nTotal: Rs. '+total.toLocaleString()),'_blank');
+}
+function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Spice Garden! Table for '+document.getElementById('rg').value+' on '+document.getElementById('rd').value+'. Name: '+document.getElementById('rn').value),'_blank');}
+renderMenu();updateCart();
+</script>
 </body></html>
