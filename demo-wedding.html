@@ -1,35 +1,133 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dream Day Weddings — Demo by Udan Digital</title>
+<title>Dream Day Weddings — Wedding Planner — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium wedding planner demo — packages, gallery, live price and WhatsApp enquiries.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#9d174d,#db2777);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#9d174d;font-size:20px}
-.btn{display:inline-block;background:#9d174d;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#9d174d;border:2px solid #9d174d;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #9d174d;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff1f2}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#e11d48;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #fecdd3;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#be123c;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#ffe4e6;color:#881337;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#e11d48;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#e11d48;border:2px solid #e11d48;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #fecdd3;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#e11d48;font-size:20px}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#ffe4e6;color:#9f1239;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #fecdd3;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#e11d48;color:#fff;border-color:#e11d48}
+input,select,textarea{width:100%;padding:11px;border:1px solid #fecdd3;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #e11d48;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#e11d48,#7c3aed);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#e11d48;display:block}
+.box{background:#fff;border:1px solid #fecdd3;border-radius:16px;padding:24px}
+.plan{border:2px solid #fecdd3;border-radius:16px;padding:20px;background:#fff;cursor:pointer} .plan.on{border-color:#e11d48;box-shadow:0 0 0 3px #ffe4e6}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#475569} .plan li::before{content:'✓ ';color:#e11d48;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Wedding Planner Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Dream Day Weddings</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>💍 Dream Day Weddings</b><span><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#enquire">Enquire →</a></span></div></div>
+<header class="hero"><span class="badge">● 2026 DATES OPEN · 5.0 ★ (420 reviews) · COLOMBO &amp; ISLAND-WIDE</span><h1 style="margin-top:14px">Dream Day Weddings</h1><p>Your perfect day, planned to perfection — decorations, photography, catering and everything in between.</p><p style="margin-top:18px"><a class="btn" href="#enquire">Plan My Wedding →</a> <a class="btn2" href="#gallery">See Real Weddings ↓</a></p></header>
 
-<nav><b>💍 Dream Day</b><span><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#book">Book</a></span></nav>
-<header><h1>Dream Day Weddings</h1><p>Your perfect wedding, planned end-to-end — venue, decoration, photography, food &amp; music. 200+ weddings planned.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Plan My Wedding →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=80" alt="Wedding"><h2 style="margin-top:24px">Everything in one place</h2><div class="grid">
-<div class="card"><h3>💐 Decoration</h3><p>Floral, stage &amp; table — themed to your colours.</p></div>
-<div class="card"><h3>📷 Photography</h3><p>Full-day photo + video, album included.</p></div>
-<div class="card"><h3>🍽️ Catering</h3><p>Menu tasting, 100–500 guests, all cuisines.</p></div></div></div>
-<div class="wrap" id="packages"><h2>Wedding Packages</h2><table><tr><th>Package</th><th>Guests</th><th>Price</th></tr><tr><td>Silver</td><td>Up to 150</td><td>Rs. 850,000</td></tr><tr><td>Gold ⭐</td><td>Up to 300</td><td>Rs. 1,450,000</td></tr><tr><td>Platinum</td><td>Up to 500</td><td>Rs. 2,500,000</td></tr></table></div>
-<div class="wrap" id="gallery"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Wedding table"><img class="ph" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80" alt="Wedding"><img class="ph" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80" alt="Wedding"></div>
-<div class="quote"><p>“They planned everything — we just enjoyed our day. Perfect!”</p><b>— Nethmi &amp; Tharindu ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Book a Free Consultation</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="wn" required><label>Package</label><select id="wp"><option>Gold — Rs. 1,450,000</option><option>Silver — Rs. 850,000</option><option>Platinum — Rs. 2,500,000</option></select><label>Wedding Date</label><input id="wd" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 2026 Offer</h2><p>Book before 31 January and get a free pre-shoot worth Rs. 50,000 · 10% off full packages</p></div></div>
 
-<footer><b style="color:#fff">Dream Day Weddings</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Dream Day! I want the '+document.getElementById('wp').value+' package for '+document.getElementById('wd').value+'. Name: '+document.getElementById('wn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>350+</b><p>Weddings planned</p></div>
+<div class="card stat"><b>120+</b><p>Partner venues</p></div>
+<div class="card stat"><b>9</b><p>Years of planning</p></div>
+<div class="card stat"><b>5.0★</b><p>Average rating</p></div></div></div>
+
+<div class="wrap" id="gallery"><h2>Real Weddings</h2><p class="sub">Filter by wedding style.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Weddings</button>
+<button data-f="outdoor" onclick="setFilter('outdoor',this)">🌿 Outdoor</button>
+<button data-f="hotel" onclick="setFilter('hotel',this)">🏨 Hotel</button>
+<button data-f="beach" onclick="setFilter('beach',this)">🏖️ Beach</button>
+<button data-f="traditional" onclick="setFilter('traditional',this)">🪔 Traditional</button>
+</div>
+<div class="grid" id="workGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="packages"><h2>Packages &amp; Prices</h2><p class="sub">Tap a package to select it — the enquiry form fills itself.</p>
+<div class="grid" style="margin-top:20px">
+<div class="plan" id="pkg-essential" onclick="pickPkg('Essential Package',350000,this)"><span class="chip">UP TO 100 GUESTS</span><h3 style="margin-top:8px">Essential</h3><p class="price">Rs. 350,000</p><ul><li>Decoration + flowers</li><li>Photography (6 hrs)</li><li>Day-of coordination</li><li>Up to 100 guests</li></ul></div>
+<div class="plan on" id="pkg-signature" onclick="pickPkg('Signature Package',750000,this)"><span class="chip">MOST POPULAR</span><h3 style="margin-top:8px">Signature</h3><p class="price">Rs. 750,000</p><ul><li>Everything in Essential</li><li>Videography + pre-shoot</li><li>Bridal styling + makeup</li><li>Up to 300 guests</li></ul></div>
+<div class="plan" id="pkg-royal" onclick="pickPkg('Royal Package',1500000,this)"><span class="chip">LUXURY</span><h3 style="margin-top:8px">Royal</h3><p class="price">Rs. 1,500,000</p><ul><li>Everything in Signature</li><li>Destination venue + stay</li><li>Live band + fireworks</li><li>Unlimited guests</li></ul></div>
+</div></div>
+
+<div class="wrap" id="enquire"><h2>Enquire About Your Wedding</h2><p class="sub">Pick a package, tell us your date and guests — we call you within a day to plan it.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Package</label><select id="pkgSel" onchange="updPkg()"><option value="350000">Essential Package — Rs. 350,000</option><option value="750000" selected>Signature Package — Rs. 750,000</option><option value="1500000">Royal Package — Rs. 1,500,000</option></select></div>
+<div><label>Wedding Date</label><input id="dt" type="date"></div>
+<div><label>Number of Guests</label><select id="guests"><option>Under 100</option><option selected>100–300</option><option>300–500</option><option>Over 500</option></select></div>
+<div><label>Venue / City</label><input id="venue" placeholder="e.g. Colombo / Kandy / Galle"></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun & Nadeesha"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Package price: <b id="priceOut" style="color:#e11d48">Rs. 750,000</b> <span style="color:#64748b;font-size:13px">· 10% off applied at booking · 25% deposit to confirm</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="enquire()">Enquire on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Couples Say</h2>
+<div class="quote"><p>“Our wedding was perfect in every way. Dream Day handled everything — we just enjoyed the day.”</p><b>— Sanduni &amp; Kasun ★★★★★</b></div>
+<div class="quote"><p>“The decoration was beyond our dreams. Worth every rupee.”</p><b>— Nadeesha &amp; Dulan ★★★★★</b></div>
+<div class="quote"><p>“Professional, calm and creative. Our guests still talk about it!”</p><b>— Hashini &amp; Thisara ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Dream Day Weddings</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const WORKS=[
+ {name:'Garden Wedding — Kandy',cat:'outdoor',img:'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80',desc:'Outdoor · 250 guests · 2025'},
+ {name:'Tea Estate Wedding — Nuwara Eliya',cat:'outdoor',img:'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80',desc:'Outdoor · 180 guests · 2025'},
+ {name:'Lakeside Wedding — Colombo',cat:'outdoor',img:'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80',desc:'Outdoor · 300 guests · 2025'},
+ {name:'Grand Hotel Wedding',cat:'hotel',img:'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=600&q=80',desc:'Hotel · 400 guests · 2025'},
+ {name:'Ballroom Reception',cat:'hotel',img:'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80',desc:'Hotel · 350 guests · 2025'},
+ {name:'City Hotel Wedding',cat:'hotel',img:'https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=600&q=80',desc:'Hotel · 200 guests · 2025'},
+ {name:'Beach Wedding — Mirissa',cat:'beach',img:'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80',desc:'Beach · 120 guests · 2025'},
+ {name:'Sunset Beach Wedding',cat:'beach',img:'https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=600&q=80',desc:'Beach · 100 guests · 2025'},
+ {name:'Beachside Reception',cat:'beach',img:'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80',desc:'Beach · 150 guests · 2025'},
+ {name:'Kandyan Traditional Wedding',cat:'traditional',img:'https://images.unsplash.com/photo-1587271636175-90d58cdad458?auto=format&fit=crop&w=600&q=80',desc:'Traditional · 300 guests · 2025'},
+ {name:'Poruwa Ceremony',cat:'traditional',img:'https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=600&q=80',desc:'Traditional · 250 guests · 2025'},
+ {name:'Homecoming — Traditional',cat:'traditional',img:'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=600&q=80',desc:'Traditional · 200 guests · 2025'}
+];
+let curFilter='all';
+function renderWorks(){
+  const list=WORKS.filter(w=>curFilter==='all'||w.cat===curFilter);
+  document.getElementById('workGrid').innerHTML=list.map(w=>`
+  <div class="card"><img src="${w.img}" alt="${w.name}" loading="lazy"><h3 style="margin-top:8px">${w.name}</h3><p>${w.desc}</p></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderWorks();}
+function pickPkg(name,price,el){
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));el.classList.add('on');
+  const sel=document.getElementById('pkgSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updPkg();
+  document.getElementById('enquire').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function updPkg(){
+  const sel=document.getElementById('pkgSel');
+  document.getElementById('priceOut').textContent='Rs. '+Number(sel.value).toLocaleString();
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));
+  const map={350000:'pkg-essential',750000:'pkg-signature',1500000:'pkg-royal'};
+  document.getElementById(map[Number(sel.value)]).classList.add('on');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function enquire(){
+  const sel=document.getElementById('pkgSel');
+  const pkg=sel.options[sel.selectedIndex].text;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const guests=document.getElementById('guests').value;
+  const venue=document.getElementById('venue').value||'';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Dream Day Weddings! I want to plan my wedding:\n• '+pkg+'\n• Date: '+dt+'\n• Guests: '+guests+(venue?'\n• Venue: '+venue:'')+'\n• Names: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+90);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderWorks();
+</script>
 </body></html>
