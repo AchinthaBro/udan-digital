@@ -1,38 +1,136 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Power Gym Colombo — Demo by Udan Digital</title>
+<title>Power Gym — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium gym website demo — membership plans, class timetable, trainers, BMI calculator and WhatsApp join.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#111827,#dc2626);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#111827;font-size:20px}
-.btn{display:inline-block;background:#111827;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#111827;border:2px solid #111827;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #111827;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#f8fafc}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#ea580c;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(15,23,42,.96);color:#fff;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#fdba74;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#fed7aa;color:#7c2d12;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#ea580c;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#ea580c;border:2px solid #ea580c;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#ea580c;font-size:22px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.plan{border:2px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff;cursor:pointer} .plan.on{border-color:#ea580c;box-shadow:0 0 0 3px #ffedd5}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#475569} .plan li::before{content:'✓ ';color:#ea580c;font-weight:800}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#ea580c;color:#fff;border-color:#ea580c}
+table{width:100%;border-collapse:collapse;margin-top:16px;background:#fff;border-radius:12px;overflow:hidden} th,td{padding:12px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:14px} th{background:#0f172a;color:#fff}
+input,select{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #ea580c;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#ea580c,#dc2626);color:#fff;border-radius:16px;padding:20px}
+.box{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Gym Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Power Gym</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>💪 Power Gym</b><span><a href="#plans">Plans</a><a href="#classes">Classes</a><a href="#join">Join Now →</a></span></div></div>
+<header class="hero"><span class="badge">● OPEN NOW · 4.8 ★ (940 reviews) · COLOMBO</span><h1 style="margin-top:14px">Power Gym</h1><p>Train hard, stay strong. Modern equipment, expert coaches and classes for every level — 5 AM to 10 PM.</p><p style="margin-top:18px"><a class="btn" href="#join">Join Today — First Week Free →</a></p></header>
 
-<nav><b>🏋️ Power Gym</b><span><a href="#plans">Plans</a><a href="#trainers">Trainers</a><a href="#join">Join</a></span></nav>
-<header><h1>Power Gym Colombo</h1><p>Train hard, stay consistent. Modern equipment, expert trainers, and classes for every level — open 5 AM – 10 PM.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#join">Free Trial — 1 Day →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Gym"><h2 style="margin-top:24px">Why Power Gym?</h2><div class="grid">
-<div class="card"><h3>🏋️ Modern Equipment</h3><p>100+ machines, free weights, cardio zone and functional area.</p></div>
-<div class="card"><h3>👨‍🏫 Expert Trainers</h3><p>Certified trainers who build a plan for your goal.</p></div>
-<div class="card"><h3>🧘 Classes Daily</h3><p>Yoga, Zumba, HIIT and spinning — 8 classes a day.</p></div></div></div>
-<div class="wrap" id="plans"><h2>Membership Plans</h2><table><tr><th>Plan</th><th>Price</th><th>Includes</th></tr><tr><td>Monthly</td><td>Rs. 5,000</td><td>Gym access • 2 classes/week</td></tr><tr><td>Quarterly ⭐</td><td>Rs. 12,000</td><td>All classes • Diet plan</td></tr><tr><td>Annual</td><td>Rs. 40,000</td><td>All classes • Personal trainer (4 sessions)</td></tr></table></div>
-<div class="wrap" id="trainers"><h2>Meet the Trainers</h2><div class="grid">
-<div class="card"><img class="ph" src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80" alt="Trainer"><h3 style="margin-top:10px">💪 Kasun — Strength</h3><p>8 years • Powerlifting coach</p></div>
-<div class="card"><img class="ph" src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="Trainer"><h3 style="margin-top:10px">🧘 Nadeesha — Yoga</h3><p>6 years • Yoga &amp; flexibility</p></div>
-<div class="card"><img class="ph" src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80" alt="Trainer"><h3 style="margin-top:10px">🏃 Dinesh — Cardio &amp; HIIT</h3><p>5 years • Fat-loss specialist</p></div></div>
-<div class="quote"><p>“I lost 8kg in 4 months. Trainers actually care and check your form.”</p><b>— Ravindu ★★★★★</b></div></div>
-<div class="wrap" id="join"><h2>Join Power Gym</h2><form onsubmit="join(event)" style="max-width:560px"><label>Your Name</label><input id="gn" required><label>Plan</label><select id="gp"><option>Monthly — Rs. 5,000</option><option>Quarterly — Rs. 12,000</option><option>Annual — Rs. 40,000</option></select><button class="btn" style="margin-top:12px">Join on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🔥 New Year Offer</h2><p>First week FREE · No joining fee in January · Bring a friend, both get 10% off</p></div></div>
 
-<footer><b style="color:#fff">Power Gym Colombo</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function join(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Power Gym! I want to join: '+document.getElementById('gp').value+'. Name: '+document.getElementById('gn').value),'_blank');}</script>
+<div class="wrap" id="plans"><h2>Membership Plans</h2><p class="sub">Tap a plan to select it — the join form fills itself with the price.</p>
+<div class="grid" id="planGrid" style="margin-top:20px">
+<div class="plan" id="plan-monthly" onclick="pickPlan('Monthly',5000,this)"><span class="chip">FLEXIBLE</span><h3 style="margin-top:8px">Monthly</h3><p class="price">Rs. 5,000<span style="font-size:14px;color:#64748b"> / month</span></p><ul><li>Full gym access</li><li>Locker room</li><li>1 group class / week</li></ul></div>
+<div class="plan on" id="plan-quarterly" onclick="pickPlan('Quarterly',13500,this)"><span class="chip">MOST POPULAR</span><h3 style="margin-top:8px">Quarterly</h3><p class="price">Rs. 13,500<span style="font-size:14px;color:#64748b"> / 3 months</span></p><ul><li>Everything in Monthly</li><li>Unlimited group classes</li><li>1 personal training session</li><li>Diet plan included</li></ul></div>
+<div class="plan" id="plan-annual" onclick="pickPlan('Annual',48000,this)"><span class="chip">BEST VALUE</span><h3 style="margin-top:8px">Annual</h3><p class="price">Rs. 48,000<span style="font-size:14px;color:#64748b"> / year</span></p><ul><li>Everything in Quarterly</li><li>4 personal training sessions</li><li>Free guest passes (2/month)</li><li>Priority booking</li></ul></div>
+</div></div>
+
+<div class="wrap" id="classes"><h2>Class Timetable</h2><p class="sub">Filter by class type — all classes are included in Quarterly and Annual plans.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Classes</button>
+<button data-f="strength" onclick="setFilter('strength',this)">🏋️ Strength</button>
+<button data-f="cardio" onclick="setFilter('cardio',this)">🏃 Cardio</button>
+<button data-f="yoga" onclick="setFilter('yoga',this)">🧘 Yoga</button>
+</div>
+<table><thead><tr><th>Class</th><th>Day</th><th>Time</th><th>Coach</th><th>Level</th></tr></thead><tbody id="classBody"></tbody></table></div>
+
+<div class="wrap"><h2>Meet Your Trainers</h2><p class="sub">Certified coaches who push you — safely.</p><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=600&q=80" alt="Kasun" loading="lazy"><h3 style="margin-top:8px">Kasun Silva</h3><p>Head Coach · Strength · 10 yrs · ★ 4.9</p><p>Powerlifting &amp; muscle building specialist.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80" alt="Tharushi" loading="lazy"><h3 style="margin-top:8px">Tharushi Mendis</h3><p>Fitness Coach · Cardio &amp; HIIT · 7 yrs · ★ 4.8</p><p>Weight loss &amp; conditioning specialist.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=600&q=80" alt="Nimesh" loading="lazy"><h3 style="margin-top:8px">Nimesh Perera</h3><p>Yoga Instructor · 6 yrs · ★ 5.0</p><p>Yoga, mobility &amp; recovery specialist.</p></div></div></div>
+
+<div class="wrap"><h2>Check Your BMI</h2><p class="sub">A quick guide before you start — enter your height and weight.</p>
+<div class="box" style="margin-top:16px;max-width:560px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Height (cm)</label><input id="h" type="number" value="170" oninput="calcBMI()"></div>
+<div><label>Weight (kg)</label><input id="w" type="number" value="70" oninput="calcBMI()"></div></div>
+<p style="margin-top:14px;font-size:18px">Your BMI: <b id="bmiOut" style="color:#ea580c">24.2</b> <span id="bmiCat" style="color:#64748b">— Healthy weight</span></p></div></div>
+
+<div class="wrap" id="join"><h2>Join Power Gym</h2><p class="sub">Pick your plan, fill your details — we confirm on WhatsApp within 30 minutes.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Plan</label><select id="planSel" onchange="updPlan()"><option value="5000">Monthly — Rs. 5,000</option><option value="13500" selected>Quarterly — Rs. 13,500</option><option value="48000">Annual — Rs. 48,000</option></select></div>
+<div><label>Start Date</label><input id="dt" type="date"></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Total to pay: <b id="totalOut" style="color:#ea580c">Rs. 13,500</b> <span style="color:#64748b;font-size:13px">· First week FREE</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="join()">Join on WhatsApp →</button>
+<p style="color:#64748b;font-size:13px;margin-top:10px">⏰ Open Mon–Sat 5 AM – 10 PM · Sun 7 AM – 12 PM · 123 High Level Road, Nugegoda</p></div></div>
+
+<div class="wrap"><h2>What Members Say</h2>
+<div class="quote"><p>“Lost 8kg in 3 months. The coaches actually care about your progress.”</p><b>— Sandun, Nugegoda ★★★★★</b></div>
+<div class="quote"><p>“Clean equipment, great music, and classes that never get boring.”</p><b>— Hashini, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Joined for a month, stayed for a year. Best gym in the area.”</p><b>— Dulan, Dehiwala ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Power Gym</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const CLASSES=[
+ {name:'Strength Training',day:'Mon / Wed / Fri',time:'06:00 – 07:00 AM',coach:'Kasun Silva',level:'All levels',cat:'strength'},
+ {name:'Powerlifting Club',day:'Tue / Thu',time:'06:00 – 07:30 PM',coach:'Kasun Silva',level:'Intermediate',cat:'strength'},
+ {name:'HIIT Blast',day:'Mon / Thu',time:'07:00 – 08:00 AM',coach:'Tharushi Mendis',level:'All levels',cat:'cardio'},
+ {name:'Zumba Fitness',day:'Wed / Sat',time:'05:30 – 06:30 PM',coach:'Tharushi Mendis',level:'Beginner',cat:'cardio'},
+ {name:'Morning Yoga',day:'Tue / Thu / Sun',time:'07:00 – 08:00 AM',coach:'Nimesh Perera',level:'All levels',cat:'yoga'},
+ {name:'Evening Yoga',day:'Mon / Fri',time:'06:00 – 07:00 PM',coach:'Nimesh Perera',level:'All levels',cat:'yoga'}
+];
+let curFilter='all';
+let curPlan={name:'Quarterly',price:13500};
+function renderClasses(){
+  const list=CLASSES.filter(c=>curFilter==='all'||c.cat===curFilter);
+  document.getElementById('classBody').innerHTML=list.map(c=>`<tr><td><b>${c.name}</b></td><td>${c.day}</td><td>${c.time}</td><td>${c.coach}</td><td>${c.level}</td></tr>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderClasses();}
+function pickPlan(name,price,el){
+  curPlan={name,price};
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));el.classList.add('on');
+  const sel=document.getElementById('planSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updPlan();
+  document.getElementById('join').scrollIntoView({behavior:'smooth'});
+  showToast(name+' plan selected ✓ — Rs. '+price.toLocaleString());
+}
+function updPlan(){
+  const sel=document.getElementById('planSel');
+  curPlan={name:sel.options[sel.selectedIndex].text.split(' — ')[0],price:Number(sel.value)};
+  document.getElementById('totalOut').textContent='Rs. '+curPlan.price.toLocaleString();
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));
+  const map={5000:'plan-monthly',13500:'plan-quarterly',48000:'plan-annual'};
+  document.getElementById(map[curPlan.price]).classList.add('on');
+}
+function calcBMI(){
+  const h=Number(document.getElementById('h').value)/100;
+  const w=Number(document.getElementById('w').value);
+  if(!h||!w){document.getElementById('bmiOut').textContent='—';document.getElementById('bmiCat').textContent='';return;}
+  const bmi=w/(h*h);
+  document.getElementById('bmiOut').textContent=bmi.toFixed(1);
+  document.getElementById('bmiCat').textContent=bmi<18.5?'— Underweight':(bmi<25?'— Healthy weight':(bmi<30?'— Overweight':'— Obese'));
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function join(){
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Power Gym! I want to join:\n• Plan: '+curPlan.name+' — Rs. '+curPlan.price.toLocaleString()+'\n• Start date: '+dt+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+1);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderClasses();calcBMI();
+</script>
 </body></html>
