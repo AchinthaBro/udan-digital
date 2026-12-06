@@ -1,36 +1,133 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Graphic Design Gallery — Demo by Udan Digital</title>
+<title>Design Gallery — Graphic Design — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium graphic design studio demo — portfolio gallery, services, packages and WhatsApp orders.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#7c3aed;font-size:20px}
-.btn{display:inline-block;background:#7c3aed;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#7c3aed;border:2px solid #7c3aed;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #7c3aed;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-.filter button{padding:8px 14px;border-radius:999px;border:1px solid #e2e8f0;background:#fff;cursor:pointer;font-weight:700;margin:4px 4px 0 0} .filter button.on{background:#7c3aed;color:#fff;border-color:#7c3aed}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fffbeb}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#d97706;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #fde68a;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#b45309;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#fef3c7;color:#78350f;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#d97706;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#d97706;border:2px solid #d97706;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #fde68a;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#d97706;font-size:20px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#fef3c7;color:#92400e;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #fde68a;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#d97706;color:#fff;border-color:#d97706}
+input,select,textarea{width:100%;padding:11px;border:1px solid #fde68a;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #d97706;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#d97706,#dc2626);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#d97706;display:block}
+.box{background:#fff;border:1px solid #fde68a;border-radius:16px;padding:24px}
+.plan{border:2px solid #fde68a;border-radius:16px;padding:20px;background:#fff;cursor:pointer} .plan.on{border-color:#d97706;box-shadow:0 0 0 3px #fef3c7}
+.plan ul{list-style:none;margin-top:10px} .plan li{padding:4px 0;font-size:14px;color:#475569} .plan li::before{content:'✓ ';color:#d97706;font-weight:800}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Graphic Design — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Design Gallery</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🎨 Design Gallery</b><span><a href="#work">Portfolio</a><a href="#packages">Packages</a><a href="#order">Order →</a></span></div></div>
+<header class="hero"><span class="badge">● TAKING NEW PROJECTS · 4.9 ★ (580 reviews) · COLOMBO</span><h1 style="margin-top:14px">Design Gallery</h1><p>Logos, social media, flyers &amp; brand identity — designs that make your business stand out.</p><p style="margin-top:18px"><a class="btn" href="#order">Start Your Design →</a> <a class="btn2" href="#work">See My Work ↓</a></p></header>
 
-<nav><b>✦ Design Studio</b><span><a href="#gallery">Gallery</a><a href="#pricing">Pricing</a><a href="#process">Process</a></span></nav>
-<header><h1>Design Gallery</h1><p>Social posts, banners, logos and thumbnails — a sample of what your brand could look like. Click a category to filter.</p></header>
-<div class="wrap" id="gallery"><div class="filter"><button class="on" onclick="df('all',this)">All</button><button onclick="df('social',this)">Social Posts</button><button onclick="df('logo',this)">Logos</button><button onclick="df('thumb',this)">Thumbnails</button><button onclick="df('banner',this)">Banners</button></div><div class="grid" id="dgal" style="margin-top:16px"></div></div>
-<div class="wrap" id="pricing"><h2>Design Pricing</h2><table><tr><th>Design</th><th>Price</th><th>Delivery</th></tr><tr><td>Social post (1)</td><td>Rs. 500</td><td>1 day</td></tr><tr><td>Logo + brand colours</td><td>Rs. 5,000</td><td>3 days</td></tr><tr><td>YouTube thumbnail</td><td>Rs. 750</td><td>1 day</td></tr><tr><td>Banner / poster</td><td>Rs. 1,500</td><td>2 days</td></tr><tr><td>Monthly pack (12 posts)</td><td>Rs. 4,500</td><td>Monthly</td></tr></table></div>
-<div class="wrap" id="process"><h2>How it works</h2><p style="color:#64748b">1. Tell me your brand colours and message → 2. I send 2 concepts → 3. You pick one, I refine it → 4. Final files (PNG + JPG + source) delivered.</p>
-<div class="quote"><p>“Our Facebook posts finally look professional. Sales from posts went up in a month.”</p><b>— Food City owner ★★★★★</b></div>
-<p style="margin-top:16px"><a class="btn" href="index.html#contact">Get Designs for My Business →</a></p></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 New Client Offer</h2><p>First logo 20% off · Free social media kit with any brand package · 48-hour delivery on flyers</p></div></div>
 
-<footer><b style="color:#fff">Graphic Design Gallery</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>600+</b><p>Designs delivered</p></div>
+<div class="card stat"><b>250+</b><p>Happy clients</p></div>
+<div class="card stat"><b>5</b><p>Years of design</p></div>
+<div class="card stat"><b>48h</b><p>Fastest delivery</p></div></div></div>
+
+<div class="wrap" id="work"><h2>My Work</h2><p class="sub">Filter by design type.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Work</button>
+<button data-f="logo" onclick="setFilter('logo',this)">✏️ Logos</button>
+<button data-f="social" onclick="setFilter('social',this)">📱 Social Media</button>
+<button data-f="print" onclick="setFilter('print',this)">🖨️ Print</button>
+<button data-f="brand" onclick="setFilter('brand',this)">🏷️ Branding</button>
+</div>
+<div class="grid" id="workGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="packages"><h2>Packages &amp; Prices</h2><p class="sub">Tap a package to select it — the order form fills itself.</p>
+<div class="grid" style="margin-top:20px">
+<div class="plan" id="pkg-logo" onclick="pickPkg('Logo Design',15000,this)"><span class="chip">3 CONCEPTS</span><h3 style="margin-top:8px">Logo Design</h3><p class="price">Rs. 15,000</p><ul><li>3 logo concepts</li><li>2 revision rounds</li><li>All file formats</li><li>Delivery in 5 days</li></ul></div>
+<div class="plan on" id="pkg-brand" onclick="pickPkg('Brand Identity',45000,this)"><span class="chip">MOST POPULAR</span><h3 style="margin-top:8px">Brand Identity</h3><p class="price">Rs. 45,000</p><ul><li>Logo + colours + fonts</li><li>Business card design</li><li>Social media kit (10 posts)</li><li>Brand guideline PDF</li></ul></div>
+<div class="plan" id="pkg-social" onclick="pickPkg('Social Media Pack',25000,this)"><span class="chip">MONTHLY</span><h3 style="margin-top:8px">Social Media Pack</h3><p class="price">Rs. 25,000</p><ul><li>12 posts / month</li><li>Stories + covers</li><li>Caption ideas included</li><li>Monthly delivery</li></ul></div>
+</div></div>
+
+<div class="wrap" id="order"><h2>Order Your Design</h2><p class="sub">Pick a package, tell us about your brand — we confirm on WhatsApp within a day.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Package</label><select id="pkgSel" onchange="updPkg()"><option value="15000">Logo Design — Rs. 15,000</option><option value="45000" selected>Brand Identity — Rs. 45,000</option><option value="25000">Social Media Pack — Rs. 25,000</option></select></div>
+<div><label>Needed By</label><input id="dt" type="date"></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Business Name</label><input id="biz" placeholder="e.g. Lanka Fresh"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+<div><label>Your Idea / Colours</label><input id="idea" placeholder="e.g. Green + modern, for a grocery shop"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Package price: <b id="priceOut" style="color:#d97706">Rs. 45,000</b> <span style="color:#64748b;font-size:13px">· 50% advance to start</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="order()">Order on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Clients Say</h2>
+<div class="quote"><p>“Our logo is perfect — customers remember us now. The brand kit was worth it.”</p><b>— Sandun, Lanka Fresh ★★★★★</b></div>
+<div class="quote"><p>“Social media posts that actually get likes and orders. Amazing work.”</p><b>— Hashini, Cafe Owner ★★★★★</b></div>
+<div class="quote"><p>“Fast, creative and easy to work with. My flyers sold out the event.”</p><b>— Dulan, Event Organiser ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Design Gallery</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
 <script>
-const D=[["🎉 SALE 50% OFF","social","#fef3c7"],["☕ New Café Open","banner","#dbeafe"],["✦ UDAN Logo","logo","#fce7f3"],["▶️ You Won't Believe This!","thumb","#dcfce7"],["📣 New Batch Open","social","#e0e7ff"],["🛍️ Weekend Offer","banner","#ffedd5"],["✦ Sakura Logo","logo","#f3e8ff"],["▶️ I Tried This for 30 Days","thumb","#fef9c3"],["🎄 Christmas Sale","social","#fee2e2"]];
-function df(c,b){document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('dgal').innerHTML=D.filter(d=>c==='all'||d[1]===c).map(d=>`<div class="card" style="background:${d[2]};min-height:130px"><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join('');}
-df('all',document.querySelector('.filter button'));
+const WORKS=[
+ {name:'Lanka Fresh Logo',cat:'logo',img:'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=600&q=80',desc:'Logo · Grocery · 2025'},
+ {name:'Cafe Bean Logo',cat:'logo',img:'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80',desc:'Logo · Cafe · 2025'},
+ {name:'Tech Startup Logo',cat:'logo',img:'https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=600&q=80',desc:'Logo · Tech · 2025'},
+ {name:'Instagram Post Set',cat:'social',img:'https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=600&q=80',desc:'Social · Instagram · 2025'},
+ {name:'Facebook Ad Design',cat:'social',img:'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=600&q=80',desc:'Social · Facebook Ad · 2025'},
+ {name:'YouTube Thumbnail',cat:'social',img:'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=600&q=80',desc:'Social · Thumbnail · 2025'},
+ {name:'Restaurant Flyer',cat:'print',img:'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80',desc:'Print · Flyer · 2025'},
+ {name:'Event Poster',cat:'print',img:'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80',desc:'Print · Poster · 2025'},
+ {name:'Business Card Set',cat:'print',img:'https://images.unsplash.com/photo-1589041127168-9b1915731dc3?auto=format&fit=crop&w=600&q=80',desc:'Print · Cards · 2025'},
+ {name:'Salon Brand Kit',cat:'brand',img:'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80',desc:'Branding · Salon · 2025'},
+ {name:'Gym Brand Identity',cat:'brand',img:'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80',desc:'Branding · Gym · 2025'},
+ {name:'Bakery Brand Pack',cat:'brand',img:'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',desc:'Branding · Bakery · 2025'}
+];
+let curFilter='all';
+function renderWorks(){
+  const list=WORKS.filter(w=>curFilter==='all'||w.cat===curFilter);
+  document.getElementById('workGrid').innerHTML=list.map(w=>`
+  <div class="card"><img src="${w.img}" alt="${w.name}" loading="lazy"><h3 style="margin-top:8px">${w.name}</h3><p>${w.desc}</p></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderWorks();}
+function pickPkg(name,price,el){
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));el.classList.add('on');
+  const sel=document.getElementById('pkgSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updPkg();
+  document.getElementById('order').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function updPkg(){
+  const sel=document.getElementById('pkgSel');
+  document.getElementById('priceOut').textContent='Rs. '+Number(sel.value).toLocaleString();
+  document.querySelectorAll('.plan').forEach(p=>p.classList.remove('on'));
+  const map={15000:'pkg-logo',45000:'pkg-brand',25000:'pkg-social'};
+  document.getElementById(map[Number(sel.value)]).classList.add('on');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function order(){
+  const sel=document.getElementById('pkgSel');
+  const pkg=sel.options[sel.selectedIndex].text;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const biz=document.getElementById('biz').value||'';
+  const ph=document.getElementById('ph').value||'';
+  const idea=document.getElementById('idea').value||'';
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Design Gallery! I want a design:\n• '+pkg+'\n• Name: '+nm+(biz?'\n• Business: '+biz:'')+(idea?'\n• Idea: '+idea:'')+'\n• Needed by: '+dt+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+(function(){const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+7);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);})();
+renderWorks();
 </script>
 </body></html>
