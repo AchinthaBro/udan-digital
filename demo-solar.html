@@ -1,35 +1,147 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SunPower Solar Lanka — Demo by Udan Digital</title>
+<title>SunPower Solar — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium solar demo — packages, live search, savings calculator, quote request and WhatsApp confirmation.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#92400e,#facc15);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#92400e;font-size:20px}
-.btn{display:inline-block;background:#92400e;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#92400e;border:2px solid #92400e;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #92400e;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff7ed}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#ea580c;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #fed7aa;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #fed7aa;border-radius:999px;font:inherit}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#ffedd5;color:#9a3412;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#ea580c;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#ea580c;border:2px solid #ea580c;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px} .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #fed7aa;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#ea580c;font-size:18px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #fed7aa;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#ea580c;color:#fff;border-color:#ea580c}
+input,select,textarea{width:100%;padding:11px;border:1px solid #fed7aa;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #ea580c;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#ea580c,#c2410c);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#ea580c;display:block}
+.box{background:#fff;border:1px solid #fed7aa;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid3{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Solar Company Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — SunPower Solar</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>☀️ SunPower Solar</b><input id="q" type="search" placeholder="🔍 Search packages — try ‘home’, ‘hybrid’, ‘commercial’…" oninput="renderPkgs()"><a class="btn" href="#quote">Get a Free Quote →</a></div></div>
+<header class="hero"><span class="badge">● 10-YEAR WARRANTY · 4.9 ★ (890 reviews) · SAVE UP TO 90% ON YOUR BILL</span><h1 style="margin-top:14px">SunPower Solar</h1><p>Go solar and cut your electricity bill by up to 90% — installed in 3 days, with a 10-year warranty.</p><p style="margin-top:18px"><a class="btn" href="#packages">See Packages →</a> <a class="btn2" href="#calc">Savings Calculator ↓</a></p></header>
 
-<nav><b>☀️ SunPower</b><span><a href="#packages">Packages</a><a href="#savings">Savings</a><a href="#quote">Quote</a></span></nav>
-<header><h1>SunPower Solar Lanka</h1><p>Cut your electricity bill to near zero — solar panels with 25-year warranty, installed in 3 days, net-metering done for you.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#quote">Free Site Visit →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1100&q=80" alt="Solar panels"><h2 style="margin-top:24px">Why solar now?</h2><div class="grid">
-<div class="card"><h3>💡 Bill Near Zero</h3><p>Most homes save 80–95% on their monthly bill.</p></div>
-<div class="card"><h3>🛡️ 25-Year Warranty</h3><p>Panels warranted for 25 years, inverter 10 years.</p></div>
-<div class="card"><h3>⚡ Installed in 3 Days</h3><p>Site visit, install &amp; net-metering — we handle it all.</p></div></div></div>
-<div class="wrap" id="packages"><h2>Solar Packages</h2><table><tr><th>System</th><th>Price</th><th>Monthly saving</th></tr><tr><td>3 kW — small home</td><td>Rs. 850,000</td><td>~ Rs. 18,000</td></tr><tr><td>5 kW — family home ⭐</td><td>Rs. 1,350,000</td><td>~ Rs. 30,000</td></tr><tr><td>10 kW — large home / shop</td><td>Rs. 2,500,000</td><td>~ Rs. 55,000</td></tr></table></div>
-<div class="wrap" id="savings"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=800&q=80" alt="Solar"><img class="ph" src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80" alt="Solar"><img class="ph" src="https://images.unsplash.com/photo-1497440001374-f26997328c1c?auto=format&fit=crop&w=800&q=80" alt="Solar roof"></div>
-<div class="quote"><p>“Bill went from Rs. 32,000 to Rs. 1,200. Best decision we made.”</p><b>— Mr. Perera, Kandy ★★★★★</b></div></div>
-<div class="wrap" id="quote"><h2>Get a Free Quote</h2><form onsubmit="quote(event)" style="max-width:560px"><label>Your Name</label><input id="sn" required><label>Monthly Bill</label><select id="sb"><option>Rs. 10,000 – 20,000</option><option>Rs. 20,000 – 40,000</option><option>Rs. 40,000+</option></select><label>Location</label><input id="sl" placeholder="e.g. Gampaha" required><button class="btn" style="margin-top:12px">Get Quote on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Month's Offer</h2><p>Rs. 100,000 off the 10kW home package · Free site survey · 0% interest for 12 months</p></div></div>
 
-<footer><b style="color:#fff">SunPower Solar Lanka</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function quote(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi SunPower! My bill is '+document.getElementById('sb').value+', location '+document.getElementById('sl').value+'. Name: '+document.getElementById('sn').value),'_blank');}</script>
+<div class="wrap"><div class="grid3">
+<div class="card stat"><b>500+</b><p>Systems installed</p></div>
+<div class="card stat"><b>2.5 MW</b><p>Total capacity</p></div>
+<div class="card stat"><b>4.9★</b><p>Customer rating</p></div></div></div>
+
+<div class="wrap" id="packages"><h2>Solar Packages</h2><p class="sub">Search or filter by type. Tap a package to select it — the quote form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Packages</button>
+<button data-f="home" onclick="setFilter('home',this)">🏠 Home</button>
+<button data-f="hybrid" onclick="setFilter('hybrid',this)">🔋 Hybrid</button>
+<button data-f="comm" onclick="setFilter('comm',this)">🏢 Commercial</button>
+</div>
+<div class="grid" id="pkgGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="calc"><h2>Savings Calculator</h2><p class="sub">Enter your monthly electricity bill — see your recommended system, cost and monthly savings instantly.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Monthly Electricity Bill (Rs.)</label><input id="bill" type="number" value="15000" min="1000" max="500000" oninput="calcSave()"></div>
+<div><label>Package</label><select id="pkgSel" onchange="calcSave()">
+<option value="450000">3kW Home — Rs. 450,000</option>
+<option value="750000" selected>5kW Home — Rs. 750,000</option>
+<option value="1400000">10kW Home — Rs. 1,400,000</option>
+<option value="1800000">10kW Hybrid (with battery) — Rs. 1,800,000</option>
+<option value="3500000">20kW Commercial — Rs. 3,500,000</option>
+<option value="8500000">50kW Commercial — Rs. 8,500,000</option>
+</select></div>
+</div>
+<p style="margin-top:14px;font-size:16px">Recommended system: <b id="sysOut">5 kW</b><br>Monthly saving: <b id="saveOut" style="color:#ea580c">Rs. 13,500</b> <span style="color:#64748b">(90% of your bill)</span><br>Payback time: <b id="payOut">~4.6 years</b></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="document.getElementById('quote').scrollIntoView({behavior:'smooth'})">Get This System →</button></div></div>
+
+<div class="wrap" id="quote"><h2>Get a Free Quote</h2><p class="sub">Tell us about your roof — we confirm on WhatsApp and book your free site survey.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Package</label><select id="qPkg" onchange="updQ()">
+<option value="450000">3kW Home — Rs. 450,000</option>
+<option value="750000" selected>5kW Home — Rs. 750,000</option>
+<option value="1400000">10kW Home — Rs. 1,400,000</option>
+<option value="1800000">10kW Hybrid (with battery) — Rs. 1,800,000</option>
+<option value="3500000">20kW Commercial — Rs. 3,500,000</option>
+<option value="8500000">50kW Commercial — Rs. 8,500,000</option>
+</select></div>
+<div><label>Roof Type</label><select id="roof"><option>Tile Roof</option><option>Asbestos Roof</option><option>Concrete Slab</option><option>Metal Roof</option></select></div>
+<div><label>Monthly Bill (Rs.)</label><input id="qBill" type="number" value="15000" min="1000"></div>
+<div><label>Location</label><input id="loc" placeholder="e.g. Nugegoda"></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Package Price: <b id="qPrice" style="color:#ea580c">Rs. 750,000</b> <span style="color:#64748b;font-size:13px">· Free site survey included</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="sendQuote()">Send Quote Request on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Customers Say</h2>
+<div class="quote"><p>“Our bill went from Rs. 18,000 to Rs. 1,500 a month. The system paid for itself fast.”</p><b>— Ranjith, Gampaha ★★★★★</b></div>
+<div class="quote"><p>“Installed in 3 days, clean work, and they handle all the CEB paperwork.”</p><b>— Shalini, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Best decision we made. Even during power cuts, our hybrid system keeps us running.”</p><b>— Nalin, Kandy ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">SunPower Solar</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const PKGS=[
+ {name:'3kW Home Solar',price:450000,cat:'home',img:'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=600&q=80',desc:'Home · 3 kW · Saves ~Rs. 9,000/month'},
+ {name:'5kW Home Solar',price:750000,cat:'home',img:'https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=600&q=80',desc:'Home · 5 kW · Saves ~Rs. 13,500/month'},
+ {name:'10kW Home Solar',price:1400000,cat:'home',img:'https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=600&q=80',desc:'Home · 10 kW · Saves ~Rs. 27,000/month'},
+ {name:'10kW Hybrid (with battery)',price:1800000,cat:'hybrid',img:'https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=600&q=80',desc:'Hybrid · 10 kW + battery · Power cuts covered'},
+ {name:'20kW Commercial Solar',price:3500000,cat:'comm',img:'https://images.unsplash.com/photo-1624397640148-949b1732bb0a?auto=format&fit=crop&w=600&q=80',desc:'Commercial · 20 kW · For factories & offices'},
+ {name:'50kW Commercial Solar',price:8500000,cat:'comm',img:'https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=600&q=80',desc:'Commercial · 50 kW · Large sites & hotels'}
+];
+let curFilter='all';
+function renderPkgs(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=PKGS.filter(p=>(curFilter==='all'||p.cat===curFilter)&&(!q||p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));
+  document.getElementById('pkgGrid').innerHTML=list.map(p=>`
+  <div class="card"><img src="${p.img}" alt="${p.name}" loading="lazy"><h3 style="margin-top:8px">${p.name}</h3><p>${p.desc}</p><p class="price" style="margin-top:6px">Rs. ${p.price.toLocaleString()}</p><button class="btn" style="width:100%;margin-top:8px" onclick="pickPkg('${p.name}',${p.price})">Get a Quote →</button></div>`).join('')||'<p style="color:#64748b">No packages match — try “home” or “hybrid”. 😊</p>';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderPkgs();}
+function pickPkg(name,price){
+  const sel=document.getElementById('qPkg');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  const sel2=document.getElementById('pkgSel');
+  for(let i=0;i<sel2.options.length;i++){if(Number(sel2.options[i].value)===price){sel2.selectedIndex=i;break;}}
+  updQ();calcSave();
+  document.getElementById('quote').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString());
+}
+function calcSave(){
+  const bill=Number(document.getElementById('bill').value)||0;
+  const price=Number(document.getElementById('pkgSel').value);
+  const kw={450000:3,750000:5,1400000:10,1800000:10,3500000:20,8500000:50}[price]||5;
+  const save=Math.round(bill*0.9);
+  const months=save>0?Math.round(price/save/12*10)/10:0;
+  document.getElementById('sysOut').textContent=kw+' kW';
+  document.getElementById('saveOut').textContent='Rs. '+save.toLocaleString();
+  document.getElementById('payOut').textContent='~'+months+' years';
+}
+function updQ(){
+  const sel=document.getElementById('qPkg');
+  document.getElementById('qPrice').textContent='Rs. '+Number(sel.value).toLocaleString();
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function sendQuote(){
+  const sel=document.getElementById('qPkg');
+  const pkg=sel.options[sel.selectedIndex].text;
+  const roof=document.getElementById('roof').value;
+  const bill=document.getElementById('qBill').value||'(bill to confirm)';
+  const loc=document.getElementById('loc').value||'(location to confirm)';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  const price=document.getElementById('qPrice').textContent;
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi SunPower! I want a free solar quote:\n• '+pkg+'\n• Roof: '+roof+'\n• Monthly Bill: Rs. '+bill+'\n• Location: '+loc+'\n• Package Price: '+price+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+renderPkgs();calcSave();updQ();
+</script>
 </body></html>
