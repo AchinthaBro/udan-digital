@@ -1,35 +1,141 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Island Rent-a-Car — Demo by Udan Digital</title>
+<title>Island Rent-a-Car — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium car rental demo — cars, live search, price calculator, booking and WhatsApp confirmation.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fff}
-.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#2563eb;color:#fff!important;padding:6px 12px;border-radius:999px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto} nav b{font-size:20px} nav a{margin-left:16px;color:#475569;text-decoration:none;font-weight:600;font-size:14px}
-header{background:linear-gradient(135deg,#1e3a8a,#0ea5e9);color:#fff;padding:64px 20px;text-align:center} header h1{font-size:44px;line-height:1.1} header p{opacity:.93;max-width:680px;margin:12px auto 0;font-size:17px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px;margin-bottom:8px} .sub{color:#64748b;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-.card{border:1px solid #e2e8f0;border-radius:16px;padding:20px;background:#fff} .card h3{margin-bottom:6px} .card p{color:#64748b;font-size:14px} .price{font-weight:800;color:#1e3a8a;font-size:20px}
-.btn{display:inline-block;background:#1e3a8a;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer} .btn2{display:inline-block;background:#fff;color:#1e3a8a;border:2px solid #1e3a8a;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:16px} td,th{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px} th{background:#f8fafc}
-input,select,textarea{width:100%;padding:11px;border:1px solid #e2e8f0;border-radius:10px;font:inherit;margin-top:6px} label{font-weight:700;font-size:14px}
-.quote{background:#f8fafc;border-left:4px solid #1e3a8a;padding:16px;border-radius:0 12px 12px 0;margin-top:12px} .quote p{color:#334155} .quote b{font-size:14px}
-img.ph{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#f0f9ff}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#0284c7;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #bae6fd;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav input{flex:1;min-width:200px;padding:11px 14px;border:1px solid #bae6fd;border-radius:999px;font:inherit}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#e0f2fe;color:#0c4a6e;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#0284c7;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#0284c7;border:2px solid #0284c7;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #bae6fd;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#0284c7;font-size:20px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#e0f2fe;color:#075985;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #bae6fd;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#0284c7;color:#fff;border-color:#0284c7}
+input,select,textarea{width:100%;padding:11px;border:1px solid #bae6fd;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #0284c7;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#0284c7,#0e7490);color:#fff;border-radius:16px;padding:20px}
+.stat{text-align:center} .stat b{font-size:32px;color:#0284c7;display:block}
+.box{background:#fff;border:1px solid #bae6fd;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
 footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
-@media(max-width:700px){.grid,.grid2{grid-template-columns:1fr}header h1{font-size:32px}nav a{display:none}}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
 </style></head><body>
-<div class="demo-bar"><span>✦ Full Demo by <b>Udan Digital</b> — Vehicle Rental Website — full site</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Island Rent-a-Car</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>🚗 Island Rent-a-Car</b><input id="q" type="search" placeholder="🔍 Search cars — try ‘Toyota’, ‘SUV’, ‘van’…" oninput="renderCars()"><a class="btn" href="#book">Book Now →</a></div></div>
+<header class="hero"><span class="badge">● CARS AVAILABLE TODAY · 4.9 ★ (1,150 reviews) · FREE CANCELLATION</span><h1 style="margin-top:14px">Island Rent-a-Car</h1><p>Self-drive or with a driver — clean cars, fair prices and delivery to your door, anywhere in Sri Lanka.</p><p style="margin-top:18px"><a class="btn" href="#fleet">See Our Cars →</a> <a class="btn2" href="#book">Book a Car ↓</a></p></header>
 
-<nav><b>🚗 Island Rent</b><span><a href="#fleet">Fleet</a><a href="#rates">Rates</a><a href="#book">Book</a></span></nav>
-<header><h1>Island Rent-a-Car</h1><p>Clean cars, fair prices, free delivery in Colombo — self-drive or with driver, airport pickup available.</p><p style="margin-top:18px"><a class="btn2" style="background:#fff" href="#book">Book a Car →</a></p></header>
-<div class="wrap"><img class="ph" style="height:280px" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1100&q=80" alt="Car rental"><h2 style="margin-top:24px">Why rent with us?</h2><div class="grid">
-<div class="card"><h3>✅ Well-Maintained Cars</h3><p>Serviced, clean, full insurance included.</p></div>
-<div class="card"><h3>✈️ Airport Pickup</h3><p>We meet you at Bandaranaike Airport, any time.</p></div>
-<div class="card"><h3>💰 No Hidden Fees</h3><p>Price agreed upfront — fuel is the only extra.</p></div></div></div>
-<div class="wrap" id="fleet"><h2>Fleet &amp; Rates</h2><table><tr><th>Vehicle</th><th>Per day</th><th>With driver</th></tr><tr><td>Toyota Aqua (Hybrid) ⭐</td><td>Rs. 8,500</td><td>Rs. 12,000</td></tr><tr><td>Suzuki Wagon R</td><td>Rs. 6,500</td><td>Rs. 10,000</td></tr><tr><td>Toyota Prius</td><td>Rs. 10,000</td><td>Rs. 14,000</td></tr><tr><td>Toyota Hiace Van</td><td>Rs. 15,000</td><td>Rs. 19,000</td></tr></table></div>
-<div class="wrap"><h2>Gallery</h2><div class="grid"><img class="ph" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="Car"><img class="ph" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80" alt="Car"><img class="ph" src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80" alt="Car"></div>
-<div class="quote"><p>“Clean Aqua, airport pickup on time, deposit returned in full.”</p><b>— James, UK ★★★★★</b></div></div>
-<div class="wrap" id="book"><h2>Book a Car</h2><form onsubmit="book(event)" style="max-width:560px"><label>Your Name</label><input id="rn" required><label>Vehicle</label><select id="rv"><option>Toyota Aqua — Rs. 8,500/day</option><option>Suzuki Wagon R — Rs. 6,500/day</option><option>Toyota Prius — Rs. 10,000/day</option><option>Hiace Van — Rs. 15,000/day</option></select><label>From Date</label><input id="rd" type="date" required><button class="btn" style="margin-top:12px">Book on WhatsApp →</button></form></div>
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Week's Deal</h2><p>Rent 7+ days and get 10% off · Free delivery in Colombo · No deposit for returning customers</p></div></div>
 
-<footer><b style="color:#fff">Island Rent-a-Car</b> — sample demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
-<script>function book(e){e.preventDefault();window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Island Rent! I want '+document.getElementById('rv').value+' from '+document.getElementById('rd').value+'. Name: '+document.getElementById('rn').value),'_blank');}</script>
+<div class="wrap"><div class="grid4">
+<div class="card stat"><b>120+</b><p>Cars in fleet</p></div>
+<div class="card stat"><b>25,000+</b><p>Happy customers</p></div>
+<div class="card stat"><b>24/7</b><p>Roadside support</p></div>
+<div class="card stat"><b>4.9★</b><p>Customer rating</p></div></div></div>
+
+<div class="wrap" id="fleet"><h2>Our Fleet</h2><p class="sub">Filter by car type. Tap a car to select it — the booking form fills itself.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Cars</button>
+<button data-f="sedan" onclick="setFilter('sedan',this)">🚗 Sedan</button>
+<button data-f="suv" onclick="setFilter('suv',this)">🚙 SUV</button>
+<button data-f="van" onclick="setFilter('van',this)">🚐 Van</button>
+<button data-f="luxury" onclick="setFilter('luxury',this)">✨ Luxury</button>
+</div>
+<div class="grid" id="carGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="book"><h2>Book Your Car</h2><p class="sub">Pick a car, choose your dates — we confirm on WhatsApp within 30 minutes.</p>
+<div class="box" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Car</label><select id="carSel" onchange="updPrice()">
+<option value="8500">Toyota Camry — Rs. 8,500/day</option>
+<option value="12000">Chevrolet Camaro — Rs. 12,000/day</option>
+<option value="15000">Honda CR-V — Rs. 15,000/day</option>
+<option value="18000">VW Camper Van (8 seats) — Rs. 18,000/day</option>
+<option value="25000">Mercedes-AMG GT — Rs. 25,000/day</option>
+<option value="35000">BMW M5 — Rs. 35,000/day</option>
+</select></div>
+<div><label>Pickup Location</label><select id="loc"><option>Colombo Airport (Free)</option><option>Colombo City (Free)</option><option>Kandy (Rs. 2,000)</option><option>Galle (Rs. 2,500)</option></select></div>
+<div><label>Pickup Date</label><input id="dtFrom" type="date"></div>
+<div><label>Return Date</label><input id="dtTo" type="date"></div>
+<div><label>Driver</label><select id="drv" onchange="updPrice()"><option value="0">Self Drive (Rs. 0)</option><option value="5000">With Driver (+ Rs. 5,000/day)</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sandun"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Total: <b id="priceOut" style="color:#0284c7">Rs. 25,500</b> <span style="color:#64748b;font-size:13px" id="priceBreak">· 3 days × Rs. 8,500/day</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Book on WhatsApp →</button></div></div>
+
+<div class="wrap"><h2>What Customers Say</h2>
+<div class="quote"><p>“Clean car, on time at the airport, and the driver knew every road. Perfect trip.”</p><b>— James, Australia ★★★★★</b></div>
+<div class="quote"><p>“Rented a Prius for a week. Fair price, no hidden charges at all.”</p><b>— Nimesh, Kandy ★★★★★</b></div>
+<div class="quote"><p>“Best rental in Colombo. I use them every time I visit Sri Lanka.”</p><b>— Sophie, UK ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Island Rent-a-Car</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const CARS=[
+ {name:'Toyota Camry',price:8500,cat:'sedan',img:'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=600&q=80',desc:'Sedan · Petrol · 5 seats · Rs. 8,500/day'},
+ {name:'Chevrolet Camaro',price:12000,cat:'luxury',img:'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80',desc:'Sports · Petrol · 4 seats · Rs. 12,000/day'},
+ {name:'Honda CR-V',price:15000,cat:'suv',img:'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=80',desc:'SUV · Petrol · 5 seats · Rs. 15,000/day'},
+ {name:'VW Camper Van (8 seats)',price:18000,cat:'van',img:'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=600&q=80',desc:'Van · Petrol · 8 seats · Rs. 18,000/day'},
+ {name:'Mercedes-AMG GT',price:25000,cat:'luxury',img:'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80',desc:'Luxury · Petrol · 2 seats · Rs. 25,000/day'},
+ {name:'BMW M5',price:35000,cat:'sedan',img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80',desc:'Sedan · Petrol · 5 seats · Rs. 35,000/day'}
+];
+let curFilter='all';
+function renderCars(){
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const list=CARS.filter(c=>(curFilter==='all'||c.cat===curFilter)&&(!q||c.name.toLowerCase().includes(q)||c.desc.toLowerCase().includes(q)));
+  document.getElementById('carGrid').innerHTML=list.map(c=>`
+  <div class="card"><img src="${c.img}" alt="${c.name}" loading="lazy"><h3 style="margin-top:8px">${c.name}</h3><p>${c.desc}</p><p class="price" style="margin-top:6px">Rs. ${c.price.toLocaleString()}/day</p><button class="btn" style="width:100%;margin-top:8px" onclick="pickCar('${c.name}',${c.price})">Select This Car →</button></div>`).join('')||'<p style="color:#64748b">No cars match — try “Toyota” or “SUV”. 😊</p>';
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderCars();}
+function pickCar(name,price){
+  const sel=document.getElementById('carSel');
+  for(let i=0;i<sel.options.length;i++){if(Number(sel.options[i].value)===price){sel.selectedIndex=i;break;}}
+  updPrice();
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — Rs. '+price.toLocaleString()+'/day');
+}
+function days(){
+  const a=new Date(document.getElementById('dtFrom').value);
+  const b=new Date(document.getElementById('dtTo').value);
+  const d=Math.round((b-a)/86400000);
+  return (isNaN(d)||d<1)?1:d;
+}
+function updPrice(){
+  const sel=document.getElementById('carSel');
+  const rate=Number(sel.value)+Number(document.getElementById('drv').value);
+  const d=days();
+  const total=rate*d;
+  document.getElementById('priceOut').textContent='Rs. '+total.toLocaleString();
+  document.getElementById('priceBreak').textContent='· '+d+' day'+(d>1?'s':'')+' × Rs. '+rate.toLocaleString()+'/day'+(Number(document.getElementById('drv').value)?' (incl. driver)':'');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('carSel');
+  const car=sel.options[sel.selectedIndex].text;
+  const loc=document.getElementById('loc').value;
+  const from=document.getElementById('dtFrom').value||'(date to confirm)';
+  const to=document.getElementById('dtTo').value||'(date to confirm)';
+  const drv=document.getElementById('drv').selectedIndex===1?'With Driver':'Self Drive';
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const d=days();
+  const total=document.getElementById('priceOut').textContent;
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Island Rent-a-Car! I want to book:\n• '+car+'\n• Pickup: '+from+' at '+loc+'\n• Return: '+to+' ('+d+' days)\n• '+drv+'\n• Total: '+total+'\n• Name: '+nm),'_blank');
+}
+(function(){
+  const f=document.getElementById('dtFrom'),t=document.getElementById('dtTo');
+  const a=new Date();a.setDate(a.getDate()+1);
+  const b=new Date();b.setDate(b.getDate()+4);
+  f.value=a.toISOString().slice(0,10);t.value=b.toISOString().slice(0,10);
+  f.min=new Date().toISOString().slice(0,10);t.min=f.value;
+  f.addEventListener('change',updPrice);t.addEventListener('change',updPrice);
+})();
+renderCars();updPrice();
+</script>
 </body></html>
