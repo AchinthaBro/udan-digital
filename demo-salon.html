@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakura Salon &amp; Spa — Premium Demo by Udan Digital</title>
+<meta name="description" content="Premium salon website demo — services with prices, stylist booking, gallery and reviews.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a;line-height:1.6;background:#fdf2f8}
+.demo-bar{background:#0f172a;color:#fff;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:99} .demo-bar a{color:#93c5fd;font-weight:700} .demo-bar .cta{background:#db2777;color:#fff!important;padding:6px 12px;border-radius:999px}
+.topnav{position:sticky;top:38px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #fbcfe8;z-index:90}
+.topnav .in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topnav b{font-size:20px} .topnav a{color:#be185d;font-weight:700;text-decoration:none;margin-left:16px}
+.hero{position:relative;color:#fff;text-align:center;padding:80px 20px 60px;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80') center/cover}
+.hero h1{font-size:48px;line-height:1.05} .hero p{opacity:.95;max-width:640px;margin:14px auto 0;font-size:18px}
+.badge{display:inline-block;background:#fbcfe8;color:#831843;font-weight:800;padding:6px 14px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#db2777;color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn2{display:inline-block;background:#fff;color:#db2777;border:2px solid #db2777;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px} h2{font-size:28px} .sub{color:#64748b;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px} .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{border:1px solid #fbcfe8;border-radius:16px;padding:16px;background:#fff} .card h3{margin-bottom:4px;font-size:16px} .card p{color:#64748b;font-size:13px} .price{font-weight:800;color:#db2777;font-size:18px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+.chip{display:inline-block;background:#fce7f3;color:#9d174d;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.filter{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap} .filter button{padding:9px 16px;border-radius:999px;border:1px solid #fbcfe8;background:#fff;cursor:pointer;font-weight:700} .filter button.on{background:#db2777;color:#fff;border-color:#db2777}
+input,select,textarea{width:100%;padding:11px;border:1px solid #fbcfe8;border-radius:10px;font:inherit;margin-top:6px;background:#fff} label{font-weight:700;font-size:14px}
+.quote{background:#fff;border-left:4px solid #db2777;padding:16px;border-radius:0 12px 12px 0;margin-top:12px}
+.offer{background:linear-gradient(135deg,#db2777,#9333ea);color:#fff;border-radius:16px;padding:20px}
+.book{background:#fff;border:1px solid #fbcfe8;border-radius:16px;padding:24px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:300;display:none}
+footer{background:#0f172a;color:#cbd5e1;padding:36px 20px;text-align:center} footer a{color:#93c5fd}
+@media(max-width:900px){.grid,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.grid4{grid-template-columns:1fr}.hero h1{font-size:32px}}
+</style></head><body>
+<div class="demo-bar"><span>⭐ <b>PREMIUM DEMO</b> by <b>Udan Digital</b> — Sakura Salon &amp; Spa</span><span><a href="index.html">← Back to Udan Digital</a> &nbsp; <a class="cta" href="index.html#contact">I want one like this →</a></span></div>
+<div class="topnav"><div class="in"><b>💇‍♀️ Sakura Salon &amp; Spa</b><span><a href="#services">Services</a><a href="#team">Stylists</a><a href="#book">Book Now →</a></span></div></div>
+<header class="hero"><span class="badge">● OPEN NOW · 4.9 ★ (1,180 reviews) · COLOMBO</span><h1 style="margin-top:14px">Sakura Salon &amp; Spa</h1><p>Look beautiful, feel amazing. Hair, beauty &amp; bridal — by Colombo's most loved stylists.</p><p style="margin-top:18px"><a class="btn" href="#book">Book Your Appointment →</a></p></header>
+
+<div class="wrap"><div class="offer"><h2 style="color:#fff">🎉 This Month's Offers</h2><p>20% off all hair colouring · Bridal package from Rs. 25,000 · Free head massage with any haircut</p></div></div>
+
+<div class="wrap" id="services"><h2>Services &amp; Prices</h2><p class="sub">Tap a service to book it — the booking form fills itself. Prices are starting prices.</p>
+<div class="filter" id="filters">
+<button class="on" data-f="all" onclick="setFilter('all',this)">All Services</button>
+<button data-f="hair" onclick="setFilter('hair',this)">✂️ Hair</button>
+<button data-f="beauty" onclick="setFilter('beauty',this)">💄 Beauty</button>
+<button data-f="bridal" onclick="setFilter('bridal',this)">👰 Bridal</button>
+<button data-f="spa" onclick="setFilter('spa',this)">🧖 Spa</button>
+</div>
+<div class="grid" id="serviceGrid" style="margin-top:20px"></div></div>
+
+<div class="wrap" id="team"><h2>Meet Your Stylists</h2><p class="sub">Pick your favourite stylist when you book.</p><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Nethmi" loading="lazy"><h3 style="margin-top:8px">Nethmi Perera</h3><p>Senior Hair Stylist · 8 yrs · ★ 4.9</p><p>Colouring, keratin &amp; bridal hair specialist.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Shenali" loading="lazy"><h3 style="margin-top:8px">Shenali Fernando</h3><p>Beauty Therapist · 6 yrs · ★ 4.8</p><p>Facials, makeup &amp; bridal beauty specialist.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Dilini" loading="lazy"><h3 style="margin-top:8px">Dilini Jayasuriya</h3><p>Spa Therapist · 5 yrs · ★ 5.0</p><p>Massage, spa rituals &amp; skin care specialist.</p></div></div></div>
+
+<div class="wrap" id="book"><h2>Book Your Appointment</h2><p class="sub">Choose a service, pick a date and time — we confirm on WhatsApp within 30 minutes.</p>
+<div class="book" style="margin-top:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div><label>Service</label><select id="svc" onchange="updPrice()"></select></div>
+<div><label>Stylist</label><select id="sty"><option>Any available stylist</option><option>Nethmi Perera</option><option>Shenali Fernando</option><option>Dilini Jayasuriya</option></select></div>
+<div><label>Date</label><input id="dt" type="date"></div>
+<div><label>Time</label><select id="tm"><option>09:00 AM</option><option>10:30 AM</option><option>12:00 PM</option><option>02:00 PM</option><option>03:30 PM</option><option>05:00 PM</option><option>06:30 PM</option></select></div>
+<div><label>Your Name</label><input id="nm" placeholder="e.g. Sanduni"></div>
+<div><label>Phone (WhatsApp)</label><input id="ph" placeholder="07XXXXXXXX"></div>
+</div>
+<p style="margin-top:14px;font-size:18px">Estimated price: <b id="estPrice" style="color:#db2777">Rs. 2,500</b> <span style="color:#64748b;font-size:13px">· Pay at the salon</span></p>
+<button class="btn" style="width:100%;margin-top:12px" onclick="book()">Confirm Booking on WhatsApp →</button>
+<p style="color:#64748b;font-size:13px;margin-top:10px">⏰ Open Tue–Sun, 9 AM – 7 PM · Closed Mondays · Walk-ins welcome</p></div></div>
+
+<div class="wrap"><h2>What Our Clients Say</h2>
+<div class="quote"><p>“Best haircut I've had in years. Nethmi understood exactly what I wanted.”</p><b>— Kavindi, Nugegoda ★★★★★</b></div>
+<div class="quote"><p>“My bridal makeup was perfect — I felt like a princess all day.”</p><b>— Tharushi, Colombo ★★★★★</b></div>
+<div class="quote"><p>“Clean, friendly and affordable. The head massage is a must-try.”</p><b>— Rashmi, Dehiwala ★★★★★</b></div></div>
+
+<div class="toast" id="toast"></div>
+<footer><b style="color:#fff">Sakura Salon &amp; Spa</b> — premium demo website by Udan Digital<br>Like this style? <a href="index.html#contact">Get your own website →</a> • https://achinthabro.github.io/udan-digital/</footer>
+<script>
+const SERVICES=[
+ {name:'Ladies Haircut',price:2500,cat:'hair',img:'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80',desc:'Cut + wash + blow dry',tag:'MOST POPULAR'},
+ {name:'Hair Colouring',price:8500,cat:'hair',img:'https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80',desc:'Full colour + treatment',tag:'20% OFF'},
+ {name:'Keratin Treatment',price:12000,cat:'hair',img:'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80',desc:'Smooth, frizz-free hair',tag:''},
+ {name:'Hair Spa',price:4500,cat:'hair',img:'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80',desc:'Deep conditioning + massage',tag:''},
+ {name:'Facial (Gold)',price:6500,cat:'beauty',img:'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80',desc:'Gold facial + cleanup',tag:''},
+ {name:'Makeup — Party',price:7500,cat:'beauty',img:'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80',desc:'Party / event makeup',tag:''},
+ {name:'Manicure & Pedicure',price:3500,cat:'beauty',img:'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80',desc:'Nails + polish',tag:''},
+ {name:'Bridal Package',price:25000,cat:'bridal',img:'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80',desc:'Hair + makeup + saree draping',tag:'PREMIUM'},
+ {name:'Bridal Hair Only',price:12000,cat:'bridal',img:'https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80',desc:'Bridal hairstyling',tag:''},
+ {name:'Full Body Massage',price:8000,cat:'spa',img:'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80',desc:'60 min aromatherapy',tag:''},
+ {name:'Head Massage',price:2000,cat:'spa',img:'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80',desc:'30 min relaxing massage',tag:'FREE with haircut'},
+ {name:'Waxing — Full Arms',price:2800,cat:'beauty',img:'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80',desc:'Full arms waxing',tag:''}
+];
+let curFilter='all';
+function renderServices(){
+  const list=SERVICES.filter(s=>curFilter==='all'||s.cat===curFilter);
+  document.getElementById('serviceGrid').innerHTML=list.map(s=>`
+  <div class="card"><img src="${s.img}" alt="${s.name}" loading="lazy">${s.tag?`<span class="chip" style="margin-top:8px;display:inline-block">${s.tag}</span>`:''}<h3 style="margin-top:6px">${s.name}</h3><p>${s.desc}</p><p class="price">Rs. ${s.price.toLocaleString()} <span style="font-size:12px;color:#64748b">onwards</span></p><button class="btn" style="width:100%;margin-top:10px" onclick="pickService('${s.name}',${s.price})">Book This →</button></div>`).join('');
+}
+function setFilter(f,b){curFilter=f;document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderServices();}
+function fillSelect(){
+  document.getElementById('svc').innerHTML=SERVICES.map(s=>`<option value="${s.price}">${s.name} — Rs. ${s.price.toLocaleString()}</option>`).join('');
+  const d=document.getElementById('dt');const t=new Date();t.setDate(t.getDate()+1);d.value=t.toISOString().slice(0,10);d.min=new Date().toISOString().slice(0,10);
+  updPrice();
+}
+function updPrice(){
+  const sel=document.getElementById('svc');
+  document.getElementById('estPrice').textContent='Rs. '+Number(sel.value).toLocaleString();
+}
+function pickService(name,price){
+  const sel=document.getElementById('svc');
+  for(let i=0;i<sel.options.length;i++){if(sel.options[i].text.startsWith(name)){sel.selectedIndex=i;break;}}
+  updPrice();
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  showToast(name+' selected ✓ — pick a date & time');
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2000);}
+function book(){
+  const sel=document.getElementById('svc');
+  const svc=sel.options[sel.selectedIndex].text;
+  const sty=document.getElementById('sty').value;
+  const dt=document.getElementById('dt').value||'(date to confirm)';
+  const tm=document.getElementById('tm').value;
+  const nm=document.getElementById('nm').value||'(name to confirm)';
+  const ph=document.getElementById('ph').value||'';
+  window.open('https://wa.me/9477XXXXXXX?text='+encodeURIComponent('Hi Sakura Salon! I want to book:\n• '+svc+'\n• Stylist: '+sty+'\n• Date: '+dt+' at '+tm+'\n• Name: '+nm+(ph?'\n• Phone: '+ph:'')),'_blank');
+}
+renderServices();fillSelect();
+</script>
+</body></html>
